@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Mohammed Faaiz (Med) | Founder &amp; CTO</title>
+    <meta name="description" content="Get in touch with Mohammed Faaiz (Med) for venture collaborations, student counseling sessions on AI &amp; entrepreneurship, or CTO advisory.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@800;900&family=Saira+Stencil+One&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <!-- Header -->
+        <header class="header">
+            <a href="index.html" class="logo-container" style="text-decoration: none;">
+                <!-- Stylized 'M' Logo representing Med / Mohammed Faaiz -->
+                <svg class="logo-icon" width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 85V15L50 54L84 15V85H68V38L50 60L32 38V85H16Z" fill="white" transform="skewX(-12)"/>
+                </svg>
+                <span class="logo-text">med</span>
+            </a>
+            
+            <nav class="nav-bar">
+                <a href="about.html" class="nav-link">ABOUT</a>
+                <a href="ventures.html" class="nav-link">VENTURES</a>
+                <a href="counselor.html" class="nav-link">COUNSELOR</a>
+                <a href="expertise.html" class="nav-link">EXPERTISE</a>
+                <a href="contact.html" class="nav-link active">CONTACT</a>
+            </nav>
+
+            <a href="contact.html" class="btn-join">
+                <span class="btn-text">CONNECT</span>
+                <span class="btn-arrow-circle">
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 17L17 7H9M17 7V15" stroke="black" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+            </a>
+            <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- Mobile Navigation Drawer -->
+        <div class="mobile-nav-drawer" id="mobileNavDrawer">
+            <div class="mobile-nav-links">
+                <a href="about.html" class="mobile-nav-link">ABOUT</a>
+                <a href="ventures.html" class="mobile-nav-link">VENTURES</a>
+                <a href="counselor.html" class="mobile-nav-link">COUNSELOR</a>
+                <a href="expertise.html" class="mobile-nav-link">EXPERTISE</a>
+                <a href="contact.html" class="mobile-nav-link active">CONTACT</a>
+            </div>
+            <a href="contact.html" class="btn-join">
+                <span class="btn-text">CONNECT</span>
+                <span class="btn-arrow-circle">
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 17L17 7M17 7H9M17 7V15" stroke="black" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+            </a>
+        </div>
+
+        <!-- Bento Grid Container (Contact Hero & Working Form) -->
+        <main class="bento-grid">
+            
+            <!-- Left Column -->
+            <div class="grid-column col-left">
+                
+                <!-- Hero Contact Card -->
+                <section class="card card-hero">
+                    <div class="hero-top">
+                        <div class="tag-fitness">
+                            <span class="tag-indicator">
+                                <span class="indicator-black"></span>
+                                <span class="indicator-yellow"></span>
+                            </span>
+                            <span class="tag-text">OPEN FOR COLLABORATION</span>
+                        </div>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        LET'S BUILD<br>
+                        SOMETHING<br>
+                        LEGENDARY
+                    </h1>
+                    
+                    <div class="hero-bottom">
+                        <a href="mailto:talent@humeen.in" class="btn-primary">EMAIL DIRECT</a>
+                        <div class="experience-badge">
+                            <span class="pulse-dot"></span>
+                            <span class="experience-text" style="max-width: 140px;">ACTIVE &amp; ACCEPTING SESSIONS</span>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Direct Connect Information Card -->
+                <section class="card card-contact">
+                    <div class="contact-image-wrapper">
+                        <div class="image-offset-bg"></div>
+                        <div class="image-yellow-bg">
+                            <img src="My College Images/Mohammed Faaiz.jpeg" alt="Connect with Mohammed Faaiz" class="contact-img">
+                        </div>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-meta-row">
+                            <span class="contact-support-label">DIRECT INQUIRIES</span>
+                            <div class="contact-address-group">
+                                <span class="contact-address">DEVELOPING FROM<br>BENGALURU, INDIA</span>
+                                <div class="address-pin-badge">
+                                    <svg class="pin-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="12" cy="12" r="10" fill="black"/>
+                                        <circle cx="12" cy="12" r="3" fill="#ffea00"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <h2 class="contact-title">CONNECT DIRECTLY WITH MED</h2>
+                    </div>
+                </section>
+                
+            </div>
+
+            <!-- Right Column -->
+            <div class="grid-column col-right">
+                
+                <!-- Interactive Contact Form Card -->
+                <section class="card card-form">
+                    <div>
+                        <div class="tag-fitness" style="margin-bottom: 8px;">
+                            <span class="tag-indicator">
+                                <span class="indicator-black"></span>
+                                <span class="indicator-yellow"></span>
+                            </span>
+                            <span class="tag-text">SEND A MESSAGE</span>
+                        </div>
+                        <h2 class="form-heading">START A CONVERSATION</h2>
+                    </div>
+
+                    <form class="contact-form" id="contactForm" action="send_mail.php" method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="senderName">Your Name</label>
+                                <input type="text" id="senderName" name="senderName" class="form-input" placeholder="e.g. Alex Sharma" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="senderEmail">Email Address</label>
+                                <input type="email" id="senderEmail" name="senderEmail" class="form-input" placeholder="alex@company.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="inquiryType">Purpose of Inquiry</label>
+                            <select id="inquiryType" name="inquiryType" class="form-select" required>
+                                <option value="counselor">Student Counselor Program / Keynote</option>
+                                <option value="venture">Venture Collaboration (Humeen / Edleem)</option>
+                                <option value="cto">CTO Advisory &amp; System Architecture</option>
+                                <option value="other">General Connection</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="senderMessage">Message</label>
+                            <textarea id="senderMessage" name="senderMessage" class="form-textarea" placeholder="Tell me about your session, startup or project..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary form-submit-btn">SEND MESSAGE</button>
+
+                        <div class="form-success-banner" id="formSuccess">
+                            Thank you! Your message has been received. Med will reply shortly.
+                        </div>
+                        <div class="form-error-banner" id="formError" style="display:none; color:#ef4444; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.25); padding:12px 16px; border-radius:12px; font-size:0.82rem; margin-top:12px; font-family:var(--font-mono);"></div>
+                    </form>
+                </section>
+                
+                <!-- Operating Hub Card -->
+                <section class="card card-reviews-tags" style="height: auto; padding: 28px;">
+                    <div class="reviews-header">
+                        <div class="rating-group">
+                            <span class="rating-number">24H</span>
+                            <div class="stars-reviews">
+                                <div class="stars">
+                                    <svg class="star-icon" width="12" height="12" viewBox="0 0 24 24" fill="#ffea00" xmlns="http://www.w3.org/2000/svg"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.62L12 2L9.19 8.62L2 9.24L7.45 13.97L5.82 21L12 17.27Z"/></svg>
+                                    <svg class="star-icon" width="12" height="12" viewBox="0 0 24 24" fill="#ffea00" xmlns="http://www.w3.org/2000/svg"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.62L12 2L9.19 8.62L2 9.24L7.45 13.97L5.82 21L12 17.27Z"/></svg>
+                                    <svg class="star-icon" width="12" height="12" viewBox="0 0 24 24" fill="#ffea00" xmlns="http://www.w3.org/2000/svg"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.62L12 2L9.19 8.62L2 9.24L7.45 13.97L5.82 21L12 17.27Z"/></svg>
+                                    <svg class="star-icon" width="12" height="12" viewBox="0 0 24 24" fill="#ffea00" xmlns="http://www.w3.org/2000/svg"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.62L12 2L9.19 8.62L2 9.24L7.45 13.97L5.82 21L12 17.27Z"/></svg>
+                                    <svg class="star-icon" width="12" height="12" viewBox="0 0 24 24" fill="#ffea00" xmlns="http://www.w3.org/2000/svg"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.62L12 2L9.19 8.62L2 9.24L7.45 13.97L5.82 21L12 17.27Z"/></svg>
+                                </div>
+                                <span class="reviews-count">TYPICAL RESPONSE TIME</span>
+                            </div>
+                        </div>
+                        
+                        <div class="reviews-logo-badge">
+                            <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="46" fill="black"/>
+                                <path d="M32 38L20 50L32 62" stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M68 38L80 50L68 62" stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M55 32L45 68" stroke="white" stroke-width="7" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <div class="tags-container" style="margin-top: 16px;">
+                        <span class="tag-capsule tag-capsule-icon">
+                            <svg class="tag-svg-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                            <span class="tag-capsule-text">BENGALURU (IST)</span>
+                        </span>
+                        <span class="tag-capsule tag-capsule-icon">
+                            <svg class="tag-svg-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                            </svg>
+                            <span class="tag-capsule-text">DIRECT TO FOUNDER</span>
+                        </span>
+                        <span class="tag-capsule">
+                            <span class="tag-capsule-text">WORLDWIDE COLLABORATION</span>
+                        </span>
+                    </div>
+                </section>
+                
+            </div>
+            
+        </main>
+
+        <!-- Direct Communication & Office Hub Section -->
+        <section class="counselor-section" style="margin-top: 24px;">
+            <div class="bento-grid bento-grid-counselor">
+                <!-- Left: Channels Media Card -->
+                <div class="card card-counselor-media">
+                    <div class="counselor-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop" alt="Digital Communication Hub" class="counselor-img">
+                        <div class="counselor-overlay"></div>
+                    </div>
+
+                    <div class="counselor-badge">
+                        <svg class="counselor-badge-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                        <span class="counselor-badge-text">RAPID RESPONSE</span>
+                    </div>
+
+                    <div class="counselor-media-text">
+                        <span class="counselor-category">COMMUNICATION</span>
+                        <h2 class="counselor-media-title">LET'S START A<br>CONVERSATION</h2>
+                    </div>
+                </div>
+
+                <!-- Right: Direct Office & Response Card -->
+                <div class="card card-counselor-info">
+                    <div class="counselor-info-top">
+                        <div class="tag-fitness">
+                            <span class="tag-indicator">
+                                <span class="indicator-black"></span>
+                                <span class="indicator-yellow"></span>
+                            </span>
+                            <span class="tag-text">DIRECT INQUIRIES</span>
+                        </div>
+                        <span class="session-status-badge">ONLINE</span>
+                    </div>
+
+                    <div class="counselor-body">
+                        <h2 class="counselor-info-title">
+                            FAST, DIRECT<br>
+                            &amp; COLLABORATIVE
+                        </h2>
+                        <p class="counselor-description">
+                            Have an inquiry regarding Humeen technology, Edleem EdTech, student counselor keynotes, or CTO advisory? Send a message through the form above or reach out via email. All genuine inquiries receive a direct response within 24 to 48 hours.
+                        </p>
+                    </div>
+
+                    <div class="counselor-tags">
+                        <span class="tag-capsule tag-capsule-icon">
+                            <svg class="tag-svg-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <span class="tag-capsule-text">TALENT@HUMEEN.IN</span>
+                        </span>
+                        <span class="tag-capsule tag-capsule-icon">
+                            <svg class="tag-svg-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+                            </svg>
+                            <span class="tag-capsule-text">BENGALURU, INDIA</span>
+                        </span>
+                        <span class="tag-capsule">
+                            <span class="tag-capsule-text">24H RESPONSE TIME</span>
+                        </span>
+                    </div>
+
+                    <div class="counselor-bottom">
+                        <a href="mailto:talent@humeen.in" class="btn-primary">SEND EMAIL DIRECT</a>
+                        <div class="experience-badge">
+                            <div class="soundwave">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span class="experience-text">DIRECT ACCESS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="footer">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo-container">
+                        <svg class="logo-icon" width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 85V15L50 54L84 15V85H68V38L50 60L32 38V85H16Z" fill="white" transform="skewX(-12)"/>
+                        </svg>
+                        <span class="logo-text">med</span>
+                    </div>
+                    <p class="footer-tagline">
+                        Founder &amp; CTO at <strong>Humeen</strong> (est. September 2023) • Co-Founder at <strong>Edleem</strong> EdTech. Dedicated student counselor on AI technologies &amp; entrepreneurship.
+                    </p>
+                </div>
+
+                <div class="footer-nav-group">
+                    <span class="footer-heading">NAVIGATION</span>
+                    <div class="footer-links">
+                        <a href="index.html" class="footer-link">Home</a>
+                        <a href="about.html" class="footer-link">About</a>
+                        <a href="ventures.html" class="footer-link">Ventures</a>
+                        <a href="counselor.html" class="footer-link">Counselor Program</a>
+                        <a href="expertise.html" class="footer-link">Expertise</a>
+                        <a href="contact.html" class="footer-link">Contact</a>
+                    </div>
+                </div>
+
+                <div class="footer-connect-group">
+                    <span class="footer-heading">CONNECT</span>
+                    <div class="footer-links">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-link footer-social-link">
+                            <span>LinkedIn</span>
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg>
+                        </a>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-link footer-social-link">
+                            <span>GitHub</span>
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg>
+                        </a>
+                        <a href="mailto:talent@humeen.in" class="footer-link footer-social-link">
+                            <span>Email Direct</span>
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <span class="footer-copyright">© 2026 Mohammed Faaiz (Med). All rights reserved.</span>
+                <a href="#about" class="back-to-top">
+                    <span>BACK TO TOP</span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 19V5M5 12l7-7 7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </footer>
+    </div>
+        <script>
+            (function() {
+                var mobileNavToggle = document.getElementById('mobileNavToggle');
+                var mobileNavDrawer = document.getElementById('mobileNavDrawer');
+                if (mobileNavToggle && mobileNavDrawer) {
+                    mobileNavToggle.addEventListener('click', function() {
+                        var isActive = mobileNavDrawer.classList.toggle('active');
+                        mobileNavToggle.classList.toggle('active', isActive);
+                        document.body.style.overflow = isActive ? 'hidden' : '';
+                    });
+                    mobileNavDrawer.querySelectorAll('a').forEach(function(link) {
+                        link.addEventListener('click', function() {
+                            mobileNavDrawer.classList.remove('active');
+                            mobileNavToggle.classList.remove('active');
+                            document.body.style.overflow = '';
+                        });
+                    });
+                }
+                if (window.location.protocol === 'file:') {
+                    document.querySelectorAll('a[href]').forEach(function(a) {
+                        var href = a.getAttribute('href');
+                        if (href && !href.startsWith('http') && !href.startsWith('#') && !href.includes('.') && !href.startsWith('mailto:')) {
+                            a.setAttribute('href', href + '.html');
+                        }
+                    });
+                }
+            })();
+        </script>
+
+        <script>
+            (function() {
+                var form = document.getElementById('contactForm');
+                if (!form) return;
+                var submitBtn = form.querySelector('.form-submit-btn');
+                var successBanner = document.getElementById('formSuccess');
+                var errorBanner = document.getElementById('formError');
+
+                form.addEventListener('submit', async function(e) {
+                    e.preventDefault();
+                    if (errorBanner) errorBanner.style.display = 'none';
+                    if (successBanner) successBanner.style.display = 'none';
+
+                    var originalText = submitBtn.textContent;
+                    submitBtn.disabled = true;
+                    submitBtn.textContent = 'SENDING...';
+
+                    var payload = {
+                        senderName: (document.getElementById('senderName') || {}).value || '',
+                        senderEmail: (document.getElementById('senderEmail') || {}).value || '',
+                        inquiryType: (document.getElementById('inquiryType') || {}).value || '',
+                        senderMessage: (document.getElementById('senderMessage') || {}).value || ''
+                    };
+
+                    try {
+                        var response = await fetch('send_mail.php', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify(payload)
+                        });
+                        var result = await response.json();
+                        if (response.ok && result.status === 'success') {
+                            if (successBanner) {
+                                successBanner.textContent = result.message || 'Thank you! Your message has been received. Med will reply shortly.';
+                                successBanner.style.display = 'block';
+                            }
+                            form.reset();
+                        } else {
+                            throw new Error(result.message || 'Unable to send message. Please try again.');
+                        }
+                    } catch (err) {
+                        if (window.location.protocol === 'file:') {
+                            if (successBanner) {
+                                successBanner.textContent = 'Demo Mode: Message captured! (On a live PHP server, this sends an email to talent@humeen.in via Hostinger).';
+                                successBanner.style.display = 'block';
+                            }
+                            form.reset();
+                        } else {
+                            if (errorBanner) {
+                                errorBanner.textContent = err.message || 'Failed to send message. Please email directly at talent@humeen.in.';
+                                errorBanner.style.display = 'block';
+                            }
+                        }
+                    } finally {
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = originalText;
+                    }
+                });
+            })();
+        </script>
+</body>
+</html>

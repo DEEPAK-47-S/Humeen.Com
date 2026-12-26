@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ventures — Mohammed Faaiz (Med) | Humeen &amp; Edleem</title>
+    <meta name="description" content="Explore ventures founded and co-founded by Mohammed Faaiz (Med): Humeen (Founder &amp; CTO, started Sep 2023) and Edleem (Co-Founder, EdTech Platform).">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@800;900&family=Saira+Stencil+One&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <!-- Header -->
+        <header class="header">
+            <a href="index.html" class="logo-container" style="text-decoration: none;">
+                <!-- Stylized 'M' Logo representing Med / Mohammed Faaiz -->
+                <svg class="logo-icon" width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 85V15L50 54L84 15V85H68V38L50 60L32 38V85H16Z" fill="white" transform="skewX(-12)"/>
+                </svg>
+                <span class="logo-text">med</span>
+            </a>
+            
+            <nav class="nav-bar">
+                <a href="about.html" class="nav-link">ABOUT</a>
+                <a href="ventures.html" class="nav-link active">VENTURES</a>
+                <a href="counselor.html" class="nav-link">COUNSELOR</a>
+                <a href="expertise.html" class="nav-link">EXPERTISE</a>
+                <a href="contact.html" class="nav-link">CONTACT</a>
+            </nav>
+
+            <a href="contact.html" class="btn-join">
+                <span class="btn-text">CONNECT</span>
+                <span class="btn-arrow-circle">
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 17L17 7M17 7H9M17 7V15" stroke="black" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+            </a>
+            <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- Mobile Navigation Drawer -->
+        <div class="mobile-nav-drawer" id="mobileNavDrawer">
+            <div class="mobile-nav-links">
+                <a href="about.html" class="mobile-nav-link">ABOUT</a>
+                <a href="ventures.html" class="mobile-nav-link active">VENTURES</a>
+                <a href="counselor.html" class="mobile-nav-link">COUNSELOR</a>
+                <a href="expertise.html" class="mobile-nav-link">EXPERTISE</a>
+                <a href="contact.html" class="mobile-nav-link">CONTACT</a>
+            </div>
+            <a href="contact.html" class="btn-join">
+                <span class="btn-text">CONNECT</span>
+                <span class="btn-arrow-circle">
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 17L17 7M17 7H9M17 7V15" stroke="black" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+            </a>
+        </div>
+
+        <!-- Bento Grid Container (Ventures Hero & Humeen) -->
+        <main class="bento-grid">
+            
+            <!-- Left Column -->
+            <div class="grid-column col-left">
+                
+                <!-- Hero Ventures Card -->
+                <section class="card card-hero">
+                    <div class="hero-top">
+                        <div class="tag-fitness">
+                            <span class="tag-indicator">
+                                <span class="indicator-black"></span>
+                                <span class="indicator-yellow"></span>
+                            </span>
+                            <span class="tag-text">VENTURES &amp; INNOVATION</span>
+                        </div>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        FOUNDING<br>
+                        THE FUTURE<br>
+                        OF TECH
+                    </h1>
+                    
+                    <div class="hero-bottom">
+                        <a href="contact.html" class="btn-primary">COLLABORATE</a>
+                        <div class="experience-badge">
+                            <div class="soundwave">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span class="experience-text">TWO IMPACTFUL VENTURES</span>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Venture Synergy Card -->
+                <section class="card card-contact" onclick="window.location.href='contact.html'" style="cursor: pointer;">
+                    <div class="contact-image-wrapper">
+                        <div class="image-offset-bg"></div>
+                        <div class="image-yellow-bg">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=500&auto=format&fit=crop" alt="Engineering Product Team" class="contact-img">
+                        </div>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-meta-row">
+                            <span class="contact-support-label">ARCHITECTURAL MASTERY</span>
+                            <div class="contact-address-group">
+                                <span class="contact-address">SCALABLE<br>FRAMEWORKS</span>
+                                <div class="address-pin-badge">
+                                    <svg class="pin-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="12" cy="12" r="10" fill="black"/>
+                                        <circle cx="12" cy="12" r="3" fill="#ffea00"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <h2 class="contact-title">PRODUCT EXCELLENCE BY DESIGN</h2>
+                    </div>
+                </section>
+                
+            </div>
+
+            <!-- Right Column -->
+            <div class="grid-column col-right">
+                
+                <!-- Humeen Spotlight Card -->
+                <section class="card card-trainer">
+                    <div class="trainer-image-container">
+                        <img src="My College Images/Mohammed Faaiz 2.jpeg" alt="Humeen Technology - Founder and CTO Mohammed Faaiz" class="trainer-img">
+                        <div class="trainer-overlay"></div>
+                    </div>
+                    
+                    <div class="trainer-badge">
+                        <svg class="trainer-badge-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="11" fill="black"/>
+                            <path d="M12 4V20M4 12H20M6.34 6.34L17.66 17.66M6.34 17.66L17.66 6.34" stroke="white" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    
+                    <h2 class="trainer-title">HUMEEN • CHIEF<br>TECH OFFICER</h2>
+                </section>
+                
+                <!-- Edleem & Tags Card -->
+                <section class="card card-reviews-tags">
+                    <div class="reviews-header">
+                        <div class="rating-group">
+                            <span class="rating-number">EDTECH</span>
+                            <div class="stars-reviews">
+                                <div class="stars">
+                                    <svg class="star-icon" width="12" height="12" viewBox="0 0 24 24" fill="#ffea00" xmlns="http://www.w3.org/2000/svg"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.62L12 2L9.19 8.62L2 9.24L7.45 13.97L5.82 21L12 17.27Z"/></svg>
+                                    <svg class="star-icon" width="12" height="12" viewBox="0 0 24 24" fill="#ffea00" xmlns="http://www.w3.org/2000/svg"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.62L12 2L9.19 8.62L2 9.24L7.45 13.97L5.82 21L12 17.27Z"/></svg>
+                                    <svg class="star-icon" width="12" height="12" viewBox="0 0 24 24" fill="#ffea00" xmlns="http://www.w3.org/2000/svg"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.62L12 2L9.19 8.62L2 9.24L7.45 13.97L5.82 21L12 17.27Z"/></svg>
+                                    <svg class="star-icon" width="12" height="12" viewBox="0 0 24 24" fill="#ffea00" xmlns="http://www.w3.org/2000/svg"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.62L12 2L9.19 8.62L2 9.24L7.45 13.97L5.82 21L12 17.27Z"/></svg>
+                                    <svg class="star-icon" width="12" height="12" viewBox="0 0 24 24" fill="#ffea00" xmlns="http://www.w3.org/2000/svg"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.62L12 2L9.19 8.62L2 9.24L7.45 13.97L5.82 21L12 17.27Z"/></svg>
+                                </div>
+                                <span class="reviews-count">NEXT-GEN LEARNING</span>
+                            </div>
+                        </div>
+                        
+                        <div class="reviews-logo-badge">
+                            <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="46" fill="black"/>
+                                <path d="M32 38L20 50L32 62" stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M68 38L80 50L68 62" stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M55 32L45 68" stroke="white" stroke-width="7" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <div class="tags-container">
+                        <span class="tag-capsule">
+                            <span class="tag-capsule-text">HUMEEN • FOUNDER &amp; CTO</span>
+                        </span>
+                        <span class="tag-capsule">
+                            <span class="tag-capsule-text">EDLEEM • CO-FOUNDER</span>
+                        </span>
+                        <span class="tag-capsule tag-capsule-icon">
+                            <svg class="tag-svg-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                            <span class="tag-capsule-text">EDTECH PLATFORM</span>
+                        </span>
+                        <span class="tag-capsule">
+                            <span class="tag-capsule-text">ENTERPRISE SCALE</span>
+                        </span>
+                        <span class="tag-capsule tag-capsule-icon">
+                            <svg class="tag-svg-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                            </svg>
+                            <span class="tag-capsule-text">AI INTEGRATION</span>
+                        </span>
+                        <span class="tag-capsule">
+                            <span class="tag-capsule-text">PRODUCT ARCHITECTURE</span>
+                        </span>
+                    </div>
+                </section>
+                
+            </div>
+            
+        </main>
+
+        <!-- Ventures Deep-Dive Section -->
+        <section class="counselor-section" style="margin-top: 24px;">
+            <div class="bento-grid bento-grid-counselor">
+                <!-- Left: Humeen Spotlight Media Card -->
+                <div class="card card-counselor-media" onclick="window.location.href='counselor.html'" style="cursor: pointer;">
+                    <div class="counselor-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=800&auto=format&fit=crop" alt="Humeen Global Technology" class="counselor-img">
+                        <div class="counselor-overlay"></div>
+                    </div>
+
+                    <div class="counselor-badge">
+                        <svg class="counselor-badge-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                        </svg>
+                        <span class="counselor-badge-text">EST. SEP 2023</span>
+                    </div>
+
+                    <div class="counselor-media-text">
+                        <span class="counselor-category">CORE VENTURE</span>
+                        <h2 class="counselor-media-title">HUMEEN<br>TECHNOLOGIES</h2>
+                    </div>
+                </div>
+
+                <!-- Right: Edleem In-Depth Card -->
+                <div class="card card-counselor-info">
+                    <div class="counselor-info-top">
+                        <div class="tag-fitness">
+                            <span class="tag-indicator">
+                                <span class="indicator-black"></span>
+                                <span class="indicator-yellow"></span>
+                            </span>
+                            <span class="tag-text">EDTECH VENTURE</span>
+                        </div>
+                        <span class="session-status-badge">CO-FOUNDER</span>
+                    </div>
+
+                    <div class="counselor-body">
+                        <h2 class="counselor-info-title">
+                            EDLEEM: SHAPING<br>
+                            MODERN LEARNING
+                        </h2>
+                        <p class="counselor-description">
+                            As Co-Founder of <strong>Edleem</strong>, leading the vision to make technology education intuitive, engaging, and outcome-oriented. Edleem provides a cutting-edge platform designed to bridge skill gaps and empower learners through practical, real-world tech instruction and AI-supported paths.
+                        </p>
+                    </div>
+
+                    <div class="counselor-tags">
+                        <span class="tag-capsule tag-capsule-icon">
+                            <svg class="tag-svg-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                            <span class="tag-capsule-text">LEARNING ECOSYSTEM</span>
+                        </span>
+                        <span class="tag-capsule tag-capsule-icon">
+                            <svg class="tag-svg-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                            <span class="tag-capsule-text">REAL-TIME PROGRESS</span>
+                        </span>
+                        <span class="tag-capsule tag-capsule-icon">
+                            <svg class="tag-svg-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                            </svg>
+                            <span class="tag-capsule-text">STUDENT-CENTRIC UX</span>
+                        </span>
+                    </div>
+
+                    <div class="counselor-bottom">
+                        <a href="contact.html" class="btn-primary">EXPLORE PARTNERSHIPS</a>
+                        <div class="experience-badge">
+                            <div class="soundwave">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span class="experience-text">SCALABLE EDTECH</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="footer">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo-container">
+                        <!-- Stylized 'M' Logo representing Med / Mohammed Faaiz -->
+                        <svg class="logo-icon" width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 85V15L50 54L84 15V85H68V38L50 60L32 38V85H16Z" fill="white" transform="skewX(-12)"/>
+                        </svg>
+                        <span class="logo-text">med</span>
+                    </div>
+                    <p class="footer-tagline">
+                        Founder &amp; CTO at <strong>Humeen</strong> (est. September 2023) • Co-Founder at <strong>Edleem</strong> EdTech. Dedicated student counselor on AI technologies &amp; entrepreneurship across South India.
+                    </p>
+                </div>
+
+                <div class="footer-nav-group">
+                    <span class="footer-heading">NAVIGATION</span>
+                    <div class="footer-links">
+                        <a href="index.html" class="footer-link">Home</a>
+                        <a href="about.html" class="footer-link">About</a>
+                        <a href="ventures.html" class="footer-link">Ventures</a>
+                        <a href="counselor.html" class="footer-link">Counselor Program</a>
+                        <a href="expertise.html" class="footer-link">Expertise</a>
+                        <a href="contact.html" class="footer-link">Contact</a>
+                    </div>
+                </div>
+
+                <div class="footer-connect-group">
+                    <span class="footer-heading">CONNECT</span>
+                    <div class="footer-links">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-link footer-social-link">
+                            <span>LinkedIn</span>
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg>
+                        </a>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-link footer-social-link">
+                            <span>GitHub</span>
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg>
+                        </a>
+                        <a href="mailto:talent@humeen.in" class="footer-link footer-social-link">
+                            <span>Email Direct</span>
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <span class="footer-copyright">© 2026 Mohammed Faaiz (Med). All rights reserved.</span>
+                <a href="#about" class="back-to-top">
+                    <span>BACK TO TOP</span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 19V5M5 12l7-7 7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </footer>
+    </div>
+        <script>
+            (function() {
+                var mobileNavToggle = document.getElementById('mobileNavToggle');
+                var mobileNavDrawer = document.getElementById('mobileNavDrawer');
+                if (mobileNavToggle && mobileNavDrawer) {
+                    mobileNavToggle.addEventListener('click', function() {
+                        var isActive = mobileNavDrawer.classList.toggle('active');
+                        mobileNavToggle.classList.toggle('active', isActive);
+                        document.body.style.overflow = isActive ? 'hidden' : '';
+                    });
+                    mobileNavDrawer.querySelectorAll('a').forEach(function(link) {
+                        link.addEventListener('click', function() {
+                            mobileNavDrawer.classList.remove('active');
+                            mobileNavToggle.classList.remove('active');
+                            document.body.style.overflow = '';
+                        });
+                    });
+                }
+                if (window.location.protocol === 'file:') {
+                    document.querySelectorAll('a[href]').forEach(function(a) {
+                        var href = a.getAttribute('href');
+                        if (href && !href.startsWith('http') && !href.startsWith('#') && !href.includes('.') && !href.startsWith('mailto:')) {
+                            a.setAttribute('href', href + '.html');
+                        }
+                    });
+                }
+            })();
+        </script>
+</body>
+</html>

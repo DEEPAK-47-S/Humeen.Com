@@ -1,0 +1,5 @@
+# Ignore server secrets & sensitive configs
+config.php
+.env
+.env.*
+*.log

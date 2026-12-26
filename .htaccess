@@ -1,0 +1,46 @@
+# Prevent Directory Browsing
+Options -Indexes
+
+# Block direct access to config and environment files
+<FilesMatch "^(config\.php|\.env.*|\.gitignore)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Set home.html as the directory index
+DirectoryIndex home.html
+
+# Security Headers
+<IfModule mod_headers.c>
+    Header set X-XSS-Protection "1; mode=block"
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# URL Rewriting for Clean URLs (without .html)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # Redirect /index.html, /index, or /home.html to / (the root home)
+    RewriteCond %{THE_REQUEST} /index\.html [NC,OR]
+    RewriteCond %{THE_REQUEST} /index [NC,OR]
+    RewriteCond %{THE_REQUEST} /home\.html [NC]
+    RewriteRule ^(.*)(index\.html|index|home\.html)$ /$1 [R=301,L]
+
+    # Redirect /home to / (so that going to /home redirects cleanly to /)
+    RewriteCond %{THE_REQUEST} /home\  [NC]
+    RewriteRule ^home$ / [R=301,L]
+
+    # Redirect any direct .html request to the extensionless version
+    # (e.g. /contact.html -> /contact)
+    RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /([^.]+)\.html\ HTTP/ [NC]
+    RewriteRule ^([^.]+)\.html$ /$1 [R=301,L]
+
+    # If the requested path is not a directory and has no extension,
+    # check if the file with .html exists, and internally rewrite to it
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}\.html -f
+    RewriteRule ^([^/]+)$ $1.html [L]
+</IfModule>

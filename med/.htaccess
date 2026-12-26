@@ -1,0 +1,30 @@
+# ==============================================================================
+# Apache Configuration for Mohammed Faaiz Portfolio
+# ==============================================================================
+
+# Enable Rewrite Engine
+RewriteEngine On
+RewriteBase /
+
+# 1. Remove .html extension from URL bar (Redirect /page.html to /page)
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/+([^.]+)\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# 2. Redirect /index or /index.html to root /
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/+(index|index\.html)[\s?] [NC]
+RewriteRule ^ / [R=301,L]
+
+# 3. Internally rewrite clean URL to .html file
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^([^/]+)/?$ $1.html [L,QSA]
+
+# 4. Security & Caching Headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+# 5. Prevent Directory Browsing
+Options -Indexes
