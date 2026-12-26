@@ -166,24 +166,4 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document.querySelectorAll('.hb-reveal-item').forEach((el) => staggerObserver.observe(el));
 
-    // 2. Buttery-smooth 120fps inertia scrolling via Lenis
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        const s = document.createElement('script');
-        s.src = 'https://unpkg.com/lenis@1.1.18/dist/lenis.min.js';
-        s.onload = function () {
-            if (typeof Lenis === 'undefined') return;
-            const lenis = new Lenis({
-                lerp: 0.085,
-                smoothWheel: true,
-                wheelMultiplier: 1.0,
-                touchMultiplier: 1.5
-            });
-            function raf(time) {
-                lenis.raf(time);
-                requestAnimationFrame(raf);
-            }
-            requestAnimationFrame(raf);
-        };
-        document.head.appendChild(s);
-    }
 })();
