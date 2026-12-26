@@ -137,13 +137,13 @@ img { max-width: 100%; display: block; }
 .hb-mosaic-card img { width: 100%; height: 100%; object-fit: cover; }
 .hb-mosaic-card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 38px rgba(14, 165, 233, 0.32); pointer-events: none; }
 .hb-hero-vignette { position: absolute; inset: 0; background: radial-gradient(circle at 50% 48%, rgba(17, 17, 17, 0.45) 0%, rgba(17, 17, 17, 0.05) 68%, rgba(17, 17, 17, 0.45) 100%); pointer-events: none; }
-.hb-hero-content { position: relative; z-index: 3; max-width: 820px; margin: 0 auto; text-align: center; }
+.hb-hero-content { position: relative; z-index: 10; max-width: 820px; margin: 0 auto; text-align: center; }
 .hb-hero-title { font-size: clamp(36px, 5vw, 62px); color: #ffffff; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 20px; }
 .hb-hero-subtitle { font-size: 16px; color: var(--hb-text-white-muted); max-width: 650px; margin: 0 auto 36px; }
-.hb-prompt-bar { display: flex; align-items: center; gap: 10px; background: rgba(255, 255, 255, 0.16); backdrop-filter: blur(22px); border: 1px solid rgba(255, 255, 255, 0.24); border-radius: var(--hb-radius-pill); padding: 7px 7px 7px 22px; max-width: 680px; margin: 0 auto 22px; }
+.hb-prompt-bar { display: flex; align-items: center; gap: 10px; background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(28px) saturate(180%); -webkit-backdrop-filter: blur(28px) saturate(180%); border: 1px solid rgba(255, 255, 255, 0.24); border-radius: var(--hb-radius-pill); padding: 7px 7px 7px 22px; max-width: 680px; margin: 0 auto 22px; box-shadow: 0 12px 36px rgba(0, 0, 0, 0.25); }
 .hb-prompt-bar input { flex: 1; background: transparent; border: none; color: #ffffff; font-size: 15px; outline: none; }
 .hb-prompt-bar input::placeholder { color: rgba(255, 255, 255, 0.75); }
-.hb-prompt-submit { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: var(--hb-radius-pill); background: #111111; color: #ffffff; font-weight: 600; font-size: 14px; border: 1px solid rgba(56, 189, 248, 0.45); cursor: pointer; transition: var(--hb-transition); }
+.hb-prompt-submit { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: var(--hb-radius-pill); background: rgba(17, 17, 17, 0.65); backdrop-filter: blur(18px); color: #ffffff; font-weight: 600; font-size: 14px; border: 1px solid rgba(56, 189, 248, 0.45); cursor: pointer; transition: var(--hb-transition); }
 .hb-prompt-submit:hover { background: var(--hb-blue); border-color: var(--hb-blue); }
 .hb-chips-row { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px; font-size: 13px; color: rgba(255, 255, 255, 0.75); }
 .hb-chip { padding: 6px 16px; border-radius: var(--hb-radius-pill); background: #ffffff; color: var(--hb-text-dark); font-weight: 600; font-size: 13px; border: none; cursor: pointer; transition: var(--hb-transition); }
