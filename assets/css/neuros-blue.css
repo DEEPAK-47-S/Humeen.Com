@@ -616,3 +616,47 @@ body {
 .hb-mission-media:hover::before {
     opacity: 1;
 }
+
+
+/* ==========================================================================
+   Extra Scale-Up for Text & Block Sizes
+   ========================================================================== */
+html, body {
+    font-size: 19px;
+}
+
+.hb-container {
+    max-width: 1460px;
+}
+
+.hb-section {
+    padding: 112px 0;
+}
+
+h1, .hb-hero h1 {
+    font-size: clamp(46px, 5.6vw, 76px) !important;
+}
+
+h2 {
+    font-size: clamp(34px, 4vw, 56px) !important;
+}
+
+h3 {
+    font-size: clamp(22px, 2.2vw, 28px) !important;
+}
+
+.hb-step {
+    padding: 28px 30px;
+}
+
+.hb-feature-card {
+    padding: 24px;
+}
+
+.hb-book-erp-card {
+    padding: 56px;
+}
+
+.hb-prefooter {
+    padding: 96px 64px;
+}
