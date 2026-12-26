@@ -84,4 +84,15 @@ document.addEventListener('DOMContentLoaded', () => {
   } else {
     revealTargets.forEach((el) => el.classList.add('is-visible'));
   }
+
+  const torchCards = document.querySelectorAll('.hb-mosaic-card, .hb-feature-card, .hb-gallery-item, .hb-blog-card, .hb-prefooter');
+  if (torchCards.length) {
+    document.addEventListener('mousemove', (e) => {
+      torchCards.forEach((card) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+        card.style.setProperty('--my', `${e.clientY - r.top}px`);
+      });
+    });
+  }
 });
