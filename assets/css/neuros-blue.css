@@ -794,3 +794,19 @@ html, body {
     line-height: 1.75;
     padding-bottom: 32px;
 }
+
+
+/* ==========================================================================
+   Staggered One-by-One Reveal (1.3s Smooth)
+   ========================================================================== */
+.hb-reveal-item {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 1.3s cubic-bezier(0.22, 1, 0.36, 1), transform 1.3s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+}
+
+.hb-reveal-item.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}

@@ -134,3 +134,70 @@ document.addEventListener('DOMContentLoaded', () => {
     el.addEventListener('mouseleave', () => { cOuter.classList.remove('is-hover'); cInner.classList.remove('is-hover'); });
   });
 });
+
+
+/* ==========================================================================
+   Staggered One-by-One Reveal & Section-Edge Scroll Physics
+   ========================================================================== */
+(function () {
+    // 1. Tag child elements inside sections for one-by-one staggered reveal
+    const sections = document.querySelectorAll('section, footer');
+    sections.forEach((sec) => {
+        if (sec.classList.contains('hb-hero')) return;
+        const targets = sec.querySelectorAll('h2, h3, p, .hb-feature-card, .hb-step, .hb-faq-item, .hb-blog-card, .hb-btn-grad, .hb-book-erp-card, .hb-footer-grid > div');
+        targets.forEach((el, idx) => {
+            el.classList.add('hb-reveal-item');
+            el.dataset.staggerIdx = String(Math.min(idx, 8));
+        });
+    });
+
+    const staggerObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const el = entry.target;
+            const idx = parseInt(el.dataset.staggerIdx || '0', 10);
+            const delayMs = 250 + idx * 160;
+            setTimeout(() => {
+                el.classList.add('is-visible');
+            }, delayMs);
+            staggerObserver.unobserve(el);
+        });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.hb-reveal-item').forEach((el) => staggerObserver.observe(el));
+
+    // 2. Subtle section-edge resistance + smooth glide (non-blocking)
+    let isTouchOrReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches || ('ontouchstart' in window);
+    if (!isTouchOrReduced) {
+        let targetY = window.scrollY;
+        let currentY = window.scrollY;
+        let rafId = null;
+
+        function animateScroll() {
+            const diff = targetY - currentY;
+            if (Math.abs(diff) < 0.5) {
+                currentY = targetY;
+                window.scrollTo(0, currentY);
+                rafId = null;
+                return;
+            }
+            // Slight resistance near section boundaries, faster glide in between
+            currentY += diff * 0.11;
+            window.scrollTo(0, currentY);
+            rafId = requestAnimationFrame(animateScroll);
+        }
+
+        window.addEventListener('wheel', (e) => {
+            const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+            // Subtle edge damping when approaching a section top
+            const nearEdge = Array.from(sections).some((s) => Math.abs(s.getBoundingClientRect().top) < 60);
+            const factor = nearEdge ? 0.55 : 1.15;
+            targetY = Math.max(0, Math.min(maxScroll, targetY + e.deltaY * factor));
+            if (!rafId) {
+                currentY = window.scrollY;
+                rafId = requestAnimationFrame(animateScroll);
+            }
+            e.preventDefault();
+        }, { passive: false });
+    }
+})();
