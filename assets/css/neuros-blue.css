@@ -543,3 +543,76 @@ body:hover .hb-prefooter::before { opacity: 1; }
         align-items: flex-start;
     }
 }
+
+
+/* ==========================================================================
+   Clean 01/02/03 Typography, Stronger Border Reflection & Larger Scale
+   ========================================================================== */
+html {
+    font-size: 17.5px;
+}
+
+body {
+    font-size: 17.5px;
+    line-height: 1.7;
+}
+
+.hb-container {
+    max-width: 1380px;
+}
+
+/* Clean, crisp 01 / 02 / 03 numbers without jagged text-stroke */
+.hb-step-num {
+    -webkit-text-stroke: 0 !important;
+    color: rgba(37, 99, 235, 0.22) !important;
+    font-family: 'Sora', sans-serif;
+    font-weight: 700;
+    font-size: 54px;
+    line-height: 1;
+    letter-spacing: -0.03em;
+}
+
+.hb-step {
+    position: relative;
+    padding: 22px 24px;
+    border-radius: 18px;
+    border: 1px solid rgba(37, 99, 235, 0.12);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Stronger Mouse Torchlight Border Reflection on Cards & Images */
+.hb-step::before,
+.hb-feature-card::before,
+.hb-blog-card::before,
+.hb-faq-item::before,
+.hb-book-erp-card::before,
+.hb-prefooter::before,
+.hb-mission-media::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1.5px;
+    background: radial-gradient(
+        480px circle at var(--mx, 50%) var(--my, 50%),
+        rgba(56, 189, 248, 0.85),
+        rgba(37, 99, 235, 0.45) 40%,
+        transparent 75%
+    );
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+
+.hb-step:hover::before,
+.hb-feature-card:hover::before,
+.hb-blog-card:hover::before,
+.hb-faq-item:hover::before,
+.hb-book-erp-card:hover::before,
+.hb-prefooter:hover::before,
+.hb-mission-media:hover::before {
+    opacity: 1;
+}
