@@ -156,13 +156,13 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!entry.isIntersecting) return;
             const el = entry.target;
             const idx = parseInt(el.dataset.staggerIdx || '0', 10);
-            const delayMs = 250 + idx * 160;
+            const delayMs = 40 + idx * 70;
             setTimeout(() => {
                 el.classList.add('is-visible');
             }, delayMs);
             staggerObserver.unobserve(el);
         });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.05 });
 
     document.querySelectorAll('.hb-reveal-item').forEach((el) => staggerObserver.observe(el));
 
