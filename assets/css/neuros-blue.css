@@ -829,8 +829,14 @@ html, body {
     padding-top: 4px;
 }
 
-.hb-faq-item:not(.is-open) .hb-faq-answer {
+.hb-faq-item:not(.is-open):not(.active):not(.open) .hb-faq-answer {
     display: none;
+}
+
+.hb-faq-item.is-open .hb-faq-answer,
+.hb-faq-item.active .hb-faq-answer,
+.hb-faq-item.open .hb-faq-answer {
+    display: block;
 }
 
 @media (max-width: 767px) {
