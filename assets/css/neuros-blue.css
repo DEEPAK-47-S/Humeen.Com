@@ -396,3 +396,150 @@ body:hover .hb-prefooter::before { opacity: 1; }
         padding-left: 0;
     }
 }
+
+
+/* ==========================================================================
+   Exact Neuros Home 4 Proportions (FAQ, Features, How-It-Works, Blog, Footer)
+   ========================================================================== */
+
+/* 1. FAQ Card Container (#f0f2f4, 20px radius, 2-col offset layout) */
+#faq-section .hb-container {
+    background: #f0f2f4;
+    border-radius: 20px;
+    padding: 64px 48px;
+}
+
+.hb-faq-item {
+    display: block;
+    background: transparent;
+    border-bottom: 1px solid rgba(17, 17, 17, 0.12);
+    border-radius: 0;
+    padding: 0;
+}
+
+.hb-faq-trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 28px 0;
+    font-size: clamp(20px, 2vw, 24px);
+    font-weight: 500;
+    color: #111111;
+}
+
+.hb-faq-num {
+    display: inline-block;
+    min-width: 120px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #111111;
+}
+
+.hb-faq-answer {
+    padding: 0 0 28px 120px;
+    font-size: 15px;
+    line-height: 1.75;
+    color: #4b5563;
+}
+
+/* 2. Features 4-Column Clean Grid */
+.hb-features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 40px 32px;
+}
+
+.hb-feature-card {
+    background: transparent !important;
+    border: 1px solid transparent;
+    padding: 16px;
+    border-radius: 16px;
+}
+
+.hb-feature-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: #f0f2f4;
+    color: #2563eb;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+/* 3. Blog Section */
+.hb-blog-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 48px;
+}
+
+.hb-blog-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+}
+
+.hb-blog-card {
+    border-radius: 20px;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid rgba(17, 17, 17, 0.08);
+}
+
+.hb-blog-thumb img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+/* 4. Pre-Footer + Seamless Dark Footer */
+.hb-prefooter {
+    margin: 0 40px;
+    padding: 80px 56px;
+    border-radius: 24px 24px 0 0;
+    background: radial-gradient(circle at 80% 50%, rgba(37, 99, 235, 0.55) 0%, rgba(14, 165, 233, 0.25) 35%, #111111 75%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.hb-prefooter h2 {
+    font-size: clamp(30px, 3.6vw, 48px);
+    max-width: 560px;
+    color: #ffffff;
+    margin: 0;
+}
+
+.hb-footer {
+    margin: 0 40px 24px;
+    border-radius: 0 0 24px 24px;
+    background: #111111;
+    padding: 64px 56px 36px;
+}
+
+@media (max-width: 991px) {
+    .hb-features-grid,
+    .hb-blog-grid {
+        grid-template-columns: 1fr;
+    }
+    .hb-faq-num {
+        min-width: 48px;
+    }
+    .hb-faq-answer {
+        padding-left: 0;
+    }
+    .hb-prefooter,
+    .hb-footer {
+        margin: 0 16px;
+        padding: 40px 24px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
