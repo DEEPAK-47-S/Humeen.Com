@@ -295,3 +295,104 @@ body:hover .hb-prefooter::before { opacity: 1; }
   .hb-prompt-submit { width: 100%; justify-content: center; }
   .hb-prefooter { padding: 44px 24px; }
 }
+
+
+/* ==========================================================================
+   Neuros Home 4 Exact Header, Large FAQ & Book 15 Min Call + ERP Card
+   ========================================================================== */
+.hb-header {
+    background: #111111;
+    border-radius: 0 0 24px 24px;
+    border-bottom: 1px solid rgba(56, 107, 183, 0.25);
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+}
+
+.hb-nav-link {
+    padding: 10px 20px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.hb-nav-link.active {
+    background: #ffffff;
+    color: #111111 !important;
+}
+
+/* Larger Neuros-style FAQ */
+.hb-faq-list {
+    max-width: 1040px;
+    margin: 0 auto 48px;
+}
+
+.hb-faq-item {
+    border-bottom: 1px solid rgba(17, 17, 17, 0.12);
+    padding: 6px 20px;
+    border-radius: 16px;
+    transition: border-color 0.35s ease, background 0.35s ease;
+}
+
+.hb-faq-trigger {
+    font-size: clamp(20px, 2.1vw, 26px);
+    font-weight: 600;
+    padding: 26px 0;
+    line-height: 1.35;
+}
+
+.hb-faq-num {
+    font-size: 15px;
+    font-weight: 700;
+    color: #2563eb;
+    margin-right: 18px;
+}
+
+.hb-faq-answer {
+    font-size: 16px;
+    line-height: 1.7;
+    padding-bottom: 24px;
+    padding-left: 38px;
+}
+
+/* Book a 15 Min Call + Visit Our ERP Website Card */
+.hb-book-erp-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    padding: 48px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #0b132b 0%, #1e3a8a 55%, #0ea5e9 100%);
+    border: 1px solid rgba(56, 107, 183, 0.35);
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.18);
+}
+
+.hb-book-erp-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+}
+
+.hb-btn-grad--outline {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+@media (max-width: 767px) {
+    .hb-book-erp-card {
+        padding: 32px 24px;
+    }
+    .hb-faq-trigger {
+        font-size: 18px;
+        padding: 20px 0;
+    }
+    .hb-faq-answer {
+        padding-left: 0;
+    }
+}
