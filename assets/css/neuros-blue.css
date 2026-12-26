@@ -861,3 +861,26 @@ html, body {
         display: inline-flex !important;
     }
 }
+
+
+/* ==========================================================================
+   Contact Page Fixes: Single-Arrow Select Dropdowns & Visible Submit Button
+   ========================================================================== */
+.hb-form-card select,
+select.hb-input,
+select.form-select {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding-right: 36px !important;
+}
+
+.hb-form-card button[type="submit"],
+.hb-form-card .hb-btn-grad {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
