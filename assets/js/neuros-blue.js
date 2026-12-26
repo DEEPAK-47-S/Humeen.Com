@@ -166,38 +166,24 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document.querySelectorAll('.hb-reveal-item').forEach((el) => staggerObserver.observe(el));
 
-    // 2. Subtle section-edge resistance + smooth glide (non-blocking)
-    let isTouchOrReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches || ('ontouchstart' in window);
-    if (!isTouchOrReduced) {
-        let targetY = window.scrollY;
-        let currentY = window.scrollY;
-        let rafId = null;
-
-        function animateScroll() {
-            const diff = targetY - currentY;
-            if (Math.abs(diff) < 0.5) {
-                currentY = targetY;
-                window.scrollTo(0, currentY);
-                rafId = null;
-                return;
+    // 2. Buttery-smooth 120fps inertia scrolling via Lenis
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const s = document.createElement('script');
+        s.src = 'https://unpkg.com/lenis@1.1.18/dist/lenis.min.js';
+        s.onload = function () {
+            if (typeof Lenis === 'undefined') return;
+            const lenis = new Lenis({
+                lerp: 0.085,
+                smoothWheel: true,
+                wheelMultiplier: 1.0,
+                touchMultiplier: 1.5
+            });
+            function raf(time) {
+                lenis.raf(time);
+                requestAnimationFrame(raf);
             }
-            // Slight resistance near section boundaries, faster glide in between
-            currentY += diff * 0.11;
-            window.scrollTo(0, currentY);
-            rafId = requestAnimationFrame(animateScroll);
-        }
-
-        window.addEventListener('wheel', (e) => {
-            const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
-            // Subtle edge damping when approaching a section top
-            const nearEdge = Array.from(sections).some((s) => Math.abs(s.getBoundingClientRect().top) < 60);
-            const factor = nearEdge ? 0.55 : 1.15;
-            targetY = Math.max(0, Math.min(maxScroll, targetY + e.deltaY * factor));
-            if (!rafId) {
-                currentY = window.scrollY;
-                rafId = requestAnimationFrame(animateScroll);
-            }
-            e.preventDefault();
-        }, { passive: false });
+            requestAnimationFrame(raf);
+        };
+        document.head.appendChild(s);
     }
 })();
