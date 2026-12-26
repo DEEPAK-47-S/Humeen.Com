@@ -844,3 +844,20 @@ html, body {
         min-width: 44px;
     }
 }
+
+
+/* ==========================================================================
+   Laptop/PC Only Full Header (>1024px), Tablet/Mobile Menu (<=1024px) & White Logo
+   ========================================================================== */
+.hb-logo img {
+    filter: brightness(0) invert(1) !important;
+}
+
+@media (max-width: 1024px) {
+    .hb-nav {
+        display: none !important;
+    }
+    .hb-mobile-toggle {
+        display: inline-flex !important;
+    }
+}
