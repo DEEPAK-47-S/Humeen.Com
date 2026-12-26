@@ -1,414 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
-<!--<< Header Area >>-->
-
 <head>
-    <!-- ========== Meta Tags ========== -->
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="author" content="Gramentheme">
-    <meta name="description" content="Humeen - Creative Agency Template">
-    <!-- ======== Page title ============ -->
-    <title>Blog - Humeen</title>
-    <!--<< Favcion >>-->
-    <link rel="shortcut icon" href="assets/img/favicon.svg">
-    <link rel="icon" type="image/png" href="/favicon.png">
-    <!--<< Bootstrap min.css >>-->
+    <meta name="description" content="Insights on influencer marketing, creative production, performance ads, and brand growth from Humeen.">
+    <title>Blog | Humeen</title>
+    <link rel="shortcut icon" href="assets/img/humeen-logo.png">
+    <link rel="icon" type="image/png" href="assets/img/humeen-logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-    <!--<< All Min Css >>-->
     <link rel="stylesheet" href="assets/css/all.min.css">
-    <!--<< Animate.css >>-->
-    <link rel="stylesheet" href="assets/css/animate.css">
-    <!--<< Icomoon.css >>-->
-    <link rel="stylesheet" href="assets/css/icomoon.css">
-    <!--<< Magnific Popup.css >>-->
-    <link rel="stylesheet" href="assets/css/magnific-popup.css">
-    <!--<< MeanMenu.css >>-->
-    <link rel="stylesheet" href="assets/css/meanmenu.css">
-    <!--<< Swiper Bundle.css >>-->
-    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
-    <!--<< Nice Select.css >>-->
-    <link rel="stylesheet" href="assets/css/nice-select.css">
-    <!--<< Tabler Icon.css >>-->
-    <link rel="stylesheet" href="assets/css/tabler-icons.min.css">
-    <!--<< Color.css >>-->
-    <link rel="stylesheet" href="assets/css/color.css">
-    <!--<< Main.css >>-->
-    <link rel="stylesheet" href="assets/css/main.css">
-    <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f)}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"2bCHHXQJRr4YzTgDYmnENL",debug:true});</script>
+    <link rel="stylesheet" href="assets/css/neuros-blue.css">
 </head>
-
 <body>
+    <button id="hbScrollTop" class="hb-scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-chevron-up"></i></button>
 
-    <!-- Back To Top Start -->
-    <button id="back-top" class="back-to-top">
-        <i class="fa-regular fa-arrow-up"></i>
-    </button>
-
-    <!--<< Mouse Cursor Start >>-->
-    <div class="mouse-cursor cursor-outer"></div>
-    <div class="mouse-cursor cursor-inner"></div>
-
-    <!-- Offcanvas Area Start -->
-    <div class="fix-area">
-        <div class="offcanvas__info style-2">
-            <div class="offcanvas__wrapper">
-                <div class="effect-style"></div>
-                <div class="offcanvas__content">
-                    <div class="offcanvas__top d-flex justify-content-end align-items-center">
-                        <div class="offcanvas__close">
-                            <button class="close-btn">
-                                close
-                            </button>
-                        </div>
-                    </div>
-                    <div class="mobile-menus"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="offcanvas__overlay"></div>
-
-    <!-- Header Section Start -->
-    <header id="header-sticky" class="header-1 header-2">
-        <div class="container-fluid">
-            <div class="mega-menu-wrapper">
-                <div class="header-main">
-                    <div class="logo">
-                        <a href="home" class="header-logo"
-                            style="font-family: 'Teko', sans-serif; font-size: 38px; font-weight: 700; color: #fff; text-transform: uppercase; letter-spacing: 1px; line-height: 1; display: inline-block;">
-                            Humeen
-                        </a>
-                    </div>
-                    <p>
-                        Email : <a href="mailto:hey@humeen.com">hey@humeen.com</a>
-                    </p>
-                    <div class="mean__menu-wrapper">
-                        <div class="main-menu">
-                            <nav id="mobile-menus">
-                                <ul>
-                                    <li>
-                                        <a href="home">Home</a>
-                                    </li>
-                                    <li>
-                                        <a href="home#about-section">About Us</a>
-                                    </li>
-                                    <li>
-                                        <a href="service">Services</a>
-                                    </li>
-
-                                    <li>
-                                        <a href="contact">Contact</a>
-                                    </li>
-                                </ul>
-                            </nav>
-                        </div>
-                    </div>
-                    <div class="header-right d-flex justify-content-end align-items-center">
-                        <div class="header__hamburger d-block my-auto">
-                            <div class="sidebar__toggle">
-                                <div class="theme-btn">
-                                    <span class="icon-1">
-                                        <img src="assets/img/icon/10.svg" alt="img">
-                                    </span>
-                                    Menu
-                                    <span class="icon-2">
-                                        <img src="assets/img/icon/11.svg" alt="img">
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+    <header class="hb-header scrolled">
+        <div class="hb-header-inner">
+            <div class="hb-header-left"><a href="home.html" class="hb-logo"><img src="assets/img/humeen-logo.png" alt="Humeen"><span>HUMEEN</span></a></div>
+            <nav class="hb-nav" aria-label="Primary Navigation">
+                <a href="home.html" class="hb-nav-link">Home</a>
+                <a href="home.html#about-section" class="hb-nav-link">About</a>
+                <a href="service.html" class="hb-nav-link">Services</a>
+                <a href="blog.html" class="hb-nav-link active">Blog</a>
+                <a href="contact.html" class="hb-nav-link">Contact</a>
+            </nav>
+            <div class="hb-header-right">
+                <a href="contact.html" class="hb-btn-grad">Get in touch <i class="fa-solid fa-arrow-right"></i></a>
+                <button id="hbMobileToggle" class="hb-mobile-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
             </div>
         </div>
     </header>
 
-    <div id="smooth-wrapper">
-        <div id="smooth-content">
-            <!-- Breadcrumb-wrapper Start -->
-            <div class="breadcrumb-wrapper bg-cover" style="background-image: url('assets/img/testimonial/bg.jpg');">
-                <div class="container">
-                    <div class="page-heading">
-                        <div class="breadcrumb-sub-title">
-                            <h1 class="wow fadeInUp" data-wow-delay=".3s">Blog Standard</h1>
-                        </div>
-                        <ul class="breadcrumb-items wow fadeInUp" data-wow-delay=".5s">
-                            <li>
-                                <a href="home">
-                                    <i class="fa-regular fa-house"></i>
-                                    Home
-                                </a>
-                            </li>
-                            <li>
-                                <i class="fa-solid fa-slash-forward"></i>
-                            </li>
-                            <li>
-                                Blog Standard
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+    <aside id="hbMobileDrawer" class="hb-mobile-drawer" aria-label="Mobile Navigation">
+        <div class="d-flex justify-content-between align-items-center"><a href="home.html" class="hb-logo"><img src="assets/img/humeen-logo.png" alt="Humeen"><span>HUMEEN</span></a><button id="hbMobileClose" class="hb-search-close" aria-label="Close menu">&times;</button></div>
+        <nav class="hb-mobile-nav">
+            <a href="home.html">Home</a><a href="home.html#about-section">About Us</a><a href="service.html">Services</a><a href="blog.html" class="active">Blog</a><a href="contact.html">Contact</a>
+        </nav>
+    </aside>
 
-            <!-- News Standard Section Start -->
-            <section class="news-standard-section section-padding">
-                <div class="container">
-                    <div class="row g-4">
-                        <div class="col-12 col-lg-8">
-                            <div class="news-standard-items">
-                                <div class="thumb">
-                                    <img src="assets/img/news/04.jpg" alt="blog post thumbnail">
-                                </div>
-                                <div class="content">
-                                    <ul class="cat-list">
-                                        <li>
-                                            <a href="news-details">BRANDING</a>
-                                        </li>
-                                        <li>
-                                            <span>05 September 2025</span>
-                                        </li>
-                                    </ul>
-                                    <h3><a href="news-details">How digital agencies drive business success and growth</a></h3>
-                                    <a href="news-details" class="theme-btn">
-                                        <span class="icon-1">
-                                            <img src="assets/img/icon/10.svg" alt="img">
-                                        </span>
-                                        Read more
-                                        <span class="icon-2">
-                                            <img src="assets/img/icon/11.svg" alt="img">
-                                        </span>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="news-standard-items">
-                                <div class="thumb">
-                                    <img src="assets/img/news/05.jpg" alt="blog post thumbnail">
-                                </div>
-                                <div class="content">
-                                    <ul class="cat-list">
-                                        <li>
-                                            <a href="news-details">MARKETING</a>
-                                        </li>
-                                        <li>
-                                            <span>05 September 2025</span>
-                                        </li>
-                                    </ul>
-                                    <h3><a href="news-details">Choosing the right digital agency for business growth</a></h3>
-                                    <a href="news-details" class="theme-btn">
-                                        <span class="icon-1">
-                                            <img src="assets/img/icon/10.svg" alt="img">
-                                        </span>
-                                        Read more
-                                        <span class="icon-2">
-                                            <img src="assets/img/icon/11.svg" alt="img">
-                                        </span>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="news-standard-items">
-                                <div class="thumb">
-                                    <img src="assets/img/news/06.jpg" alt="blog post thumbnail">
-                                </div>
-                                <div class="content">
-                                    <ul class="cat-list">
-                                        <li>
-                                            <a href="news-details">DESIGN</a>
-                                        </li>
-                                        <li>
-                                            <span>05 September 2025</span>
-                                        </li>
-                                    </ul>
-                                    <h3><a href="news-details">The art of minimalist layouts in startups</a></h3>
-                                    <a href="news-details" class="theme-btn">
-                                        <span class="icon-1">
-                                            <img src="assets/img/icon/10.svg" alt="img">
-                                        </span>
-                                        Read more
-                                        <span class="icon-2">
-                                            <img src="assets/img/icon/11.svg" alt="img">
-                                        </span>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="page-nav-wrap pt-5">
-                                <ul>
-                                    <li><a class="page-numbers" href="#">01</a></li>
-                                    <li><a class="page-numbers" href="#">02</a></li>
-                                    <li><a class="page-numbers" href="#">03</a></li>
-                                    <li><a class="page-numbers" href="#"><i class="fa-solid fa-chevron-right"></i></a></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="col-12 col-lg-4">
-                            <div class="main-sidebar sticky-style">
-                                <div class="single-sidebar-widget">
-                                    <div class="wid-title">
-                                        <h4>Search Here</h4>
-                                    </div>
-                                    <div class="search-widget">
-                                        <form action="#">
-                                            <input type="text" placeholder="Search...">
-                                            <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
-                                        </form>
-                                    </div>
-                                </div>
-                                <div class="single-sidebar-widget">
-                                    <div class="wid-title">
-                                        <h4>Categories</h4>
-                                    </div>
-                                    <div class="news-widget-categories">
-                                        <ul>
-                                            <li><a href="news-details">Agency</a> <span>(03)</span></li>
-                                            <li><a href="news-details">Business</a> <span>(01)</span></li>
-                                            <li class="active"><a href="news-details">Development</a> <span>(05)</span></li>
-                                            <li><a href="news-details">UI UX Design</a> <span>(02)</span></li>
-                                            <li><a href="news-details">Marketing</a> <span>(04)</span></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                                <div class="single-sidebar-widget">
-                                    <div class="wid-title">
-                                        <h3>Recent Post</h3>
-                                    </div>
-                                    <div class="recent-post-area">
-                                        <div class="recent-items">
-                                            <div class="recent-thumb">
-                                                <img src="assets/img/news/04.jpg" alt="recent post thumb" style="width: 70px; height: 70px; object-fit: cover;">
-                                            </div>
-                                            <div class="recent-content">
-                                                <h6>
-                                                    <a href="news-details">
-                                                        How digital agencies drive business success
-                                                    </a>
-                                                </h6>
-                                                <ul>
-                                                    <li>
-                                                        March 26, 2025
-                                                    </li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <div class="recent-items">
-                                            <div class="recent-thumb">
-                                                <img src="assets/img/news/05.jpg" alt="recent post thumb" style="width: 70px; height: 70px; object-fit: cover;">
-                                            </div>
-                                            <div class="recent-content">
-                                                <h6>
-                                                    <a href="news-details">
-                                                        Building high-impact growth marketing strategies
-                                                    </a>
-                                                </h6>
-                                                <ul>
-                                                    <li>
-                                                        March 20, 2025
-                                                    </li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <div class="recent-items">
-                                            <div class="recent-thumb">
-                                                <img src="assets/img/news/06.jpg" alt="recent post thumb" style="width: 70px; height: 70px; object-fit: cover;">
-                                            </div>
-                                            <div class="recent-content">
-                                                <h6>
-                                                    <a href="news-details">
-                                                        The art of minimalist layouts in startups
-                                                    </a>
-                                                </h6>
-                                                <ul>
-                                                    <li>
-                                                        March 14, 2025
-                                                    </li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="single-sidebar-widget">
-                                    <div class="wid-title">
-                                        <h4>Tag Cloud</h4>
-                                    </div>
-                                    <div class="news-widget-categories">
-                                        <div class="tagcloud">
-                                            <a href="news-details">Business</a>     
-                                            <a href="news-details">Analysis</a>
-                                            <a href="news-details">Technology</a>
-                                            <a href="news-details">Brand</a>
-                                            <a href="news-details">Experience</a>
-                                            <a href="news-details">Creative</a>
-                                            <a href="news-details">Design</a>
-                                            <a href="news-details">Awards</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Footer Section Start -->
-            <footer class="footer-section">
-                <div class="container custom-container">
-                    <div class="footer-wrapper style-2">
-                        <div class="footer-wrapper-items">
-                            <div class="footer-social-contact wow fadeInUp" data-wow-delay=".3s">
-                                <ul class="contact-list">
-                                    <li>
-                                        <a href="mailto:hey@humeen.com">hey@humeen.com</a>
-                                    </li>
-                                    <li>
-                                        <a href="mailto:sales@humeen.cloud">sales@humeen.cloud</a>
-                                    </li>
-                                </ul>
-                                <div class="social-icon d-flex align-items-center">
-                                    <a href="https://www.facebook.com/profile.php?id=61580547124915" target="_blank"><i class="fab fa-facebook-f"></i></a>
-                                    <a href="https://www.instagram.com/humeenofficial/?hl=en" target="_blank"><i class="fab fa-instagram"></i></a>
-                                    <a href="https://www.linkedin.com/company/humeen/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                                    <a href="https://www.youtube.com/@humeenofficial" target="_blank"><i class="fab fa-youtube"></i></a>
-                                </div>
-                            </div>
-                            <div class="footer-links wow fadeInUp" data-wow-delay=".5s">
-                                <a href="privacy-policy">Privacy Policy</a>
-                                <span class="separator">|</span>
-                                <a href="terms-conditions">Terms & Conditions</a>
-                            </div>
-                            <p class="wow fadeInUp" data-wow-delay=".7s">
-                                ©2026 <br>
-                                Humeen <br>
-                                all rights reserved
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </footer>
-
+    <section class="hb-about-wrap" style="padding: 150px 0 90px; text-align: center;">
+        <div class="hb-container">
+            <span class="hb-eyebrow" style="color: #38bdf8;">/ blog /</span>
+            <h1 class="hb-hero-title" style="margin-bottom: 14px;">Insights, Playbooks &amp; Growth Stories</h1>
+            <p class="hb-hero-subtitle" style="margin-bottom: 0;">Practical strategies on influencer production, video storytelling, and performance marketing.</p>
         </div>
-    </div>
+    </section>
 
-    <!--<< All JS Plugins >>-->
-    <script src="assets/js/jquery-3.7.1.min.js"></script>
-    <script src="assets/js/viewport.jquery.js"></script>
+    <section class="hb-section hb-grid-bg">
+        <div class="hb-container">
+            <div class="hb-blog-grid">
+                <article class="hb-blog-card">
+                    <a href="news-details.html" class="hb-blog-thumb d-block"><img src="assets/img/news/04.jpg" alt="Influencer Production"></a>
+                    <div class="hb-blog-body">
+                        <div class="hb-blog-meta">Insights &bull; Humeen Editorial</div>
+                        <h3><a href="news-details.html">How Influencer Production Drives Measurable ROI for Modern Brands</a></h3>
+                        <p style="color: var(--hb-text-muted); font-size: 14px;">Discover how structured creator partnerships and short-form video funnels outperform traditional static ads.</p>
+                        <div class="hb-blog-tags"><span class="hb-tag">Influencers</span><span class="hb-tag">Growth</span></div>
+                    </div>
+                </article>
+                <article class="hb-blog-card">
+                    <a href="news-details.html" class="hb-blog-thumb d-block"><img src="assets/img/news/05.jpg" alt="Creative Funnels"></a>
+                    <div class="hb-blog-body">
+                        <div class="hb-blog-meta">Strategy &bull; Humeen Editorial</div>
+                        <h3><a href="news-details.html">Building High-Converting Creative Funnels in 2026</a></h3>
+                        <p style="color: var(--hb-text-muted); font-size: 14px;">A practical breakdown of hook testing, landing page speed, and full-funnel attribution for D2C teams.</p>
+                        <div class="hb-blog-tags"><span class="hb-tag">Performance</span><span class="hb-tag">Strategy</span></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="hb-footer">
+        <div class="hb-container">
+            <div class="hb-subfooter"><div>&copy;2026 Humeen. All rights reserved.</div><div class="hb-subfooter-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-conditions.html">Terms &amp; Conditions</a></div></div>
+        </div>
+    </footer>
     <script src="assets/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/parallax.js"></script>
-    <script src="assets/js/gsap.js"></script>
-    <script src="assets/js/gsap-scroll-to-plugin.js"></script>
-    <script src="assets/js/gsap-scroll-smoother.js"></script>
-    <script src="assets/js/gsap-scroll-trigger.js"></script>
-    <script src="assets/js/gsap-split-text.js"></script>
-    <script src="assets/js/jquery.nice-select.min.js"></script>
-    <script src="assets/js/jquery.waypoints.js"></script>
-    <script src="assets/js/jquery.counterup.min.js"></script>
-    <script src="assets/js/swiper-bundle.min.js"></script>
-    <script src="assets/js/jquery.meanmenu.min.js"></script>
-    <script src="assets/js/jquery.magnific-popup.min.js"></script>
-    <script src="assets/js/animation.js"></script>
-    <script src="assets/js/wow.min.js"></script>
-    <script src="assets/js/customer-gsap-animation.js"></script>
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/neuros-blue.js"></script>
 </body>
-
 </html>

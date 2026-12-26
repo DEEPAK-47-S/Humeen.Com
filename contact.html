@@ -4,208 +4,84 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Contact Humeen - Creative Digital Agency & Influencer Production Company in India.">
-    <title>Contact Us - Humeen</title>
+    <meta name="description" content="Get in touch with Humeen for influencer marketing, video production, branding, web development, and performance marketing.">
+    <title>Contact | Humeen</title>
     <link rel="shortcut icon" href="assets/img/humeen-logo.png">
     <link rel="icon" type="image/png" href="assets/img/humeen-logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/main.css">
-    <link rel="stylesheet" href="assets/css/humeen-hero.css">
-    <style>
-      body {
-        background: #0a0a0c !important;
-        color: #ffffff !important;
-      }
-      .hm-contact-hero {
-        padding: 135px 24px 60px;
-        text-align: center;
-      }
-      .hm-contact-top-box {
-        max-width: 960px;
-        margin: 0 auto;
-        padding: 48px 32px;
-        border-radius: 24px;
-        background: linear-gradient(90deg, rgba(10, 10, 12, 0.88) 0%, rgba(15, 23, 42, 0.72) 50%, rgba(10, 10, 12, 0.88) 100%),
-                    url('assets/img/about/mission.jpg') center/cover no-repeat;
-        position: relative;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 20px;
-        flex-wrap: wrap;
-      }
-      .hm-torch-card {
-        position: relative;
-        border-radius: 20px;
-        background: rgba(255, 255, 255, 0.03);
-        padding: 28px;
-        transition: background 0.3s ease;
-      }
-      .hm-torch-card::before,
-      .hm-contact-top-box::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        border-radius: inherit;
-        padding: 2px;
-        background: radial-gradient(
-          420px circle at var(--mx, -999px) var(--my, -999px),
-          rgba(56, 189, 248, 1),
-          rgba(37, 99, 235, 0.55) 45%,
-          transparent 75%
-        );
-        -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-        -webkit-mask-composite: xor;
-        mask-composite: exclude;
-        z-index: 4;
-        pointer-events: none;
-        opacity: 0;
-        transition: opacity 0.25s ease;
-      }
-      body:hover .hm-torch-card::before,
-      body:hover .hm-contact-top-box::before {
-        opacity: 1;
-      }
-      .hm-input {
-        width: 100%;
-        padding: 13px 16px;
-        border-radius: 12px;
-        background: rgba(255, 255, 255, 0.06);
-        border: 1px solid rgba(255, 255, 255, 0.16);
-        color: #ffffff;
-        font-size: 14px;
-        outline: none;
-        transition: border-color 0.25s ease;
-      }
-      .hm-input:focus {
-        border-color: #38bdf8;
-      }
-      .hm-input option {
-        background: #111114;
-        color: #ffffff;
-      }
-      .hm-label {
-        display: block;
-        font-size: 13px;
-        font-weight: 600;
-        color: rgba(255, 255, 255, 0.85);
-        margin-bottom: 6px;
-      }
-    </style>
+    <link rel="stylesheet" href="assets/css/neuros-blue.css">
 </head>
 <body>
-    <!-- Header -->
-    <header class="hm-header">
-        <div class="hm-header-inner">
-            <a href="home.html" class="hm-logo">
-                <img src="assets/img/humeen-logo.png" alt="Humeen" class="hm-logo-img">
-                <span>HUMEEN</span>
-            </a>
-            <nav class="hm-nav" aria-label="Primary Navigation">
-                <a href="home.html">Home</a>
-                <a href="home.html#about-section">About Us</a>
-                <a href="home.html#services-section">Our Services</a>
-                <a href="home.html#mission-section">Our Mission &amp; Vision</a>
-                <a href="home.html#connection-section">Connection</a>
-                <a href="home.html#book-call-section">Book a 15min Call</a>
-                <a href="contact.html" class="active">Contact</a>
+    <button id="hbScrollTop" class="hb-scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+    <header class="hb-header scrolled">
+        <div class="hb-header-inner">
+            <div class="hb-header-left"><a href="home.html" class="hb-logo"><img src="assets/img/humeen-logo.png" alt="Humeen"><span>HUMEEN</span></a></div>
+            <nav class="hb-nav" aria-label="Primary Navigation">
+                <a href="home.html" class="hb-nav-link">Home</a>
+                <a href="home.html#about-section" class="hb-nav-link">About</a>
+                <a href="service.html" class="hb-nav-link">Services</a>
+                <a href="blog.html" class="hb-nav-link">Blog</a>
+                <a href="contact.html" class="hb-nav-link active">Contact</a>
             </nav>
-            <a href="home.html" class="hm-btn-touch">
-                <i class="fa-solid fa-house"></i> Home
-            </a>
+            <div class="hb-header-right">
+                <a href="contact.html" class="hb-btn-grad">Get in touch <i class="fa-solid fa-arrow-right"></i></a>
+                <button id="hbMobileToggle" class="hb-mobile-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+            </div>
         </div>
     </header>
 
-    <!-- Top Contact Box -->
-    <section class="hm-contact-hero">
-        <div class="hm-contact-top-box">
-            <h1 class="text-white m-0" style="font-size: clamp(32px, 4vw, 52px);">Contact</h1>
-            <a href="home.html" class="hm-glass-bar" style="width: auto; max-width: none;">
-                <span class="hm-glass-bar-text">Back to main website</span>
-                <span class="hm-glass-bar-btn"><i class="fa-solid fa-house"></i> HOME</span>
-            </a>
+    <aside id="hbMobileDrawer" class="hb-mobile-drawer" aria-label="Mobile Navigation">
+        <div class="d-flex justify-content-between align-items-center"><a href="home.html" class="hb-logo"><img src="assets/img/humeen-logo.png" alt="Humeen"><span>HUMEEN</span></a><button id="hbMobileClose" class="hb-search-close" aria-label="Close menu">&times;</button></div>
+        <nav class="hb-mobile-nav">
+            <a href="home.html">Home</a><a href="home.html#about-section">About Us</a><a href="service.html">Services</a><a href="blog.html">Blog</a><a href="contact.html" class="active">Contact</a>
+        </nav>
+    </aside>
+
+    <section class="hb-about-wrap" style="padding: 150px 0 90px; text-align: center;">
+        <div class="hb-container">
+            <span class="hb-eyebrow" style="color: #38bdf8;">/ contact /</span>
+            <h1 class="hb-hero-title" style="margin-bottom: 14px;">Let&rsquo;s Build Something Extraordinary</h1>
+            <p class="hb-hero-subtitle" style="margin-bottom: 0;">Tell us about your brand, campaign goals, and timeline. Our team will respond within 24 hours.</p>
         </div>
     </section>
 
-    <!-- Main Contact Grid -->
-    <section class="pb-5">
-        <div class="container">
-            <div class="row g-4 align-items-stretch">
-                <!-- Left: Office Address, Salary & Query, Email Us Anytime -->
-                <div class="col-lg-5 d-flex flex-column gap-4">
-                    <div class="hm-torch-card">
-                        <h5 class="text-white mb-2"><i class="fa-solid fa-location-dot me-2" style="color: #38bdf8;"></i>Office Address</h5>
-                        <p class="m-0" style="color: rgba(255,255,255,0.75); font-size: 14px;">Humeen Creative Digital Agency &amp; Influencer Production House, India</p>
-                    </div>
-                    <div class="hm-torch-card">
-                        <h5 class="text-white mb-2"><i class="fa-solid fa-phone me-2" style="color: #38bdf8;"></i>Salary &amp; Query</h5>
-                        <p class="m-0" style="color: rgba(255,255,255,0.75); font-size: 14px;">Sales &amp; Client Inquiries: <a href="mailto:sales@humeen.cloud" style="color: #38bdf8;">sales@humeen.cloud</a></p>
-                    </div>
-                    <div class="hm-torch-card">
-                        <h5 class="text-white mb-2"><i class="fa-solid fa-envelope me-2" style="color: #38bdf8;"></i>Email Us Anytime</h5>
-                        <p class="mb-1" style="font-size: 14px;"><a href="mailto:hey@humeen.com" style="color: #38bdf8;">hey@humeen.com</a></p>
-                        <p class="m-0" style="font-size: 14px;"><a href="mailto:sales@humeen.cloud" style="color: #38bdf8;">sales@humeen.cloud</a></p>
+    <section class="hb-section hb-grid-bg">
+        <div class="hb-container">
+            <div class="row g-4 align-items-start">
+                <div class="col-lg-5">
+                    <div class="p-4 rounded-4" style="background: #1f1f1f; color: #ffffff;">
+                        <span class="hb-eyebrow" style="color: #38bdf8;">/ reach us /</span>
+                        <h3 class="text-white mb-3">Direct Channels</h3>
+                        <p style="color: rgba(255,255,255,0.72); font-size: 14px;">Prefer email or a quick discovery call? Reach out directly to our creative &amp; growth team.</p>
+                        <hr style="border-color: rgba(255,255,255,0.12);">
+                        <p class="mb-2"><strong>General:</strong> <a href="mailto:hey@humeen.com" style="color: #38bdf8;">hey@humeen.com</a></p>
+                        <p class="mb-4"><strong>Sales:</strong> <a href="mailto:sales@humeen.cloud" style="color: #38bdf8;">sales@humeen.cloud</a></p>
+                        <div class="hb-social-row">
+                            <a href="https://www.facebook.com/profile.php?id=61580547124915" target="_blank" rel="noopener" class="hb-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/humeenofficial/?hl=en" target="_blank" rel="noopener" class="hb-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.linkedin.com/company/humeen/" target="_blank" rel="noopener" class="hb-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://www.youtube.com/@humeenofficial" target="_blank" rel="noopener" class="hb-social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Right: Ready to Get Started Form -->
                 <div class="col-lg-7">
-                    <form class="hm-torch-card h-100" action="contact.php" method="POST">
-                        <h3 class="text-white mb-4">Ready to Get Started</h3>
+                    <form class="p-4 p-md-5 rounded-4 bg-white border" action="contact.php" method="POST">
                         <div class="row g-3">
-                            <div class="col-md-6">
-                                <label class="hm-label" for="first_name">First Name *</label>
-                                <input id="first_name" type="text" name="first_name" class="hm-input" placeholder="First Name" required>
-                            </div>
-                            <div class="col-md-6">
-                                <label class="hm-label" for="phone">Phone Number *</label>
-                                <input id="phone" type="tel" name="phone" class="hm-input" placeholder="+91 98765 43210" required>
-                            </div>
-                            <div class="col-12">
-                                <label class="hm-label" for="email">Email Address *</label>
-                                <input id="email" type="email" name="email" class="hm-input" placeholder="you@company.com" required>
-                            </div>
-                            <div class="col-md-4">
-                                <label class="hm-label" for="service">Service Needed *</label>
-                                <select id="service" name="service" class="hm-input" required>
-                                    <option value="">Select Service</option>
-                                    <option value="SEO">Search Engine Optimization</option>
-                                    <option value="Influencer Production">Influencer Production</option>
-                                    <option value="Social Media Marketing">Social Media Marketing</option>
-                                    <option value="Content Marketing">Content Marketing</option>
-                                    <option value="Website Development">Website Development</option>
-                                </select>
-                            </div>
-                            <div class="col-md-4">
-                                <label class="hm-label" for="budget">Monthly Budget *</label>
-                                <select id="budget" name="budget" class="hm-input" required>
-                                    <option value="">Select Budget</option>
-                                    <option value="Under ₹50,000">Under ₹50,000</option>
-                                    <option value="₹50,000 - ₹1,50,000">₹50,000 - ₹1,50,000</option>
-                                    <option value="₹1,50,000 - ₹5,00,000">₹1,50,000 - ₹5,00,000</option>
-                                    <option value="₹5,00,000+">₹5,00,000+</option>
-                                </select>
-                            </div>
-                            <div class="col-md-4">
-                                <label class="hm-label" for="timeline">Timeline / Launch *</label>
-                                <select id="timeline" name="timeline" class="hm-input" required>
-                                    <option value="">Select Timeline</option>
-                                    <option value="Immediate">Immediate</option>
-                                    <option value="Within 2 Weeks">Within 2 Weeks</option>
-                                    <option value="Within 1 Month">Within 1 Month</option>
-                                    <option value="Flexible">Flexible</option>
-                                </select>
-                            </div>
-                            <div class="col-12">
-                                <label class="hm-label" for="message">Message *</label>
-                                <textarea id="message" name="message" rows="4" class="hm-input" placeholder="Tell us about your project..." required></textarea>
-                            </div>
-                            <div class="col-12 mt-3">
-                                <button type="submit" class="hm-btn-touch" style="padding: 13px 30px; cursor: pointer;">
-                                    Send Message <i class="fa-solid fa-paper-plane"></i>
-                                </button>
-                            </div>
+                            <div class="col-md-6"><label class="form-label fw-semibold" for="first_name">First Name *</label><input id="first_name" type="text" name="first_name" class="form-control" placeholder="First Name" required></div>
+                            <div class="col-md-6"><label class="form-label fw-semibold" for="last_name">Last Name *</label><input id="last_name" type="text" name="last_name" class="form-control" placeholder="Last Name" required></div>
+                            <div class="col-md-6"><label class="form-label fw-semibold" for="email">Email Address *</label><input id="email" type="email" name="email" class="form-control" placeholder="you@company.com" required></div>
+                            <div class="col-md-6"><label class="form-label fw-semibold" for="phone">Phone Number *</label><input id="phone" type="tel" name="phone" class="form-control" placeholder="+91 98765 43210" required></div>
+                            <div class="col-md-4"><label class="form-label fw-semibold" for="service">Service Needed *</label><select id="service" name="service" class="form-select" required><option value="">Select Service</option><option value="Influencer Production">Influencer Production</option><option value="Video & Reel Studio">Video &amp; Reel Studio</option><option value="Social Media Marketing">Social Media Marketing</option><option value="Performance Marketing">Performance Marketing</option><option value="Website & SEO">Website &amp; SEO</option></select></div>
+                            <div class="col-md-4"><label class="form-label fw-semibold" for="budget">Monthly Budget *</label><select id="budget" name="budget" class="form-select" required><option value="">Select Budget</option><option value="Under ₹50,000">Under ₹50,000</option><option value="₹50,000 - ₹1,50,000">₹50,000 - ₹1,50,000</option><option value="₹1,50,000 - ₹5,00,000">₹1,50,000 - ₹5,00,000</option><option value="₹5,00,000+">₹5,00,000+</option></select></div>
+                            <div class="col-md-4"><label class="form-label fw-semibold" for="timeline">Timeline *</label><select id="timeline" name="timeline" class="form-select" required><option value="">Select Timeline</option><option value="Immediate">Immediate</option><option value="Within 2 Weeks">Within 2 Weeks</option><option value="Within 1 Month">Within 1 Month</option><option value="Flexible">Flexible</option></select></div>
+                            <div class="col-12"><label class="form-label fw-semibold" for="message">Project Details *</label><textarea id="message" name="message" rows="4" class="form-control" placeholder="Tell us about your brand and goals..." required></textarea></div>
+                            <div class="col-12 mt-3"><button type="submit" class="hb-btn-grad">Send Message <i class="fa-solid fa-paper-plane"></i></button></div>
                         </div>
                     </form>
                 </div>
@@ -213,69 +89,12 @@
         </div>
     </section>
 
-    <!-- Map + Idea CTA Split -->
-    <section class="py-5">
-        <div class="container">
-            <div class="row g-4 align-items-stretch">
-                <div class="col-lg-6">
-                    <div class="hm-torch-card p-2 h-100" style="min-height: 320px;">
-                        <iframe
-                            title="Humeen Location Map"
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.892404556108!2d77.00292907409249!3d10.968229799015093!2m3!1f0!2f0!3f0!3m2!1i1024!2i769!4f13.1!3m3!1m2!1s0xa61a1741b8ae86c7%3A0x5ebe8a92357c2ce1!2sHumeen!5e0!3m2!1sen!2sin!4v1714151219000!5m2!1sen!2sin"
-                            style="width: 100%; height: 100%; min-height: 300px; border: 0; border-radius: 16px;"
-                            loading="lazy"
-                            referrerpolicy="no-referrer-when-downgrade">
-                        </iframe>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="hm-torch-card h-100 d-flex flex-column justify-content-center align-items-start gap-4" style="padding: 40px;">
-                        <h2 class="text-white m-0" style="font-size: clamp(26px, 3vw, 38px); line-height: 1.25;">
-                            Have an Idea in Your Mind? Let&rsquo;s Make It Something Great Together
-                        </h2>
-                        <a href="#first_name" class="hm-btn-touch" style="padding: 13px 30px;">
-                            Get In Touch <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer (Humeen Original Black + Blue) -->
-    <footer class="hm-footer" style="padding: 40px 0; border-radius: 0;">
-        <div class="container">
-            <div class="d-flex flex-wrap align-items-center justify-content-between gap-4">
-                <div class="d-flex flex-column gap-2">
-                    <a href="mailto:hey@humeen.com" style="font-size: 15px; font-weight: 600;">hey@humeen.com</a>
-                    <a href="mailto:sales@humeen.cloud" style="font-size: 15px; font-weight: 600;">sales@humeen.cloud</a>
-                    <div class="d-flex gap-2 mt-2">
-                        <a href="https://www.facebook.com/profile.php?id=61580547124915" target="_blank" rel="noopener" class="hm-social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/humeenofficial/?hl=en" target="_blank" rel="noopener" class="hm-social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.linkedin.com/company/humeen/" target="_blank" rel="noopener" class="hm-social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://www.youtube.com/@humeenofficial" target="_blank" rel="noopener" class="hm-social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                    </div>
-                </div>
-                <div class="d-flex align-items-center gap-3">
-                    <a href="privacy-policy.html">Privacy Policy</a>
-                    <span style="color: rgba(255,255,255,0.35);">|</span>
-                    <a href="terms-conditions.html">Terms &amp; Conditions</a>
-                </div>
-                <div style="color: rgba(255,255,255,0.75); font-size: 14px; text-align: right;">
-                    &copy;2026 Humeen<br>all rights reserved
-                </div>
-            </div>
+    <footer class="hb-footer">
+        <div class="hb-container">
+            <div class="hb-subfooter"><div>&copy;2026 Humeen. All rights reserved.</div><div class="hb-subfooter-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-conditions.html">Terms &amp; Conditions</a></div></div>
         </div>
     </footer>
-
-    <script>
-      document.addEventListener('mousemove', (e) => {
-        document.querySelectorAll('.hm-torch-card, .hm-contact-top-box').forEach((el) => {
-          const rect = el.getBoundingClientRect();
-          el.style.setProperty('--mx', `${e.clientX - rect.left}px`);
-          el.style.setProperty('--my', `${e.clientY - rect.top}px`);
-        });
-      });
-    </script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/neuros-blue.js"></script>
 </body>
 </html>
