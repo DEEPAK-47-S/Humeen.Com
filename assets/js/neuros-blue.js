@@ -107,4 +107,30 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.style.transform = '';
     });
   });
+
+  // Custom Trailing Blue Mouse Cursor
+  const cOuter = document.createElement('div');
+  const cInner = document.createElement('div');
+  cOuter.className = 'hb-cursor-outer';
+  cInner.className = 'hb-cursor-inner';
+  document.body.appendChild(cOuter);
+  document.body.appendChild(cInner);
+
+  let mx = -100, my = -100, ox = -100, oy = -100;
+  document.addEventListener('mousemove', (e) => {
+    mx = e.clientX; my = e.clientY;
+    cInner.style.left = `${mx}px`;
+    cInner.style.top = `${my}px`;
+  });
+  (function loopCursor() {
+    ox += (mx - ox) * 0.16;
+    oy += (my - oy) * 0.16;
+    cOuter.style.left = `${ox}px`;
+    cOuter.style.top = `${oy}px`;
+    requestAnimationFrame(loopCursor);
+  })();
+  document.querySelectorAll('a, button, .hb-chip, .hb-btn-grad, .hb-prompt-submit').forEach((el) => {
+    el.addEventListener('mouseenter', () => { cOuter.classList.add('is-hover'); cInner.classList.add('is-hover'); });
+    el.addEventListener('mouseleave', () => { cOuter.classList.remove('is-hover'); cInner.classList.remove('is-hover'); });
+  });
 });
