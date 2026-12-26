@@ -1,873 +1,417 @@
 <!DOCTYPE html>
 <html lang="en">
-<!--<< Header Area >>-->
-
 <head>
-    <!-- ========== Meta Tags ========== -->
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="author" content="Gramentheme">
-    <meta name="description" content="Humeen is a creative digital agency and influencer production company in India. We help brands grow through influencer marketing, video production, social media campaigns, branding, content creation, website development, performance marketing, and digital experiences that drive measurable business results.">
-    <!-- ======== Page title ============ -->
-    <title>Humeen | Creative Digital Agency & Influencer Production Company in India</title>
-    <meta property="og:title" content="Humeen | Creative Digital Agency & Influencer Production Company in India">
-    <meta property="og:description" content="Creative digital marketing, influencer production, content creation, branding, video production, and performance marketing for businesses across India.">
-    <meta name="twitter:title" content="Humeen | Creative Digital Agency & Influencer Production Company in India">
-    <meta name="twitter:description" content="Partner with Humeen to create powerful digital campaigns, influencer collaborations, creative content, and brand experiences that deliver results.">
-    <!--<< Favcion >>-->
+    <meta name="description" content="Humeen is a creative digital agency and influencer production company in India. We help brands grow through influencer marketing, video production, social media campaigns, branding, content creation, website development, and performance marketing.">
+    <title>Humeen | Creative Digital Agency &amp; Influencer Production Company in India</title>
     <link rel="shortcut icon" href="assets/img/humeen-logo.png">
     <link rel="icon" type="image/png" href="assets/img/humeen-logo.png">
-    <!--<< Bootstrap min.css >>-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-    <!--<< All Min Css >>-->
     <link rel="stylesheet" href="assets/css/all.min.css">
-    <!--<< Animate.css >>-->
-    <link rel="stylesheet" href="assets/css/animate.css">
-    <!--<< Icomoon.css >>-->
-    <link rel="stylesheet" href="assets/css/icomoon.css">
-    <!--<< Magnific Popup.css >>-->
-    <link rel="stylesheet" href="assets/css/magnific-popup.css">
-    <!--<< MeanMenu.css >>-->
-    <link rel="stylesheet" href="assets/css/meanmenu.css">
-    <!--<< Swiper Bundle.css >>-->
-    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
-    <!--<< Nice Select.css >>-->
-    <link rel="stylesheet" href="assets/css/nice-select.css">
-    <!--<< Tabler Icon.css >>-->
-    <link rel="stylesheet" href="assets/css/tabler-icons.min.css">
-    <!--<< Color.css >>-->
-    <link rel="stylesheet" href="assets/css/color.css">
-    <!--<< Main.css >>-->
-    <link rel="stylesheet" href="assets/css/main.css">
-    <link rel="stylesheet" href="assets/css/humeen-hero.css">
+    <link rel="stylesheet" href="assets/css/neuros-blue.css">
     <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f)}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"2bCHHXQJRr4YzTgDYmnENL",debug:true});</script>
 </head>
-
 <body>
 
-    <!-- 2-Second Logo Intro Splash -->
-    <div id="hmIntroOverlay" class="hm-intro-overlay" aria-hidden="true">
-        <img src="assets/img/humeen-logo.png" alt="Humeen" class="hm-intro-logo">
+    <button id="hbScrollTop" class="hb-scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+    <!-- Search Overlay -->
+    <div id="hbSearchOverlay" class="hb-search-overlay" role="dialog" aria-label="Site search">
+        <form class="hb-search-bar" action="service.html" method="get">
+            <input id="hbSearchInput" type="search" name="q" placeholder="Type your search (e.g., Influencer Production, Video, SEO)..." required>
+            <button type="submit" class="hb-btn-grad">Search</button>
+            <button type="button" id="hbSearchClose" class="hb-search-close" aria-label="Close search">&times;</button>
+        </form>
     </div>
 
-    <!-- Preloader Removed -->
-
-    <!-- Back To Top Start -->
-    <button id="back-top" class="back-to-top">
-        <i class="fa-regular fa-arrow-up"></i>
-    </button>
-
-    <!--<< Mouse Cursor Start >>-->
-    <div class="mouse-cursor cursor-outer"></div>
-    <div class="mouse-cursor cursor-inner"></div>
-
-    <!-- Offcanvas Area Start -->
-    <div class="fix-area">
-        <div class="offcanvas__info style-2">
-            <div class="offcanvas__wrapper">
-                <div class="effect-style"></div>
-                <div class="offcanvas__content">
-                    <div class="offcanvas__top d-flex justify-content-end align-items-center">
-                        <div class="offcanvas__close">
-                            <button class="close-btn">
-                                close
-                            </button>
-                        </div>
-                    </div>
-                    <div class="mobile-menus"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="offcanvas__overlay"></div>
-
-    <!-- Header Section Start (Neuros-Style Black + Blue) -->
-    <header class="hm-header">
-        <div class="hm-header-inner">
-            <a href="home.html" class="hm-logo">
-                <img src="assets/img/humeen-logo.png" alt="Humeen" class="hm-logo-img">
+    <!-- Left Info Sidepanel -->
+    <div id="hbSidepanelBackdrop" class="hb-sidepanel-backdrop"></div>
+    <aside id="hbSidepanel" class="hb-sidepanel" aria-label="Agency Quick Info">
+        <button id="hbSidepanelClose" class="hb-sidepanel-close" aria-label="Close panel">&times;</button>
+        <div>
+            <a href="home.html" class="hb-logo mb-4">
+                <img src="assets/img/humeen-logo.png" alt="Humeen">
                 <span>HUMEEN</span>
             </a>
+            <p class="mt-4 mb-4" style="color: rgba(255,255,255,0.72); font-size: 14px;">
+                Creative Digital Agency &amp; Influencer Production House helping ambitious brands scale across India and globally.
+            </p>
+            <h6 class="text-uppercase" style="font-size: 12px; letter-spacing: 0.08em; color: #38bdf8;">Contacts</h6>
+            <p class="mb-1" style="font-size: 14px;">India &amp; Global Operations</p>
+            <p class="mb-1" style="font-size: 14px;"><a href="mailto:hey@humeen.com">hey@humeen.com</a></p>
+            <p class="mb-4" style="font-size: 14px;"><a href="mailto:sales@humeen.cloud">sales@humeen.cloud</a></p>
+            <a href="contact.html" class="hb-btn-grad">Get in touch <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="hb-social-row">
+            <a href="https://www.facebook.com/profile.php?id=61580547124915" target="_blank" rel="noopener" class="hb-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/humeenofficial/?hl=en" target="_blank" rel="noopener" class="hb-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/company/humeen/" target="_blank" rel="noopener" class="hb-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.youtube.com/@humeenofficial" target="_blank" rel="noopener" class="hb-social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+    </aside>
 
-            <nav class="hm-nav" aria-label="Primary Navigation">
-                <a href="home.html" class="active">Home</a>
-                <a href="#about-section">About Us</a>
-                <a href="#services-section">Our Services</a>
-                <a href="#mission-section">Our Mission &amp; Vision</a>
-                <a href="#connection-section">Connection</a>
-                <a href="#book-call-section">Book a 15min Call</a>
-                <a href="contact.html">Contact</a>
+    <!-- Mobile Navigation Drawer -->
+    <aside id="hbMobileDrawer" class="hb-mobile-drawer" aria-label="Mobile Navigation">
+        <div class="d-flex justify-content-between align-items-center">
+            <a href="home.html" class="hb-logo"><img src="assets/img/humeen-logo.png" alt="Humeen"><span>HUMEEN</span></a>
+            <button id="hbMobileClose" class="hb-search-close" aria-label="Close menu">&times;</button>
+        </div>
+        <nav class="hb-mobile-nav">
+            <a href="home.html" class="active">Home</a>
+            <a href="#about-section">About Us</a>
+            <a href="service.html">Services</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="mt-auto">
+            <a href="contact.html" class="hb-btn-grad w-100 justify-content-center">Get in touch <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </aside>
+
+    <!-- Header -->
+    <header class="hb-header">
+        <div class="hb-header-inner">
+            <div class="hb-header-left">
+                <button id="hbGridTrigger" class="hb-grid-trigger" aria-label="Open agency info"><i class="fa-solid fa-grip"></i></button>
+                <a href="home.html" class="hb-logo">
+                    <img src="assets/img/humeen-logo.png" alt="Humeen">
+                    <span>HUMEEN</span>
+                </a>
+            </div>
+            <nav class="hb-nav" aria-label="Primary Navigation">
+                <a href="home.html" class="hb-nav-link active">Home</a>
+                <a href="#about-section" class="hb-nav-link">About</a>
+                <a href="service.html" class="hb-nav-link">Services</a>
+                <a href="blog.html" class="hb-nav-link">Blog</a>
+                <a href="contact.html" class="hb-nav-link">Contact</a>
             </nav>
-
-            <a href="contact.html" class="hm-btn-touch">
-                Get in touch <i class="fa-solid fa-arrow-right"></i>
-            </a>
-            <button id="hmMobileMenuBtn" class="hm-mobile-menu-btn" type="button" aria-label="Open menu">
-                <i class="fa-solid fa-bars"></i> Menu
-            </button>
+            <div class="hb-header-right">
+                <button id="hbSearchOpen" class="hb-search-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="contact.html" class="hb-btn-grad">Get in touch <i class="fa-solid fa-arrow-right"></i></a>
+                <button id="hbMobileToggle" class="hb-mobile-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+            </div>
         </div>
     </header>
 
-    <aside id="hmMobileDrawer" class="hm-mobile-drawer" aria-label="Mobile Menu">
-        <div class="d-flex justify-content-between align-items-center mb-3">
-            <span class="hm-logo"><img src="assets/img/humeen-logo.png" alt="Humeen" class="hm-logo-img"><span>HUMEEN</span></span>
-            <button id="hmMobileDrawerClose" type="button" style="background:none;border:none;color:#fff;font-size:24px;cursor:pointer;">&times;</button>
+    <!-- 1. Hero Section (Neuros Home 4 Bento Mosaic + Prompt Bar) -->
+    <section class="hb-hero">
+        <div class="hb-hero-mosaic" aria-hidden="true">
+            <div class="hb-mosaic-col">
+                <div class="hb-mosaic-card"><img src="assets/img/hero/hero-2.png" alt=""></div>
+                <div class="hb-mosaic-card"><img src="assets/img/service/01.png" alt=""></div>
+            </div>
+            <div class="hb-mosaic-col">
+                <div class="hb-mosaic-card"><img src="assets/img/about/mission.jpg" alt=""></div>
+            </div>
+            <div class="hb-mosaic-col">
+                <div class="hb-mosaic-card"><img src="assets/img/service/02.png" alt=""></div>
+                <div class="hb-mosaic-card"><img src="assets/img/hero/team-colorful.jpg" alt=""></div>
+            </div>
         </div>
-        <a href="home.html" class="active">Home</a>
-        <a href="#about-section">About Us</a>
-        <a href="#services-section">Our Services</a>
-        <a href="#mission-section">Our Mission &amp; Vision</a>
-        <a href="#connection-section">Connection</a>
-        <a href="#book-call-section">Book a 15min Call</a>
-        <a href="contact.html">Contact</a>
-        <a href="contact.html" class="hm-btn-touch mt-3 justify-content-center" style="display:inline-flex;">Get in touch <i class="fa-solid fa-arrow-right"></i></a>
-    </aside>
+        <div class="hb-hero-vignette" aria-hidden="true"></div>
 
-    <div id="smooth-wrapper">
-        <div id="smooth-content">
-            <!-- Hero Section Start (100vw Black + Blue Bento Mosaic & Curved Ticker) -->
-            <section id="home" class="hm-hero">
-                <div class="hm-bento-bg" aria-hidden="true">
-                    <div class="hm-bento-col">
-                        <div class="hm-bento-card hm-bento-card--full"><img src="assets/img/hero/hero-2.png" alt=""></div>
-                        <div class="hm-bento-card hm-bento-card--half"><img src="assets/img/service/01.png" alt=""></div>
-                    </div>
-                    <div class="hm-bento-col">
-                        <div class="hm-bento-card hm-bento-card--full"><img src="assets/img/about/mission.jpg" alt=""></div>
-                    </div>
-                    <div class="hm-bento-col">
-                        <div class="hm-bento-card hm-bento-card--half"><img src="assets/img/service/02.png" alt=""></div>
-                        <div class="hm-bento-card hm-bento-card--full"><img src="assets/img/hero/team-colorful.jpg" alt="Humeen Creative Team"></div>
-                    </div>
+        <div class="hb-container">
+            <div class="hb-hero-content">
+                <h1 class="hb-hero-title">Creative Digital Agency for Limitless Brand Growth</h1>
+                <p class="hb-hero-subtitle">
+                    Convert your brand vision into high-impact campaigns in days with Humeen. From influencer production and viral video content to performance marketing and custom web experiences.
+                </p>
+
+                <form class="hb-prompt-bar" action="contact.html" method="get">
+                    <input id="hbPromptInput" type="text" name="brief" placeholder="Describe what you want to achieve...">
+                    <button type="submit" class="hb-prompt-submit">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> Get Proposal
+                    </button>
+                </form>
+
+                <div class="hb-chips-row">
+                    <span>Popular queries:</span>
+                    <button type="button" class="hb-chip" data-prompt="Influencer Marketing Campaign for Product Launch">Influencer Campaign</button>
+                    <button type="button" class="hb-chip" data-prompt="High-Converting Brand Video & Reels Production">Brand Video</button>
+                    <button type="button" class="hb-chip" data-prompt="Full-Funnel Performance Ads & SEO Growth">Performance Ads</button>
                 </div>
-                <div class="hm-hero-vignette" aria-hidden="true"></div>
-
-                <div class="hm-hero-fg">
-                    <div class="hm-curved-svg-wrap" aria-label="Digital Marketing Agency">
-                        <svg viewBox="0 0 1000 95" class="hm-curved-svg">
-                            <defs>
-                                <path id="hmCurvePath" d="M -100,82 Q 500,6 1100,82" />
-                            </defs>
-                            <text class="hm-curved-svg-text">
-                                <textPath href="#hmCurvePath" startOffset="0%">
-                                    DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull; DIGITAL MARKETING AGENCY &bull;
-                                    <animate attributeName="startOffset" from="0%" to="-50%" dur="24s" repeatCount="indefinite" />
-                                </textPath>
-                            </text>
-                        </svg>
-                    </div>
-
-                    <h1 class="hm-hero-title-wrap" aria-label="We Build Legacies">
-                        <svg viewBox="0 0 1000 135" class="hm-hero-title-svg">
-                            <defs>
-                                <path id="hmTitleCurvePath" d="M 30,120 Q 500,22 970,120" />
-                                <radialGradient id="hmTitleTorch" gradientUnits="userSpaceOnUse" cx="-500" cy="-500" r="220">
-                                    <stop offset="0%" stop-color="#38bdf8" stop-opacity="1" />
-                                    <stop offset="50%" stop-color="#2563eb" stop-opacity="0.7" />
-                                    <stop offset="100%" stop-color="#2563eb" stop-opacity="0" />
-                                </radialGradient>
-                            </defs>
-                            <text text-anchor="middle" class="hm-hero-title-svg-text" stroke="url(#hmTitleTorch)" stroke-width="2.5">
-                                <textPath href="#hmTitleCurvePath" startOffset="50%">WE BUILD LEGACIES</textPath>
-                            </text>
-                        </svg>
-                    </h1>
-                    <div class="hm-hero-sub-wrap" aria-label="We Help To Grow Your Startup">
-                        <svg viewBox="0 0 1000 75" class="hm-hero-sub-svg">
-                            <defs>
-                                <path id="hmSubCurvePath" d="M 80,66 Q 500,16 920,66" />
-                                <radialGradient id="hmSubTorch" gradientUnits="userSpaceOnUse" cx="-500" cy="-500" r="180">
-                                    <stop offset="0%" stop-color="#38bdf8" stop-opacity="1" />
-                                    <stop offset="50%" stop-color="#2563eb" stop-opacity="0.7" />
-                                    <stop offset="100%" stop-color="#2563eb" stop-opacity="0" />
-                                </radialGradient>
-                            </defs>
-                            <text text-anchor="middle" class="hm-hero-sub-svg-text" stroke="url(#hmSubTorch)" stroke-width="1.5">
-                                <textPath href="#hmSubCurvePath" startOffset="50%">WE HELP TO GROW YOUR STARTUP</textPath>
-                            </text>
-                        </svg>
-                    </div>
-
-                    <a href="contact.html" class="hm-glass-bar" aria-label="Get Your Own Proposal">
-                        <span class="hm-glass-bar-text">Describe your brand or campaign goal...</span>
-                        <span class="hm-glass-bar-btn">
-                            <i class="fa-solid fa-wand-magic-sparkles"></i> GET YOUR OWN PROPOSAL
-                        </span>
-                    </a>
-                </div>
-            </section>
-
-            <!-- About Section Start -->
-            <section id="about-section" class="about-section-2 fix section-padding">
-                <div class="container">
-                    <div class="about-wrapper-2">
-                        <div class="row g-4">
-                            <div class="col-lg-6">
-                                <div class="about-content">
-                                    <h6 class="wow fadeInUp">about us</h6>
-                                    <p class="wow fadeInUp" data-wow-delay=".3s">
-                                        Available, but the majority have suffered alteration in some form, by injected
-                                        humour, or randomised words which don't look even slightly believable. If you
-                                        are going to use a form passage of Lorem Ipsum, you need to be sure.
-                                    </p>
-                                    <ul class="about-list wow fadeInUp" data-wow-delay=".5s">
-                                        <li>
-                                            <i class="fa-regular fa-arrow-up-right"></i>
-                                            Scale your business team quickly
-                                        </li>
-                                        <li>
-                                            <i class="fa-regular fa-arrow-up-right"></i>
-                                            Improve yearly product sale ratio
-                                        </li>
-                                        <li>
-                                            <i class="fa-regular fa-arrow-up-right"></i>
-                                            Grow-up your real traffic
-                                        </li>
-                                    </ul>
-                                    <a href="contact" class="theme-btn theme-color-2 wow fadeInUp"
-                                        data-wow-delay=".3s">
-                                        <span class="icon-1">
-                                            <img src="assets/img/icon/10.svg" alt="img">
-                                        </span>
-                                        know more
-                                        <span class="icon-2">
-                                            <img src="assets/img/icon/11.svg" alt="img">
-                                        </span>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="about-content-2">
-                                    <h2 class="hm-scroll-reveal">
-                                        Comprehensive SEO & Digital Marketing Solutions.
-                                    </h2>
-                                    <div class="counter-items">
-                                        <div class="content wow fadeInUp" data-wow-delay=".3s">
-                                            <h2>
-                                                <span class="count">+150</span> %
-                                            </h2>
-                                            <p>Conversion Rate Increased</p>
-                                        </div>
-                                        <div class="content wow fadeInUp" data-wow-delay=".5s">
-                                            <h2>
-                                                + <span class="count">20</span> M
-                                            </h2>
-                                            <p>Amount of Investments in 2022</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="p-relative about-video full-img-wrap3">
-                            <div class="full-img3 " data-speed="auto"
-                                data-background="assets/img/about/about-video.png">
-                                <a href="javascript:void(0);"
-                                    class="video-icon ripple">
-                                    <i class="fa-solid fa-play"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Service Section Start -->
-            <section id="services-section" class="service-section fix section-padding pt-0">
-                <div class="container">
-                    <div class="section-title-area bor-bottom mb-0">
-                        <div class="section-title theme-color-2">
-                            <h6 class="wow fadeInUp">our services</h6>
-                            <h2 class="hm-scroll-reveal">What we're <img src="assets/img/asterisk-2.svg"
-                                    alt="img"><span>GOAT at</span></h2>
-                        </div>
-                        <a href="service" class="theme-btn wow fadeInUp" data-wow-delay=".5s">
-                            <span class="icon-1">
-                                <img src="assets/img/icon/10.svg" alt="img">
-                            </span>
-                            view all services
-                            <span class="icon-2">
-                                <img src="assets/img/icon/11.svg" alt="img">
-                            </span>
-                        </a>
-                    </div>
-                    <div class="service-wrapper-2">
-                        <!-- Row 1: Staircase (Left Top -> Center Image -> Right Bottom) -->
-                        <div class="hm-staircase-row">
-                            <div class="service-items hm-stair-1 hm-scroll-reveal">
-                                <div class="content">
-                                    <div class="icon"><img src="assets/img/icon/05.svg" alt="SEO"></div>
-                                    <h3><a href="service.html">Search Engine <br><span>Optimization</span></a></h3>
-                                </div>
-                                <p class="text">Enhance your online visibility &amp; drive organic traffic with our advanced SEO techniques. We optimize your website to rank higher.</p>
-                            </div>
-
-                            <div class="service-thumb hm-stair-2 hm-scroll-reveal">
-                                <img src="assets/img/service/01.png" alt="Search Engine Optimization & Influencer Production" style="width:100%; border-radius:14px;">
-                            </div>
-
-                            <div class="service-items hm-stair-3 hm-scroll-reveal">
-                                <div class="content">
-                                    <div class="icon"><img src="assets/img/icon/06.svg" alt="Influencer Production"></div>
-                                    <h3><a href="service.html">Influencer <br><span>Production</span></a></h3>
-                                </div>
-                                <p class="text">High-impact video production and content creation tailored for influencer campaigns. We produce engaging content that amplifies your message.</p>
-                            </div>
-                        </div>
-
-                        <!-- Row 2: Staircase (Left Top -> Center Image -> Right Bottom) -->
-                        <div class="hm-staircase-row">
-                            <div class="service-items hm-stair-1 hm-scroll-reveal">
-                                <div class="content">
-                                    <div class="icon"><img src="assets/img/icon/05.svg" alt="Social Media Marketing"></div>
-                                    <h3><a href="service.html">Social Media <br><span>Marketing</span></a></h3>
-                                </div>
-                                <p class="text">Build loyal communities and viral brand awareness across Instagram, YouTube, and LinkedIn with platform-native campaigns.</p>
-                            </div>
-
-                            <div class="service-thumb hm-stair-2 hm-scroll-reveal">
-                                <img src="assets/img/service/02.png" alt="Social Media & Content Marketing" style="width:100%; border-radius:14px;">
-                            </div>
-
-                            <div class="service-items hm-stair-3 hm-scroll-reveal">
-                                <div class="content">
-                                    <div class="icon"><img src="assets/img/icon/06.svg" alt="Content Marketing"></div>
-                                    <h3><a href="service.html">Content <br><span>Marketing</span></a></h3>
-                                </div>
-                                <p class="text">High-converting storytelling, reels, and editorial assets engineered to educate your audience and drive measurable sales.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="d-flex justify-content-center mt-5">
-                        <a href="contact.html" class="hm-glass-bar" aria-label="Get Started Now">
-                            <span class="hm-glass-bar-text">Ready to scale your brand with Humeen?</span>
-                            <span class="hm-glass-bar-btn">
-                                <i class="fa-solid fa-wand-magic-sparkles"></i> GET STARTED NOW
-                            </span>
-                        </a>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Mission Section Start -->
-            <section id="mission-section" class="mission-section theme-bg-2 fix section-padding pb-0">
-                <div class="container">
-                    <div class="section-title text-center">
-                        <h6 class="text-white wow fadeInUp">our mission &amp; vision</h6>
-                        <h2 class="text-white hm-scroll-reveal">Tailored Solutions, Proven Results, <br> and Exceptional
-                            Service</h2>
-                    </div>
-                    <div class="hm-mission-grid">
-                        <div class="hm-mission-img-card hm-scroll-reveal">
-                            <img src="assets/img/about/mission.jpg" alt="Our Mission &amp; Vision">
-                        </div>
-
-                        <div class="hm-mission-content-card hm-scroll-reveal">
-                            <div>
-                                <h6 style="color: #38bdf8 !important; text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px;">our mission &amp; vision</h6>
-                                <h3 style="font-size: 26px; margin-top: 8px;">Empowering skills to help you!</h3>
-                            </div>
-                            <ul class="hm-mission-list">
-                                <li>
-                                    <span class="hm-mission-num">01</span>
-                                    <h4 style="font-size: 18px; margin-bottom: 6px;">Creativity</h4>
-                                    <p style="font-size: 14px; opacity: 0.8; margin: 0;">Original storytelling, creator-led production, and bold visual concepts that make your brand unforgettable.</p>
-                                </li>
-                                <li>
-                                    <span class="hm-mission-num">02</span>
-                                    <h4 style="font-size: 18px; margin-bottom: 6px;">Responsibility</h4>
-                                    <p style="font-size: 14px; opacity: 0.8; margin: 0;">Transparent reporting, reliable timelines, and measurable accountability on every campaign we run.</p>
-                                </li>
-                                <li>
-                                    <span class="hm-mission-num">03</span>
-                                    <h4 style="font-size: 18px; margin-bottom: 6px;">Cost effective</h4>
-                                    <p style="font-size: 14px; opacity: 0.8; margin: 0;">High-ROI media buying and lean production workflows engineered to maximize your marketing budget.</p>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div id="connection-section" class="text-center mb-4" style="padding-top: 40px;">
-                        <h4 class="text-white" style="font-size: 20px; font-weight: 600; letter-spacing: 0.04em;">We worked worldwide with <span style="color: #38bdf8;">200+</span> companies</h4>
-                    </div>
-                    <div class="hm-scissor-stage" aria-label="Our Capabilities and Brand Partners">
-                        <div class="hm-service-ribbon">
-                            <div class="hm-service-ribbon-track">
-                                <span>Website SEO</span><span class="hm-dot">&bull;</span>
-                                <span>Product Branding</span><span class="hm-dot">&bull;</span>
-                                <span>Business Strategy</span><span class="hm-dot">&bull;</span>
-                                <span>Digital Marketing</span><span class="hm-dot">&bull;</span>
-                                <span>Mobile App Development</span><span class="hm-dot">&bull;</span>
-                                <span>E-commerce Solutions</span><span class="hm-dot">&bull;</span>
-                                <span>Online LMS</span><span class="hm-dot">&bull;</span>
-                                <span>Website SEO</span><span class="hm-dot">&bull;</span>
-                                <span>Product Branding</span><span class="hm-dot">&bull;</span>
-                                <span>Business Strategy</span><span class="hm-dot">&bull;</span>
-                                <span>Digital Marketing</span><span class="hm-dot">&bull;</span>
-                                <span>Mobile App Development</span><span class="hm-dot">&bull;</span>
-                                <span>E-commerce Solutions</span><span class="hm-dot">&bull;</span>
-                                <span>Online LMS</span><span class="hm-dot">&bull;</span>
-                            </div>
-                        </div>
-
-                        <div class="hm-brand-ribbon">
-                            <div class="hm-brand-ribbon-track">
-                                <img src="assets/img/brand/01.png" alt="Partner 1">
-                                <img src="assets/img/brand/02.png" alt="Partner 2">
-                                <img src="assets/img/brand/03.png" alt="Partner 3">
-                                <img src="assets/img/brand/04.png" alt="Partner 4">
-                                <img src="assets/img/brand/05.png" alt="Partner 5">
-                                <img src="assets/img/brand/06.png" alt="Partner 6">
-                                <img src="assets/img/brand/07.png" alt="Partner 7">
-                                <img src="assets/img/brand/01.png" alt="Partner 1">
-                                <img src="assets/img/brand/02.png" alt="Partner 2">
-                                <img src="assets/img/brand/03.png" alt="Partner 3">
-                                <img src="assets/img/brand/04.png" alt="Partner 4">
-                                <img src="assets/img/brand/05.png" alt="Partner 5">
-                                <img src="assets/img/brand/06.png" alt="Partner 6">
-                                <img src="assets/img/brand/07.png" alt="Partner 7">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-
-
-
-
-            <section id="book-call-section" class="cta-section-2 section-padding pt-0 fix">
-                <div class="hm-call-box hm-scroll-reveal">
-                    <h2>We&rsquo;re a global powerhouse of creativity and innovation driving measurable brand growth.</h2>
-                    <a href="contact.html" class="hm-glass-bar" style="width: auto; max-width: none;">
-                        <span class="hm-glass-bar-text">Let&rsquo;s see if we&rsquo;re a good fit</span>
-                        <span class="hm-glass-bar-btn">
-                            <i class="fa-solid fa-calendar-check"></i> BOOK A 15 MIN CALL
-                        </span>
-                    </a>
-                </div>
-
-                <div class="hm-erp-row hm-scroll-reveal">
-                    <h4 class="text-white" style="margin: 0;">Let&rsquo;s see if we&rsquo;re a good fit with a 15 min call</h4>
-                    <a href="https://erp.humeen.com" target="_blank" rel="noopener" class="hm-glass-bar" aria-label="Visit our ERP website">
-                        <span class="hm-glass-bar-text">Manage projects, campaigns &amp; analytics</span>
-                        <span class="hm-glass-bar-btn">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i> VISIT OUR ERP WEBSITE
-                        </span>
-                    </a>
-                </div>
-            </section>
-
-            <!-- Footer Section Start (Humeen Original Layout in Black + Blue) -->
-            <footer class="hm-footer" style="padding: 40px 0; border-radius: 0;">
-                <div class="container">
-                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-4">
-                        <div class="d-flex flex-column gap-2">
-                            <a href="mailto:hey@humeen.com" style="font-size: 15px; font-weight: 600;">hey@humeen.com</a>
-                            <a href="mailto:sales@humeen.cloud" style="font-size: 15px; font-weight: 600;">sales@humeen.cloud</a>
-                            <div class="d-flex gap-2 mt-2">
-                                <a href="https://www.facebook.com/profile.php?id=61580547124915" target="_blank" rel="noopener" class="hm-social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                                <a href="https://www.instagram.com/humeenofficial/?hl=en" target="_blank" rel="noopener" class="hm-social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                                <a href="https://www.linkedin.com/company/humeen/" target="_blank" rel="noopener" class="hm-social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                                <a href="https://www.youtube.com/@humeenofficial" target="_blank" rel="noopener" class="hm-social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                            </div>
-                        </div>
-
-                        <div class="d-flex align-items-center gap-3">
-                            <a href="privacy-policy.html">Privacy Policy</a>
-                            <span style="color: rgba(255,255,255,0.35);">|</span>
-                            <a href="terms-conditions.html">Terms &amp; Conditions</a>
-                        </div>
-
-                        <div style="color: rgba(255,255,255,0.75); font-size: 14px; text-align: right;">
-                            &copy;2026 Humeen<br>all rights reserved
-                        </div>
-                    </div>
-                </div>
-            </footer>
-
+            </div>
         </div>
-    </div>
+    </section>
 
+    <!-- 2. About Section (/ about / with HUMEEN Outline) -->
+    <section id="about-section" class="hb-about-wrap">
+        <div class="hb-about-outline-bg" aria-hidden="true">HUMEEN</div>
+        <div class="hb-container">
+            <div class="hb-about-grid">
+                <div class="hb-about-emblem">
+                    <div class="hb-about-emblem-circle">
+                        <img src="assets/img/humeen-logo.png" alt="Humeen Logo">
+                    </div>
+                </div>
+                <div class="hb-about-content">
+                    <span class="hb-eyebrow" style="color: #38bdf8;">/ about /</span>
+                    <h2>Welcome to a new era of Creative Digital Growth</h2>
+                    <p>
+                        Humeen is a creative digital agency and influencer production company in India built for brands that refuse to blend in. We combine storytelling, creator partnerships, and data-backed media buying to turn attention into measurable revenue.
+                    </p>
+                    <p>
+                        Whether you are launching a D2C startup or scaling an established enterprise, our studio handles strategy, production, distribution, and conversion optimization under one roof.
+                    </p>
+                    <a href="service.html" class="hb-btn-grad mt-2">Explore more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- 3. Features Section (/ features / 4x2 Grid) -->
+    <section class="hb-section hb-grid-bg">
+        <div class="hb-container">
+            <div class="hb-section-header">
+                <span class="hb-eyebrow">/ features /</span>
+                <h2>The unique selling points &amp; advantages of our agency</h2>
+            </div>
 
-    <!--<< All JS Plugins >>-->
-    <script src="assets/js/jquery-3.7.1.min.js"></script>
-    <!--<< Viewport Js >>-->
-    <script src="assets/js/viewport.jquery.js"></script>
-    <!--<< Bootstrap Js >>-->
+            <div class="hb-features-grid">
+                <div class="hb-feature-card">
+                    <div><h5>Influencer Production</h5><p>End-to-end creator sourcing, scripting, shoot direction, and campaign management across India.</p></div>
+                    <span class="hb-icon-badge"><i class="fa-solid fa-users"></i></span>
+                </div>
+                <div class="hb-feature-card">
+                    <div><h5>Video &amp; Reel Studio</h5><p>High-retention brand films, product commercials, and short-form social reels built to convert.</p></div>
+                    <span class="hb-icon-badge"><i class="fa-solid fa-clapperboard"></i></span>
+                </div>
+                <div class="hb-feature-card">
+                    <div><h5>Social Media Marketing</h5><p>Consistent editorial calendars, community management, and platform-native growth strategies.</p></div>
+                    <span class="hb-icon-badge"><i class="fa-solid fa-share-nodes"></i></span>
+                </div>
+                <div class="hb-feature-card">
+                    <div><h5>Performance Marketing</h5><p>ROI-focused Meta, Google, and YouTube ad funnels engineered for lower CAC and higher ROAS.</p></div>
+                    <span class="hb-icon-badge"><i class="fa-solid fa-chart-line"></i></span>
+                </div>
+                <div class="hb-feature-card">
+                    <div><h5>Brand Strategy &amp; Identity</h5><p>Visual systems, messaging frameworks, and positioning that make your brand instantly recognizable.</p></div>
+                    <span class="hb-icon-badge"><i class="fa-solid fa-compass-drafting"></i></span>
+                </div>
+                <div class="hb-feature-card">
+                    <div><h5>Content Creation</h5><p>Scroll-stopping photography, motion graphics, and UGC assets tailored for every funnel stage.</p></div>
+                    <span class="hb-icon-badge"><i class="fa-solid fa-pen-nib"></i></span>
+                </div>
+                <div class="hb-feature-card">
+                    <div><h5>Website Development</h5><p>Fast, responsive, conversion-ready websites and landing pages engineered for modern brands.</p></div>
+                    <span class="hb-icon-badge"><i class="fa-solid fa-code"></i></span>
+                </div>
+                <div class="hb-feature-card">
+                    <div><h5>SEO &amp; Growth Analytics</h5><p>Technical SEO, search visibility, and attribution tracking that compound organic traffic.</p></div>
+                    <span class="hb-icon-badge"><i class="fa-solid fa-chart-bar"></i></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. How It Works (/ how it works /) -->
+    <section class="hb-section hb-grid-bg" style="padding-top: 20px;">
+        <div class="hb-container">
+            <div class="hb-how-grid">
+                <div></div>
+                <div>
+                    <span class="hb-eyebrow">/ how it works /</span>
+                    <h2 class="mb-3" style="font-size: clamp(28px, 3.4vw, 44px);">How we launch &amp; scale your brand with Humeen</h2>
+                    <p class="mb-4" style="color: var(--hb-text-muted);">
+                        A streamlined 3-step workflow designed to take your brand from brief to measurable market impact without agency friction.
+                    </p>
+                    <div class="hb-step-item">
+                        <div class="hb-step-num">01</div>
+                        <div class="hb-step-body">
+                            <h4>Strategy &amp; Creative Brief</h4>
+                            <p>We audit your market, define your audience, and map out a tailored creative + media roadmap.</p>
+                        </div>
+                    </div>
+                    <div class="hb-step-item">
+                        <div class="hb-step-num">02</div>
+                        <div class="hb-step-body">
+                            <h4>Production &amp; Creator Execution</h4>
+                            <p>Our studio produces high-converting videos, influencer collaborations, and web experiences.</p>
+                        </div>
+                    </div>
+                    <div class="hb-step-item">
+                        <div class="hb-step-num">03</div>
+                        <div class="hb-step-body">
+                            <h4>Launch, Optimize &amp; Scale</h4>
+                            <p>We deploy campaigns, track real-time attribution, and double down on winning creatives.</p>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="hb-btn-grad hb-btn-grad--light mt-4">Start a project <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Diagonal Crossed Marquee -->
+    <section class="hb-marquee-stage" aria-hidden="true">
+        <div class="hb-ribbon hb-ribbon--blue">
+            <div class="hb-ribbon-track">
+                <span>Shaping the future of digital brands.</span><span>&bull;</span>
+                <span>Influencer Production &amp; Performance.</span><span>&bull;</span>
+                <span>Shaping the future of digital brands.</span><span>&bull;</span>
+                <span>Influencer Production &amp; Performance.</span><span>&bull;</span>
+            </div>
+        </div>
+        <div class="hb-ribbon hb-ribbon--dark">
+            <div class="hb-ribbon-track">
+                <span>/ Creative Strategy &amp; Measurable Growth</span><span>&bull;</span>
+                <span>/ 200+ Brands Scaled Worldwide</span><span>&bull;</span>
+                <span>/ Creative Strategy &amp; Measurable Growth</span><span>&bull;</span>
+                <span>/ 200+ Brands Scaled Worldwide</span><span>&bull;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Community Showcase / Gallery (/ gallery /) -->
+    <section class="hb-dark-card-section">
+        <div class="hb-container">
+            <div class="text-center mb-5">
+                <span class="hb-eyebrow" style="color: #38bdf8;">/ gallery /</span>
+                <h2 style="font-size: clamp(28px, 3.4vw, 44px);">Campaigns &amp; productions by Humeen</h2>
+            </div>
+            <div class="hb-gallery-grid">
+                <div class="hb-gallery-item"><img src="assets/img/hero/hero-2.png" alt="Humeen Creative Production"></div>
+                <div class="hb-gallery-item"><img src="assets/img/service/01.png" alt="Influencer Campaign Shoot"></div>
+                <div class="hb-gallery-item"><img src="assets/img/service/02.png" alt="Brand Identity &amp; Content"></div>
+                <div class="hb-gallery-item"><img src="assets/img/hero/team-colorful.jpg" alt="Studio Direction"></div>
+            </div>
+            <div class="text-center">
+                <a href="service.html" class="hb-btn-grad">See all services <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FAQ Section (/ faq /) -->
+    <section class="hb-faq-section">
+        <div class="hb-container">
+            <div class="text-center mb-5">
+                <span class="hb-eyebrow">/ faq /</span>
+                <h2 style="font-size: clamp(28px, 3.4vw, 44px);">Everything you need to know</h2>
+            </div>
+            <div class="hb-faq-list">
+                <div class="hb-faq-item open">
+                    <button type="button" class="hb-faq-trigger"><span><span class="hb-faq-num">01</span>What services does Humeen specialize in?</span><i class="fa-solid fa-chevron-down hb-faq-chevron"></i></button>
+                    <div class="hb-faq-answer">Humeen specializes in influencer production, brand video &amp; reel creation, social media marketing, performance advertising, SEO, and custom website development for startups and growing enterprises.</div>
+                </div>
+                <div class="hb-faq-item">
+                    <button type="button" class="hb-faq-trigger"><span><span class="hb-faq-num">02</span>How quickly can we launch an influencer or ad campaign?</span><i class="fa-solid fa-chevron-down hb-faq-chevron"></i></button>
+                    <div class="hb-faq-answer">Most performance and social campaigns go live within 7–10 business days after strategy alignment, while full influencer productions typically launch within 2–3 weeks.</div>
+                </div>
+                <div class="hb-faq-item">
+                    <button type="button" class="hb-faq-trigger"><span><span class="hb-faq-num">03</span>Do you work with startups as well as established brands?</span><i class="fa-solid fa-chevron-down hb-faq-chevron"></i></button>
+                    <div class="hb-faq-answer">Yes. We partner with early-stage startups looking for rapid traction as well as established D2C and B2B brands scaling nationwide campaigns.</div>
+                </div>
+                <div class="hb-faq-item">
+                    <button type="button" class="hb-faq-trigger"><span><span class="hb-faq-num">04</span>How do you measure campaign ROI?</span><i class="fa-solid fa-chevron-down hb-faq-chevron"></i></button>
+                    <div class="hb-faq-answer">Every campaign is backed by conversion tracking, UTM attribution, engagement benchmarks, and transparent weekly reporting focused on leads, sales, and ROAS.</div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="contact.html" class="hb-btn-grad hb-btn-grad--light">Ask a question <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Blog Section (/ blog /) -->
+    <section class="hb-section hb-grid-bg">
+        <div class="hb-container">
+            <div class="hb-blog-header">
+                <div>
+                    <span class="hb-eyebrow">/ blog /</span>
+                    <h2 style="font-size: clamp(28px, 3.4vw, 44px); max-width: 680px;">
+                        Exploring the frontiers of digital marketing: Insights &amp; growth
+                    </h2>
+                </div>
+                <a href="blog.html" class="hb-btn-grad hb-btn-grad--light">More articles <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="hb-blog-grid">
+                <article class="hb-blog-card">
+                    <a href="news-details.html" class="hb-blog-thumb d-block"><img src="assets/img/news/04.jpg" alt="Influencer Marketing Trends"></a>
+                    <div class="hb-blog-body">
+                        <div class="hb-blog-meta">Insights &bull; Humeen Editorial</div>
+                        <h3><a href="news-details.html">How Influencer Production Drives Measurable ROI for Modern Brands</a></h3>
+                        <p style="color: var(--hb-text-muted); font-size: 14px;">Discover how structured creator partnerships and short-form video funnels outperform traditional static ads.</p>
+                        <div class="hb-blog-tags"><span class="hb-tag">Influencers</span><span class="hb-tag">Growth</span></div>
+                    </div>
+                </article>
+                <article class="hb-blog-card">
+                    <a href="news-details.html" class="hb-blog-thumb d-block"><img src="assets/img/news/05.jpg" alt="Performance Marketing"></a>
+                    <div class="hb-blog-body">
+                        <div class="hb-blog-meta">Strategy &bull; Humeen Editorial</div>
+                        <h3><a href="news-details.html">Building High-Converting Creative Funnels in 2026</a></h3>
+                        <p style="color: var(--hb-text-muted); font-size: 14px;">A practical breakdown of hook testing, landing page speed, and full-funnel attribution for D2C teams.</p>
+                        <div class="hb-blog-tags"><span class="hb-tag">Performance</span><span class="hb-tag">Strategy</span></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Pre-Footer CTA & 5-Column Dark Footer -->
+    <section class="hb-prefooter">
+        <h2>Drive efficiency &amp; performance with Humeen</h2>
+        <a href="contact.html" class="hb-btn-grad">Explore more <i class="fa-solid fa-arrow-right"></i></a>
+    </section>
+
+    <footer class="hb-footer">
+        <div class="hb-container">
+            <div class="hb-footer-grid">
+                <div>
+                    <a href="home.html" class="hb-logo mb-3"><img src="assets/img/humeen-logo.png" alt="Humeen"><span>HUMEEN</span></a>
+                    <p style="color: rgba(255,255,255,0.65); font-size: 14px; margin-top: 14px;">Creative Digital Agency &amp; Influencer Production Company in India.</p>
+                </div>
+                <div>
+                    <h6>Email</h6>
+                    <ul>
+                        <li><a href="mailto:hey@humeen.com">hey@humeen.com</a></li>
+                        <li><a href="mailto:sales@humeen.cloud">sales@humeen.cloud</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h6>Social network</h6>
+                    <div class="hb-social-row">
+                        <a href="https://www.facebook.com/profile.php?id=61580547124915" target="_blank" rel="noopener" class="hb-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/humeenofficial/?hl=en" target="_blank" rel="noopener" class="hb-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/humeen/" target="_blank" rel="noopener" class="hb-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.youtube.com/@humeenofficial" target="_blank" rel="noopener" class="hb-social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h6>Company</h6>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="#about-section">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h6>Services</h6>
+                    <ul>
+                        <li><a href="service.html">Influencer Production</a></li>
+                        <li><a href="service.html">Video &amp; Reels</a></li>
+                        <li><a href="service.html">Performance Ads</a></li>
+                        <li><a href="service.html">Web &amp; SEO</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="hb-subfooter">
+                <div>&copy;2026 Humeen. All rights reserved.</div>
+                <div class="hb-subfooter-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-conditions.html">Terms &amp; Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
     <script src="assets/js/bootstrap.bundle.min.js"></script>
-    <!-- Parallax Js -->
-    <script src="assets/js/parallax.js"></script>
-    <!--<< Gsap Js >>-->
-    <script src="assets/js/gsap.js"></script>
-    <!--<< Gsap Scroll Plugin Js >>-->
-    <script src="assets/js/gsap-scroll-to-plugin.js"></script>
-    <!--<< Gsap Scroll Snoother Js >>-->
-    <script src="assets/js/gsap-scroll-smoother.js"></script>
-    <!--<< Gsap Scroll Trigger Js >>-->
-    <script src="assets/js/gsap-scroll-trigger.js"></script>
-    <!--<< Gsap Scroll Split Text Js >>-->
-    <script src="assets/js/gsap-split-text.js"></script>
-    <!--<< Choma Min Js >>-->
-    <script src="assets/js/parallax.js"></script>
-    <!--<< Nice Select Js >>-->
-    <script src="assets/js/jquery.nice-select.min.js"></script>
-    <!--<< Waypoints Js >>-->
-    <script src="assets/js/jquery.waypoints.js"></script>
-    <!--<< Counterup Js >>-->
-    <script src="assets/js/jquery.counterup.min.js"></script>
-    <!--<< Swiper Slider Js >>-->
-    <script src="assets/js/swiper-bundle.min.js"></script>
-    <!--<< MeanMenu Js >>-->
-    <script src="assets/js/jquery.meanmenu.min.js"></script>
-    <!--<< Magnific Popup Js >>-->
-    <script src="assets/js/jquery.magnific-popup.min.js"></script>
-    <!--<< GSAP Animation Js >>-->
-    <script src="assets/js/animation.js"></script>
-    <!--<< Wow Animation Js >>-->
-    <script src="assets/js/wow.min.js"></script>
-    <!--<< Wow Animation Js >>-->
-    <script src="assets/js/customer-gsap-animation.js"></script>
-    <!--<< Phosphor Icon Js >>-->
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    <!--<< Matter Min Icon Js >>-->
-    <script src="assets/js/matter.min.js"></script>
-    <!--<< Matter Custom Js >>-->
-    <script src="assets/js/matter-custom.js"></script>
-    <!--<< Main.js >>-->
-    <script src="assets/js/main.js"></script>
-    <!-- Book a Call Modal Overlay -->
-    <div id="callModal" class="call-modal-overlay">
-        <div class="call-modal-card">
-            <button id="closeCallModal" class="call-modal-close">&times;</button>
-            <h3>Book a 15 Min Call</h3>
-            <p>Fill out the form below, and we'll reach out to schedule our session.</p>
-            <form id="callInquiryForm" class="call-modal-form">
-                <!-- Honeypot field for anti-spam security -->
-                <div style="display:none;">
-                    <input type="text" name="website_url" id="website_url" tabindex="-1" autocomplete="off">
-                </div>
-                <div class="form-group">
-                    <label for="modalName">Your Name*</label>
-                    <input type="text" id="modalName" name="name" placeholder="" required>
-                </div>
-                <div class="form-group">
-                    <label for="modalEmail">Email Address*</label>
-                    <input type="email" id="modalEmail" name="email" placeholder="" required>
-                </div>
-                <div class="form-group">
-                    <label for="modalService">Inquiry Topic*</label>
-                    <select id="modalService" name="service" required>
-                        <option value="" disabled selected>Select a Topic</option>
-                        <option value="Web Design">Web Design</option>
-                        <option value="Branding">Branding</option>
-                        <option value="Marketing">Marketing</option>
-                        <option value="Development">Development</option>
-                        <option value="Influencer Production">Influencer Production</option>
-                        <option value="AI ERP Solution">AI ERP Solution</option>
-                        <option value="Business Consulting">Business Consulting</option>
-                        <option value="Digital Business Growth">Digital Business Growth</option>
-                        <option value="General Inquiry">General Inquiry</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label for="modalTime">Preferred Date & Time*</label>
-                    <input type="text" id="modalTime" name="timeline" placeholder="" required>
-                </div>
-                <div class="form-group">
-                    <label for="modalMessage">Brief Description of Project / Call Goal*</label>
-                    <textarea id="modalMessage" name="message" placeholder="" required></textarea>
-                </div>
-                <!-- Hidden fields required by contact.php -->
-                <input type="hidden" name="phone" value="No Phone Provided">
-                <input type="hidden" name="budget" value="Call inquiry">
-                <input type="hidden" name="subject" value="Book a Call Request">
-                <button type="submit" class="call-modal-submit-btn" id="modalSubmitBtn">Schedule Call</button>
-            </form>
-        </div>
-    </div>
-
-    <!-- Book a Call Popup Scripts -->
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            const modal = document.getElementById("callModal");
-            const closeBtn = document.getElementById("closeCallModal");
-            const form = document.getElementById("callInquiryForm");
-            const submitBtn = document.getElementById("modalSubmitBtn");
-
-            // Attach event listener to all "book a call" elements
-            document.addEventListener("click", function(e) {
-                // Find nearest element with text "book a call" or class cmn-textslide
-                const trigger = e.target.closest(".cmn-textslide");
-                if (trigger && trigger.textContent.trim().toLowerCase() === "book a call") {
-                    e.preventDefault();
-                    modal.classList.add("active");
-                }
-            });
-
-            // Close modal when close button clicked
-            closeBtn.addEventListener("click", function() {
-                modal.classList.remove("active");
-            });
-
-            // Close modal when clicking outside the card
-            modal.addEventListener("click", function(e) {
-                if (e.target === modal) {
-                    modal.classList.remove("active");
-                }
-            });
-
-            // Handle AJAX form submission
-            form.addEventListener("submit", function(e) {
-                e.preventDefault();
-                submitBtn.disabled = true;
-                const formData = new FormData(form);
-                const urlParams = new URLSearchParams(window.location.search);
-                const opprefVal = urlParams.get('oppref') || (document.cookie.match(/(?:^|;\s*)__oppref=([^;]*)/) || [])[1] || '';
-                if (opprefVal) {
-                    formData.append('oppref', opprefVal);
-                }
-
-                fetch("contact.php", {
-                    method: "POST",
-                    body: formData
-                })
-                .then(response => response.json())
-                .then(data => {
-                    if (data.status === "success") {
-                        // Fire OpenAI Ads Lead conversion event with deduplication event_id
-                        if (typeof oaiq === "function") {
-                            const eventId = data.event_id || '';
-                            oaiq(
-                                "measure",
-                                "lead_created",
-                                { type: "customer_action" },
-                                { event_id: eventId }
-                            );
-                        }
-                        submitBtn.textContent = "Success!";
-                        alert("Thank you! Your call request has been sent. We'll contact you shortly.");
-                        form.reset();
-                        modal.classList.remove("active");
-                    } else {
-                        submitBtn.textContent = "Error";
-                        alert("Error: " + data.message);
-                    }
-                })
-                .catch(error => {
-                    console.error("Error submitting form:", error);
-                    submitBtn.textContent = "Error";
-                    alert("There was an error sending your request. Please try again or email hey@humeen.com.");
-                })
-                .finally(() => {
-                    setTimeout(() => {
-                        submitBtn.disabled = false;
-                        submitBtn.textContent = "Schedule Call";
-                    }, 2000);
-                });
-            });
-        });
-    </script>
-
-    <script>
-      (function () {
-        if (window.ScrollSmoother && ScrollSmoother.get()) {
-          ScrollSmoother.get().kill();
-        }
-        const intro = document.getElementById('hmIntroOverlay');
-        if (intro) {
-          setTimeout(() => {
-            intro.classList.add('is-done');
-            document.body.classList.add('hm-hero-ready');
-          }, 1200);
-        } else {
-          document.body.classList.add('hm-hero-ready');
-        }
-        const hero = document.getElementById('home');
-        const cards = document.querySelectorAll('.hm-bento-card');
-        const titleSvg = document.querySelector('.hm-hero-title-svg');
-        const titleGrad = document.getElementById('hmTitleTorch');
-        const subSvg = document.querySelector('.hm-hero-sub-svg');
-        const subGrad = document.getElementById('hmSubTorch');
-        if (!hero) return;
-
-        function updateSvgTorch(svg, grad, clientX, clientY) {
-          if (!svg || !grad) return;
-          const rect = svg.getBoundingClientRect();
-          const vb = svg.viewBox.baseVal;
-          const x = ((clientX - rect.left) / rect.width) * vb.width;
-          const y = ((clientY - rect.top) / rect.height) * vb.height;
-          grad.setAttribute('cx', x.toFixed(1));
-          grad.setAttribute('cy', y.toFixed(1));
-        }
-
-        hero.addEventListener('mousemove', (e) => {
-          cards.forEach((card) => {
-            const rect = card.getBoundingClientRect();
-            card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
-            card.style.setProperty('--my', `${e.clientY - rect.top}px`);
-          });
-          updateSvgTorch(titleSvg, titleGrad, e.clientX, e.clientY);
-          updateSvgTorch(subSvg, subGrad, e.clientX, e.clientY);
-        });
-
-        const menuBtn = document.getElementById('hmMobileMenuBtn');
-        const drawer = document.getElementById('hmMobileDrawer');
-        const drawerClose = document.getElementById('hmMobileDrawerClose');
-        if (menuBtn && drawer) {
-          menuBtn.addEventListener('click', () => drawer.classList.add('open'));
-        }
-        if (drawerClose && drawer) {
-          drawerClose.addEventListener('click', () => drawer.classList.remove('open'));
-        }
-        if (drawer) {
-          drawer.querySelectorAll('a').forEach((link) => {
-            link.addEventListener('click', () => drawer.classList.remove('open'));
-          });
-        }
-
-        // Smooth Anchor Scroll
-        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-          anchor.addEventListener('click', (e) => {
-            const id = anchor.getAttribute('href');
-            if (id && id.length > 1) {
-              const target = document.querySelector(id);
-              if (target) {
-                e.preventDefault();
-                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-              }
-            }
-          });
-        });
-
-        // Torchlight Border Tracking for About Us & Services
-        const aboutSec = document.getElementById('about-section');
-        const aboutCards = document.querySelectorAll('#about-section .about-content, #about-section .about-content-2, #about-section .counter-item, #about-section .about-image, #about-section .about-video');
-        if (aboutSec && aboutCards.length) {
-          aboutSec.addEventListener('mousemove', (e) => {
-            aboutCards.forEach((card) => {
-              const rect = card.getBoundingClientRect();
-              card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
-              card.style.setProperty('--my', `${e.clientY - rect.top}px`);
-            });
-          });
-        }
-
-        const serviceSec = document.getElementById('services-section');
-        const serviceCards = document.querySelectorAll('#services-section .service-items, #services-section .service-thumb');
-        if (serviceSec && serviceCards.length) {
-          serviceSec.addEventListener('mousemove', (e) => {
-            serviceCards.forEach((card) => {
-              const rect = card.getBoundingClientRect();
-              card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
-              card.style.setProperty('--my', `${e.clientY - rect.top}px`);
-            });
-          });
-        }
-
-        const missionSec = document.getElementById('mission-section');
-        const missionCards = document.querySelectorAll('#mission-section .hm-mission-img-card, #mission-section .hm-mission-content-card, #mission-section .hm-brand-ribbon');
-        if (missionSec && missionCards.length) {
-          missionSec.addEventListener('mousemove', (e) => {
-            missionCards.forEach((card) => {
-              const rect = card.getBoundingClientRect();
-              card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
-              card.style.setProperty('--my', `${e.clientY - rect.top}px`);
-            });
-          });
-        }
-
-        const callSec = document.getElementById('book-call-section');
-        const callBoxes = document.querySelectorAll('#book-call-section .hm-call-box');
-        if (callSec && callBoxes.length) {
-          callSec.addEventListener('mousemove', (e) => {
-            callBoxes.forEach((box) => {
-              const rect = box.getBoundingClientRect();
-              box.style.setProperty('--mx', `${e.clientX - rect.left}px`);
-              box.style.setProperty('--my', `${e.clientY - rect.top}px`);
-            });
-          });
-        }
-
-        // Dynamic 8-Direction 3D Plate-Tilt on All Buttons
-        document.querySelectorAll('.hm-btn-touch, .hm-glass-bar, .theme-btn').forEach((btn) => {
-          btn.addEventListener('mousemove', (e) => {
-            btn.style.animation = 'none';
-            btn.style.opacity = '1';
-            const r = btn.getBoundingClientRect();
-            const nx = (e.clientX - r.left) / r.width - 0.5;
-            const ny = (e.clientY - r.top) / r.height - 0.5;
-            btn.style.transform = `perspective(600px) rotateX(${(-ny * 16).toFixed(2)}deg) rotateY(${(nx * 16).toFixed(2)}deg) translateY(-2px)`;
-          });
-          btn.addEventListener('mouseleave', () => {
-            btn.style.transform = '';
-          });
-        });
-
-        // Gentler 8-Direction 3D Plate-Tilt on Image Cards
-        document.querySelectorAll('.hm-bento-card, .service-thumb, .hm-mission-img-card, .about-video').forEach((card) => {
-          card.addEventListener('mousemove', (e) => {
-            const r = card.getBoundingClientRect();
-            const nx = (e.clientX - r.left) / r.width - 0.5;
-            const ny = (e.clientY - r.top) / r.height - 0.5;
-            card.style.transform = `perspective(800px) rotateX(${(-ny * 6).toFixed(2)}deg) rotateY(${(nx * 6).toFixed(2)}deg)`;
-          });
-          card.addEventListener('mouseleave', () => {
-            card.style.transform = '';
-          });
-        });
-
-        // Smooth Scroll-Parallax on Images
-        const parallaxImgs = document.querySelectorAll('.hm-bento-card img, .service-thumb img, .hm-mission-img-card img, #about-section .about-image img');
-        if (parallaxImgs.length) {
-          let ticking = false;
-          window.addEventListener('scroll', () => {
-            if (!ticking) {
-              window.requestAnimationFrame(() => {
-                const vh = window.innerHeight;
-                parallaxImgs.forEach((img) => {
-                  const rect = img.getBoundingClientRect();
-                  if (rect.bottom > 0 && rect.top < vh) {
-                    const offset = ((rect.top + rect.height / 2) - vh / 2) * -0.12;
-                    img.style.transform = `translateY(${offset.toFixed(1)}px) scale(1.04)`;
-                  }
-                });
-                ticking = false;
-              });
-              ticking = true;
-            }
-          }, { passive: true });
-        }
-
-        // Smooth Scroll-Reveal for About Us, Services & Mission
-        const aboutTargets = document.querySelectorAll(
-          '#about-section .about-content, #about-section .about-list li, #about-section .theme-btn, #about-section .counter-item, #about-section .about-image, #about-section h2, #services-section .section-title-area, #services-section .service-items, #services-section .service-thumb, #mission-section .hm-mission-img-card, #mission-section .hm-mission-content-card, #book-call-section .hm-call-box, #book-call-section .hm-erp-row'
-        );
-        aboutTargets.forEach((el, i) => {
-          el.classList.add('hm-scroll-reveal');
-          const d = (i % 3) + 1;
-          el.classList.add(`hm-scroll-delay-${d}`);
-        });
-
-        if ('IntersectionObserver' in window) {
-          const obs = new IntersectionObserver(
-            (entries) => {
-              entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                  entry.target.classList.add('is-revealed');
-                  obs.unobserve(entry.target);
-                }
-              });
-            },
-            { threshold: 0.02, rootMargin: '0px 0px 80px 0px' }
-          );
-          aboutTargets.forEach((el) => obs.observe(el));
-        } else {
-          aboutTargets.forEach((el) => el.classList.add('is-revealed'));
-        }
-      })();
-    </script>
+    <script src="assets/js/neuros-blue.js"></script>
 </body>
-
 </html>

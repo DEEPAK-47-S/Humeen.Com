@@ -220,6 +220,62 @@ try {
 
   $mail->send();
 
+  // Send automatic HTML confirmation email to the client
+  if (!empty($email) && filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    try {
+      $clientMail = new PHPMailer(true);
+      $clientMail->isSMTP();
+      $clientMail->Host = 'smtp.hostinger.com';
+      $clientMail->SMTPAuth = true;
+      $clientMail->Username = 'hey@humeen.com';
+      $clientMail->Password = 'Humee@@54321/';
+      $clientMail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
+      $clientMail->Port = 465;
+
+      $clientMail->setFrom('hey@humeen.com', 'Humeen');
+      $clientMail->addAddress($email, $name);
+      $clientMail->addReplyTo('hey@humeen.com', 'Humeen');
+
+      $clientMail->isHTML(true);
+      $clientMail->CharSet = 'UTF-8';
+      $clientMail->Subject = 'We received your request - Humeen';
+      $clientMail->Body = '<!DOCTYPE html>
+<html>
+<body style="margin:0;padding:0;background:#0a0a0c;font-family:Arial,sans-serif;color:#ffffff;">
+  <div style="max-width:600px;margin:30px auto;background:#111114;border:1px solid #1e3a8a;border-radius:16px;overflow:hidden;">
+    <div style="background:linear-gradient(90deg,#0a0a0c 0%,#1d4ed8 50%,#0a0a0c 100%);padding:32px;text-align:center;">
+      <h1 style="margin:0;color:#ffffff;font-size:24px;letter-spacing:1px;">HUMEEN</h1>
+      <p style="margin:8px 0 0;color:#93c5fd;font-size:13px;">Creative Digital Agency &amp; Influencer Production</p>
+    </div>
+    <div style="padding:32px;">
+      <h2 style="margin:0 0 12px;color:#ffffff;font-size:20px;">Hi ' . htmlspecialchars($name) . ',</h2>
+      <p style="margin:0 0 20px;color:rgba(255,255,255,0.8);font-size:15px;line-height:1.6;">
+        Thank you for reaching out to Humeen! We have received your inquiry and our team will get back to you within 24 hours.
+      </p>
+      <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(56,189,248,0.25);border-radius:12px;padding:18px;margin-bottom:24px;">
+        <p style="margin:0 0 8px;font-size:13px;color:#38bdf8;font-weight:bold;text-transform:uppercase;">Your Submitted Details</p>
+        <p style="margin:4px 0;font-size:14px;color:rgba(255,255,255,0.85);"><strong>Phone:</strong> ' . htmlspecialchars($phone) . '</p>
+        <p style="margin:4px 0;font-size:14px;color:rgba(255,255,255,0.85);"><strong>Service:</strong> ' . htmlspecialchars($service) . '</p>
+        <p style="margin:4px 0;font-size:14px;color:rgba(255,255,255,0.85);"><strong>Budget:</strong> ' . htmlspecialchars($budget) . '</p>
+        <p style="margin:4px 0;font-size:14px;color:rgba(255,255,255,0.85);"><strong>Timeline:</strong> ' . htmlspecialchars($timeline) . '</p>
+      </div>
+      <div style="text-align:center;">
+        <a href="https://humeen.com" style="display:inline-block;padding:12px 26px;background:#2563eb;color:#ffffff;text-decoration:none;border-radius:999px;font-weight:bold;font-size:14px;margin:4px;">Visit Humeen.com</a>
+        <a href="https://erp.humeen.com" style="display:inline-block;padding:12px 26px;background:#1f2937;border:1px solid #38bdf8;color:#ffffff;text-decoration:none;border-radius:999px;font-weight:bold;font-size:14px;margin:4px;">Visit Our ERP</a>
+      </div>
+    </div>
+    <div style="background:#0a0a0c;padding:16px;text-align:center;font-size:12px;color:rgba(255,255,255,0.45);border-top:1px solid rgba(255,255,255,0.08);">
+      &copy;2026 Humeen. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>';
+      $clientMail->send();
+    } catch (\Exception $autoReplyEx) {
+      // Non-blocking: do not fail main response if auto-reply fails
+    }
+  }
+
   // Generate a unique event ID for deduplication between Pixel and Conversions API
   $eventId = bin2hex(random_bytes(16));
 

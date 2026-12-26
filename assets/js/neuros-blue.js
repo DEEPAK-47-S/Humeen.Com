@@ -1,0 +1,74 @@
+/* Humeen - Neuros-Blue Interactive Controls */
+document.addEventListener('DOMContentLoaded', () => {
+  const sidepanel = document.getElementById('hbSidepanel');
+  const sidepanelBackdrop = document.getElementById('hbSidepanelBackdrop');
+  const gridTrigger = document.getElementById('hbGridTrigger');
+  const sidepanelClose = document.getElementById('hbSidepanelClose');
+  function toggleSidepanel(open) {
+    if (!sidepanel || !sidepanelBackdrop) return;
+    sidepanel.classList.toggle('open', open);
+    sidepanelBackdrop.classList.toggle('open', open);
+  }
+  if (gridTrigger) gridTrigger.addEventListener('click', () => toggleSidepanel(true));
+  if (sidepanelClose) sidepanelClose.addEventListener('click', () => toggleSidepanel(false));
+  if (sidepanelBackdrop) sidepanelBackdrop.addEventListener('click', () => toggleSidepanel(false));
+
+  const searchOverlay = document.getElementById('hbSearchOverlay');
+  const searchOpen = document.getElementById('hbSearchOpen');
+  const searchClose = document.getElementById('hbSearchClose');
+  const searchInput = document.getElementById('hbSearchInput');
+  if (searchOpen && searchOverlay) {
+    searchOpen.addEventListener('click', () => {
+      searchOverlay.classList.add('open');
+      if (searchInput) setTimeout(() => searchInput.focus(), 150);
+    });
+  }
+  if (searchClose && searchOverlay) {
+    searchClose.addEventListener('click', () => searchOverlay.classList.remove('open'));
+  }
+
+  const mobileDrawer = document.getElementById('hbMobileDrawer');
+  const mobileToggle = document.getElementById('hbMobileToggle');
+  const mobileClose = document.getElementById('hbMobileClose');
+  if (mobileToggle && mobileDrawer) mobileToggle.addEventListener('click', () => mobileDrawer.classList.add('open'));
+  if (mobileClose && mobileDrawer) mobileClose.addEventListener('click', () => mobileDrawer.classList.remove('open'));
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (searchOverlay) searchOverlay.classList.remove('open');
+      toggleSidepanel(false);
+      if (mobileDrawer) mobileDrawer.classList.remove('open');
+    }
+  });
+
+  const promptInput = document.getElementById('hbPromptInput');
+  document.querySelectorAll('.hb-chip[data-prompt]').forEach((chip) => {
+    chip.addEventListener('click', () => {
+      if (promptInput) {
+        promptInput.value = chip.getAttribute('data-prompt') || '';
+        promptInput.focus();
+      }
+    });
+  });
+
+  const faqItems = document.querySelectorAll('.hb-faq-item');
+  faqItems.forEach((item) => {
+    const trigger = item.querySelector('.hb-faq-trigger');
+    if (!trigger) return;
+    trigger.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      faqItems.forEach((other) => other.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  const headerEl = document.querySelector('.hb-header');
+  const scrollTopBtn = document.getElementById('hbScrollTop');
+  window.addEventListener('scroll', () => {
+    if (headerEl) headerEl.classList.toggle('scrolled', window.scrollY > 40);
+    if (scrollTopBtn) scrollTopBtn.classList.toggle('visible', window.scrollY > 360);
+  });
+  if (scrollTopBtn) {
+    scrollTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  }
+});
