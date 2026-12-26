@@ -2,33 +2,152 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Get in touch with Humeen for influencer marketing, video production, branding, web development, and performance marketing.">
-    <title>Contact | Humeen</title>
-    <link rel="shortcut icon" href="assets/img/humeen-logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts | Humeen - Creative Digital Agency &amp; Influencer Production</title>
     <link rel="icon" type="image/png" href="assets/img/humeen-logo.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/all.min.css">
     <link rel="stylesheet" href="assets/css/neuros-blue.css">
+    <style>
+        .nc-hero-banner {
+            position: relative;
+            margin: 120px 40px 64px;
+            border-radius: 24px;
+            overflow: hidden;
+            min-height: 360px;
+            background: linear-gradient(125deg, #09132e 0%, #1d4ed8 55%, #0ea5e9 100%);
+            display: flex;
+            align-items: center;
+            padding: 56px 64px;
+        }
+        .nc-hero-banner img.nc-hero-bg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.55;
+            mix-blend-mode: luminosity;
+        }
+        .nc-hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        .nc-hero-content h1 {
+            color: #ffffff;
+            font-size: clamp(42px, 5vw, 68px) !important;
+            margin: 14px 0 0;
+        }
+        .nc-hero-outline {
+            position: absolute;
+            right: 24px;
+            top: 50%;
+            transform: translateY(-50%) rotate(-90deg);
+            font-family: 'Sora', sans-serif;
+            font-size: 72px;
+            font-weight: 700;
+            color: transparent;
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.35);
+            pointer-events: none;
+            z-index: 2;
+        }
+        .nc-breadcrumb-tab {
+            position: absolute;
+            right: 40px;
+            bottom: 0;
+            background: #ffffff;
+            padding: 14px 28px;
+            border-radius: 18px 18px 0 0;
+            font-size: 14px;
+            font-weight: 600;
+            color: #111111;
+            z-index: 3;
+        }
+        .nc-breadcrumb-tab a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        .nc-contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: start;
+        }
+        .nc-info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px 24px;
+            margin-top: 40px;
+        }
+        .nc-info-grid h5 {
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #111111;
+        }
+        .nc-info-grid p, .nc-info-grid a {
+            font-size: 15px;
+            color: #4b5563;
+            margin-bottom: 4px;
+            text-decoration: none;
+        }
+        .nc-form-box {
+            background: #f0f2f4;
+            border-radius: 24px;
+            padding: 48px 44px;
+        }
+        .nc-line-input {
+            width: 100%;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(17, 17, 17, 0.22);
+            padding: 14px 0;
+            font-size: 15px;
+            color: #111111;
+            outline: none;
+            margin-bottom: 22px;
+            transition: border-color 0.25s ease;
+        }
+        .nc-line-input:focus {
+            border-bottom-color: #2563eb;
+        }
+        .nc-map-wrap {
+            margin: 80px 40px;
+            border-radius: 24px;
+            overflow: hidden;
+            height: 460px;
+            border: 1px solid rgba(17, 17, 17, 0.08);
+        }
+        .nc-map-wrap iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        @media (max-width: 991px) {
+            .nc-hero-banner { margin: 96px 16px 40px; padding: 36px 24px; min-height: 260px; }
+            .nc-hero-outline { display: none; }
+            .nc-contact-grid, .nc-info-grid { grid-template-columns: 1fr; gap: 32px; }
+            .nc-form-box { padding: 32px 24px; }
+            .nc-map-wrap { margin: 48px 16px; height: 340px; }
+        }
+    </style>
 </head>
 <body>
-    <button id="hbScrollTop" class="hb-scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-chevron-up"></i></button>
-
-    <header class="hb-header scrolled">
+    <header class="hb-header">
         <div class="hb-header-inner">
-            <div class="hb-header-left"><a href="home.html" class="hb-logo"><img src="assets/img/humeen-logo.png" alt="Humeen"><span>HUMEEN</span></a></div>
+            <div class="hb-header-left">
+                <button id="hbGridTrigger" class="hb-grid-trigger" aria-label="Open agency info"><i class="fa-solid fa-grip"></i></button>
+                <a href="home.html" class="hb-logo"><img src="assets/img/humeen-logo.png" alt="Humeen"><span>HUMEEN</span></a>
+            </div>
             <nav class="hb-nav" aria-label="Primary Navigation">
                 <a href="home.html" class="hb-nav-link">Home</a>
                 <a href="home.html#about-section" class="hb-nav-link">About</a>
                 <a href="service.html" class="hb-nav-link">Services</a>
                 <a href="blog.html" class="hb-nav-link">Blog</a>
-                <a href="contact.html" class="hb-nav-link active">Contact</a>
+                <a href="contact.html" class="hb-nav-link active">Contacts</a>
             </nav>
             <div class="hb-header-right">
+                <button id="hbSearchOpen" class="hb-search-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
                 <a href="contact.html" class="hb-btn-grad">Get in touch <i class="fa-solid fa-arrow-right"></i></a>
                 <button id="hbMobileToggle" class="hb-mobile-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
             </div>
@@ -36,72 +155,129 @@
     </header>
 
     <aside id="hbMobileDrawer" class="hb-mobile-drawer" aria-label="Mobile Navigation">
-        <div class="d-flex justify-content-between align-items-center"><a href="home.html" class="hb-logo"><img src="assets/img/humeen-logo.png" alt="Humeen"><span>HUMEEN</span></a><button id="hbMobileClose" class="hb-search-close" aria-label="Close menu">&times;</button></div>
+        <div class="d-flex justify-content-between align-items-center">
+            <a href="home.html" class="hb-logo"><img src="assets/img/humeen-logo.png" alt="Humeen"><span>HUMEEN</span></a>
+            <button id="hbMobileClose" class="hb-search-close" aria-label="Close menu">&times;</button>
+        </div>
         <nav class="hb-mobile-nav">
-            <a href="home.html">Home</a><a href="home.html#about-section">About Us</a><a href="service.html">Services</a><a href="blog.html">Blog</a><a href="contact.html" class="active">Contact</a>
+            <a href="home.html">Home</a>
+            <a href="home.html#about-section">About Us</a>
+            <a href="service.html">Services</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html" class="active">Contacts</a>
         </nav>
     </aside>
 
-    <section class="hb-about-wrap" style="padding: 150px 0 90px; text-align: center;">
-        <div class="hb-container">
-            <span class="hb-eyebrow" style="color: #38bdf8;">/ contact /</span>
-            <h1 class="hb-hero-title" style="margin-bottom: 14px;">Let&rsquo;s Build Something Extraordinary</h1>
-            <p class="hb-hero-subtitle" style="margin-bottom: 0;">Tell us about your brand, campaign goals, and timeline. Our team will respond within 24 hours.</p>
+    <!-- 1. Hero Banner -->
+    <section class="nc-hero-banner">
+        <img src="assets/img/hero/bento-ribbons.jpg" alt="" class="nc-hero-bg">
+        <div class="nc-hero-content">
+            <img src="assets/img/humeen-logo.png" alt="Humeen" style="height: 36px; filter: brightness(0) invert(1);">
+            <h1>Contacts</h1>
         </div>
+        <div class="nc-hero-outline" aria-hidden="true">Contacts</div>
+        <div class="nc-breadcrumb-tab"><a href="home.html">Home</a> / Contacts</div>
     </section>
 
-    <section class="hb-section hb-grid-bg">
+    <!-- 2. Get in Touch 2-Column Section -->
+    <section class="hb-section" style="padding-top: 24px;">
         <div class="hb-container">
-            <div class="row g-4 align-items-start">
-                <div class="col-lg-5">
-                    <div class="p-4 rounded-4" style="background: #1f1f1f; color: #ffffff;">
-                        <span class="hb-eyebrow" style="color: #38bdf8;">/ reach us /</span>
-                        <h3 class="text-white mb-3">Direct Channels</h3>
-                        <p style="color: rgba(255,255,255,0.72); font-size: 14px;">Prefer email or a quick discovery call? Reach out directly to our creative &amp; growth team.</p>
-                        <hr style="border-color: rgba(255,255,255,0.12);">
-                        <p class="mb-2"><strong>General:</strong> <a href="mailto:hey@humeen.com" style="color: #38bdf8;">hey@humeen.com</a></p>
-                        <p class="mb-4"><strong>Sales:</strong> <a href="mailto:sales@humeen.cloud" style="color: #38bdf8;">sales@humeen.cloud</a></p>
-                        <div class="hb-social-row">
-                            <a href="https://www.facebook.com/profile.php?id=61580547124915" target="_blank" rel="noopener" class="hb-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                            <a href="https://www.instagram.com/humeenofficial/?hl=en" target="_blank" rel="noopener" class="hb-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                            <a href="https://www.linkedin.com/company/humeen/" target="_blank" rel="noopener" class="hb-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="https://www.youtube.com/@humeenofficial" target="_blank" rel="noopener" class="hb-social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <div class="nc-contact-grid">
+                <div>
+                    <span class="hb-eyebrow">/ get in touch /</span>
+                    <h2 style="margin-bottom: 20px;">We are always ready to help you and answer your questions</h2>
+                    <p style="color: #4b5563;">Reach out to our team for influencer production, brand videos, performance marketing, or custom web experiences.</p>
+
+                    <div class="nc-info-grid">
+                        <div>
+                            <h5>Call Center</h5>
+                            <p>+91 98400 00000</p>
+                            <p>Mon – Sat, 10 AM – 7 PM IST</p>
+                        </div>
+                        <div>
+                            <h5>Our Location</h5>
+                            <p>Coimbatore, Tamil Nadu</p>
+                            <p>India</p>
+                        </div>
+                        <div>
+                            <h5>Email</h5>
+                            <p><a href="mailto:hey@humeen.com">hey@humeen.com</a></p>
+                            <p><a href="mailto:sales@humeen.cloud">sales@humeen.cloud</a></p>
+                        </div>
+                        <div>
+                            <h5>Social network</h5>
+                            <div class="hb-social-row" style="margin-top: 8px;">
+                                <a href="https://www.facebook.com/profile.php?id=61580547124915" target="_blank" rel="noopener" class="hb-social-link" style="color:#111; border-color:rgba(17,17,17,0.2);" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="https://www.instagram.com/humeenofficial/?hl=en" target="_blank" rel="noopener" class="hb-social-link" style="color:#111; border-color:rgba(17,17,17,0.2);" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.linkedin.com/company/humeen/" target="_blank" rel="noopener" class="hb-social-link" style="color:#111; border-color:rgba(17,17,17,0.2);" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="https://www.youtube.com/@humeenofficial" target="_blank" rel="noopener" class="hb-social-link" style="color:#111; border-color:rgba(17,17,17,0.2);" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="col-lg-7">
-                    <form class="p-4 p-md-5 rounded-4 bg-white border" action="contact.php" method="POST">
-                        <div class="row g-3">
-                            <div class="col-md-6"><label class="form-label fw-semibold" for="first_name">First Name *</label><input id="first_name" type="text" name="first_name" class="form-control" placeholder="First Name" required></div>
-                            <div class="col-md-6"><label class="form-label fw-semibold" for="last_name">Last Name *</label><input id="last_name" type="text" name="last_name" class="form-control" placeholder="Last Name" required></div>
-                            <div class="col-md-6"><label class="form-label fw-semibold" for="email">Email Address *</label><input id="email" type="email" name="email" class="form-control" placeholder="you@company.com" required></div>
-                            <div class="col-md-6"><label class="form-label fw-semibold" for="phone">Phone Number *</label><input id="phone" type="tel" name="phone" class="form-control" placeholder="+91 98765 43210" required></div>
-                            <div class="col-md-4"><label class="form-label fw-semibold" for="service">Service Needed *</label><select id="service" name="service" class="form-select" required><option value="">Select Service</option><option value="Influencer Production">Influencer Production</option><option value="Video & Reel Studio">Video &amp; Reel Studio</option><option value="Social Media Marketing">Social Media Marketing</option><option value="Performance Marketing">Performance Marketing</option><option value="Website & SEO">Website &amp; SEO</option></select></div>
-                            <div class="col-md-4"><label class="form-label fw-semibold" for="budget">Monthly Budget *</label><select id="budget" name="budget" class="form-select" required><option value="">Select Budget</option><option value="Under ₹50,000">Under ₹50,000</option><option value="₹50,000 - ₹1,50,000">₹50,000 - ₹1,50,000</option><option value="₹1,50,000 - ₹5,00,000">₹1,50,000 - ₹5,00,000</option><option value="₹5,00,000+">₹5,00,000+</option></select></div>
-                            <div class="col-md-4"><label class="form-label fw-semibold" for="timeline">Timeline *</label><select id="timeline" name="timeline" class="form-select" required><option value="">Select Timeline</option><option value="Immediate">Immediate</option><option value="Within 2 Weeks">Within 2 Weeks</option><option value="Within 1 Month">Within 1 Month</option><option value="Flexible">Flexible</option></select></div>
-                            <div class="col-12"><label class="form-label fw-semibold" for="message">Project Details *</label><textarea id="message" name="message" rows="4" class="form-control" placeholder="Tell us about your brand and goals..." required></textarea></div>
-                            <div class="col-12 mt-3"><button type="submit" class="hb-btn-grad">Send Message <i class="fa-solid fa-paper-plane"></i></button></div>
-                        </div>
+                <div class="nc-form-box">
+                    <h3 style="margin-bottom: 10px;">Get in Touch</h3>
+                    <p style="color: #4b5563; font-size: 15px; margin-bottom: 28px;">Define your goals and identify areas where Humeen can add value to your brand</p>
+                    <form action="contact.php" method="POST">
+                        <input type="text" name="name" class="nc-line-input" placeholder="Full name *" required>
+                        <input type="tel" name="phone" class="nc-line-input" placeholder="Phone number *" required>
+                        <input type="email" name="email" class="nc-line-input" placeholder="Email *" required>
+                        <input type="text" name="service" class="nc-line-input" placeholder="Service needed (e.g. Influencer Campaign, SEO)">
+                        <textarea name="message" rows="3" class="nc-line-input" placeholder="Message *" required></textarea>
+                        <button type="submit" class="hb-btn-grad" style="background: #1f2937; color: #ffffff; border: none; padding: 14px 28px;">
+                            <i class="fa-solid fa-chevron-right"></i> Send a message
+                        </button>
                     </form>
                 </div>
-            </div>
-
-            <!-- Humeen Google Maps Location -->
-            <div class="mt-5 rounded-4 overflow-hidden border hb-reveal" style="border-radius: 24px !important;">
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.9356511286387!2d77.005504!3d10.968229800000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa61a1741b8ae86c7%3A0x5ebe8a92357c2ce1!2sHumeen!5e0!3m2!1sen!2sin!4v1798285983691!5m2!1sen!2sin"
-                    width="100%" height="450" style="border:0; display:block;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
-                </iframe>
             </div>
         </div>
     </section>
 
+    <!-- 3. Full-Width Rounded Google Maps -->
+    <div class="nc-map-wrap">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.9356511286387!2d77.005504!3d10.968229800000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa61a1741b8ae86c7%3A0x5ebe8a92357c2ce1!2sHumeen!5e0!3m2!1sen!2sin!4v1798285983691!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Humeen Location Map"></iframe>
+    </div>
+
+    <!-- 4. Dark Rounded Footer -->
     <footer class="hb-footer">
         <div class="hb-container">
-            <div class="hb-subfooter"><div>&copy;2026 Humeen. All rights reserved.</div><div class="hb-subfooter-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-conditions.html">Terms &amp; Conditions</a></div></div>
+            <div class="hb-footer-grid">
+                <div style="grid-column: span 2;">
+                    <a href="home.html" class="hb-logo mb-3"><img src="assets/img/humeen-logo.png" alt="Humeen"><span>HUMEEN</span></a>
+                    <h2 style="font-size: clamp(28px, 3vw, 42px) !important; background: linear-gradient(90deg, #60a5fa, #38bdf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-top: 18px;">
+                        It&rsquo;s blow your mind!<br>Meet Humeen
+                    </h2>
+                </div>
+                <div>
+                    <h6>Company</h6>
+                    <ul>
+                        <li><a href="home.html#about-section">About</a></li>
+                        <li><a href="service.html">Services</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contacts</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h6>Services</h6>
+                    <ul>
+                        <li><a href="service.html">Influencer Production</a></li>
+                        <li><a href="service.html">Brand Videos</a></li>
+                        <li><a href="service.html">Performance Ads</a></li>
+                        <li><a href="https://erp.humeen.com" target="_blank" rel="noopener">Humeen ERP</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="hb-subfooter">
+                <div>&copy;Humeen 2026. All rights reserved.</div>
+                <div class="hb-subfooter-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-conditions.html">Terms &amp; Conditions</a>
+                </div>
+            </div>
         </div>
     </footer>
+
     <script src="assets/js/bootstrap.bundle.min.js"></script>
     <script src="assets/js/neuros-blue.js"></script>
 </body>
