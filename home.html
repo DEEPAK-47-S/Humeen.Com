@@ -139,9 +139,19 @@
         </div>
     </section>
 
-    <!-- 2. About Section (/ about / with HUMEEN Outline) -->
+    <!-- 2. About Section (/ about / with Clean SVG HUMEEN Outline) -->
     <section id="about-section" class="hb-about-wrap">
-        <div class="hb-about-outline-bg" aria-hidden="true">HUMEEN</div>
+        <div class="hb-about-outline-bg" aria-hidden="true">
+            <svg viewBox="0 0 600 130" style="width:100%;height:auto;overflow:visible;">
+                <defs>
+                    <linearGradient id="hbOutlineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#386bb7" />
+                        <stop offset="100%" stop-color="#0ea5e9" />
+                    </linearGradient>
+                </defs>
+                <text x="300" y="105" text-anchor="middle" font-family="Sora, sans-serif" font-weight="700" font-size="112" fill="none" stroke="url(#hbOutlineGrad)" stroke-width="1.4" stroke-linejoin="round">HUMEEN</text>
+            </svg>
+        </div>
         <div class="hb-container">
             <div class="hb-about-grid">
                 <div class="hb-about-emblem">
@@ -212,8 +222,10 @@
     <!-- 4. How It Works (/ how it works /) -->
     <section class="hb-section hb-grid-bg" style="padding-top: 20px;">
         <div class="hb-container">
-            <div class="hb-how-grid">
-                <div></div>
+            <div class="hb-how-grid" style="align-items: center;">
+                <div>
+                    <img src="assets/img/about/mission.jpg" alt="How Humeen Works" style="width:100%; border-radius:24px; object-fit:cover; max-height:520px; filter: hue-rotate(190deg) saturate(1.1);">
+                </div>
                 <div>
                     <span class="hb-eyebrow">/ how it works /</span>
                     <h2 class="mb-3" style="font-size: clamp(28px, 3.4vw, 44px);">How we launch &amp; scale your brand with Humeen</h2>
