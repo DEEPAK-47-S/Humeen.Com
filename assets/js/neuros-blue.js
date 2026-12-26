@@ -71,4 +71,17 @@ document.addEventListener('DOMContentLoaded', () => {
   if (scrollTopBtn) {
     scrollTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   }
+
+  const revealTargets = document.querySelectorAll('.hb-section-header, .hb-feature-card, .hb-step-item, .hb-gallery-item, .hb-faq-item, .hb-blog-card, .hb-about-emblem, .hb-about-content, .hb-prefooter');
+  revealTargets.forEach((el) => el.classList.add('hb-reveal'));
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('is-visible'); obs.unobserve(e.target); }
+      });
+    }, { threshold: 0.08 });
+    revealTargets.forEach((el) => obs.observe(el));
+  } else {
+    revealTargets.forEach((el) => el.classList.add('is-visible'));
+  }
 });
