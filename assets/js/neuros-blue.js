@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
     scrollTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   }
 
-  const revealTargets = document.querySelectorAll('.hb-section-header, .hb-feature-card, .hb-step-item, .hb-gallery-item, .hb-faq-item, .hb-blog-card, .hb-about-emblem, .hb-about-content, .hb-prefooter');
+  const revealTargets = document.querySelectorAll('.hb-section-header, .hb-feature-card, .hb-step-item, .hb-gallery-item, .hb-faq-item, .hb-blog-card, .hb-about-emblem, .hb-about-content, .hb-prefooter, .hb-reveal');
   revealTargets.forEach((el) => el.classList.add('hb-reveal'));
   if ('IntersectionObserver' in window) {
     const obs = new IntersectionObserver((entries) => {
