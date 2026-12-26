@@ -810,3 +810,31 @@ html, body {
     opacity: 1;
     transform: translateY(0);
 }
+
+
+/* ==========================================================================
+   FAQ Question Alignment & Closed Answer Fix
+   ========================================================================== */
+.hb-faq-trigger > span {
+    display: flex;
+    align-items: flex-start;
+    text-align: left;
+    flex: 1;
+    padding-right: 24px;
+}
+
+.hb-faq-num {
+    flex-shrink: 0;
+    min-width: 120px;
+    padding-top: 4px;
+}
+
+.hb-faq-item:not(.is-open) .hb-faq-answer {
+    display: none;
+}
+
+@media (max-width: 767px) {
+    .hb-faq-num {
+        min-width: 44px;
+    }
+}
