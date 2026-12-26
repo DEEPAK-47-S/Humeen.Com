@@ -771,3 +771,26 @@ html, body {
         text-align: center;
     }
 }
+
+
+/* ==========================================================================
+   Hero H1 Slight Reduction & Larger FAQ Section
+   ========================================================================== */
+.hb-hero h1 {
+    font-size: clamp(36px, 4.2vw, 56px) !important;
+}
+
+#faq-section .hb-container {
+    padding: 80px 56px;
+}
+
+.hb-faq-trigger {
+    font-size: clamp(22px, 2.5vw, 30px) !important;
+    padding: 32px 0;
+}
+
+.hb-faq-answer {
+    font-size: 17px !important;
+    line-height: 1.75;
+    padding-bottom: 32px;
+}
