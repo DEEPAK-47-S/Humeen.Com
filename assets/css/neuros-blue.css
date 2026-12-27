@@ -932,3 +932,27 @@ select.form-select {
     color: #ffffff !important;
     font-size: 16px;
 }
+
+
+/* ==========================================================================
+   Larger Borderless Glassmorphism Header + Scroll Hide/Reappear
+   ========================================================================== */
+.hb-header {
+    border: none !important;
+    border-bottom: none !important;
+    background: #111111 !important;
+    padding: 24px 44px !important;
+    min-height: 98px;
+    transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), background 0.35s ease, backdrop-filter 0.35s ease !important;
+}
+
+.hb-header.is-hidden {
+    transform: translateY(-110%) !important;
+}
+
+.hb-header.is-glass {
+    background: rgba(17, 17, 17, 0.84) !important;
+    backdrop-filter: blur(18px) !important;
+    -webkit-backdrop-filter: blur(18px) !important;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45) !important;
+}
