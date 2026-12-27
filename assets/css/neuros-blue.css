@@ -1132,9 +1132,11 @@ select.form-select {
 
 /* Ensure sidepanel & vertical close strip sit ABOVE backdrop overlay at 100% brightness */
 .hb-sidepanel {
-    z-index: 1090 !important;
+    z-index: 99990 !important;
+    opacity: 1 !important;
 }
 
 .hb-sidepanel-strip {
-    z-index: 1091 !important;
+    z-index: 99991 !important;
+    opacity: 1 !important;
 }
