@@ -1089,9 +1089,13 @@ select.form-select {
 /* ==========================================================================
    Full Brightness on Images & Menu Strip + Visible Neon Blue HUMEEN Outline
    ========================================================================== */
-.hb-mosaic-card img,
-.hb-sidepanel-strip {
+.hb-mosaic-card img {
     filter: brightness(1.08) contrast(1.04) !important;
+    opacity: 1 !important;
+}
+
+.hb-sidepanel-strip {
+    filter: brightness(1.35) saturate(1.25) contrast(1.08) !important;
     opacity: 1 !important;
 }
 
