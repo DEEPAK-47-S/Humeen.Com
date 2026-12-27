@@ -884,3 +884,17 @@ select.form-select {
     visibility: visible !important;
     transform: none !important;
 }
+
+
+/* ==========================================================================
+   Consistent Neuros Rounded Footer & Flush Sub-Footer Across All Pages
+   ========================================================================== */
+.hb-footer {
+    border-radius: 24px !important;
+    padding-bottom: 0 !important;
+}
+
+.hb-subfooter {
+    border-radius: 20px 20px 0 0 !important;
+    margin-top: 48px !important;
+}
