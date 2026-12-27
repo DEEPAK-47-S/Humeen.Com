@@ -1128,3 +1128,13 @@ select.form-select {
     background: linear-gradient(180deg, rgba(14, 165, 233, 0.35) 0%, rgba(37, 99, 235, 0.25) 100%), url('../img/hero/bento-ribbons.jpg') center/cover no-repeat !important;
     filter: brightness(1.5) saturate(1.3) contrast(1.08) !important;
 }
+
+
+/* Ensure sidepanel & vertical close strip sit ABOVE backdrop overlay at 100% brightness */
+.hb-sidepanel {
+    z-index: 1090 !important;
+}
+
+.hb-sidepanel-strip {
+    z-index: 1091 !important;
+}

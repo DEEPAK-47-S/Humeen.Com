@@ -169,30 +169,26 @@ document.addEventListener('DOMContentLoaded', () => {
 })();
 
 
-/* Header scroll hide-and-auto-reappear with glassmorphism */
+/* Header: hide once on first downward scroll, auto-reappear with glassmorphism */
 (function () {
     const hdr = document.querySelector('.hb-header');
     if (!hdr) return;
-    let lastY = window.scrollY;
-    let reappearTimer = null;
+    let didFirstBounce = false;
     window.addEventListener('scroll', () => {
         const y = window.scrollY;
         if (y > 80) {
             hdr.classList.add('is-glass');
         } else {
             hdr.classList.remove('is-glass');
+            didFirstBounce = false;
         }
-        if (y > 140 && y > lastY) {
+        if (!didFirstBounce && y > 140) {
+            didFirstBounce = true;
             hdr.classList.add('is-hidden');
-            clearTimeout(reappearTimer);
-            reappearTimer = setTimeout(() => {
+            setTimeout(() => {
                 hdr.classList.remove('is-hidden');
             }, 350);
-        } else {
-            clearTimeout(reappearTimer);
-            hdr.classList.remove('is-hidden');
         }
-        lastY = y;
     }, { passive: true });
 })();
 
