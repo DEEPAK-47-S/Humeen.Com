@@ -201,3 +201,27 @@ document.addEventListener('DOMContentLoaded', () => {
         link.innerHTML = '<span class="hb-nav-roll">' + txt + '</span>';
     });
 })();
+
+
+/* Neuros vertical liquid-blue close strip next to #hbSidepanel */
+(function () {
+    const sp = document.getElementById('hbSidepanel');
+    if (!sp || document.getElementById('hbSidepanelStrip')) return;
+    const strip = document.createElement('div');
+    strip.id = 'hbSidepanelStrip';
+    strip.className = 'hb-sidepanel-strip';
+    strip.innerHTML = '<button type="button" aria-label="Close panel">&times; Close</button>';
+    document.body.appendChild(strip);
+
+    const syncStrip = () => {
+        const open = sp.classList.contains('is-open') || sp.classList.contains('active') || sp.classList.contains('open');
+        strip.classList.toggle('is-open', open);
+    };
+    new MutationObserver(syncStrip).observe(sp, { attributes: true, attributeFilter: ['class'] });
+    strip.querySelector('button').addEventListener('click', () => {
+        const closeBtn = sp.querySelector('.hb-search-close, [aria-label*="Close"]');
+        if (closeBtn) closeBtn.click();
+        sp.classList.remove('is-open', 'active', 'open');
+        syncStrip();
+    });
+})();
