@@ -1199,3 +1199,35 @@ section:has(.hb-features-grid)::after {
     pointer-events: none;
     z-index: 0;
 }
+
+
+/* ==========================================================================
+   Exact Neuros Mobile Drawer (.hb-mobile-drawer)
+   ========================================================================== */
+.hb-mobile-drawer {
+    background: #161618 !important;
+    padding: 32px 28px !important;
+}
+
+.hb-mobile-nav a {
+    background: transparent !important;
+    border-radius: 0 !important;
+    padding: 12px 0 !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.06em !important;
+    text-transform: uppercase !important;
+    color: #ffffff !important;
+}
+
+.hb-mobile-nav a.active {
+    color: #3b82f6 !important;
+    background: transparent !important;
+}
+
+.hb-mobile-drawer .hb-search-close {
+    background: transparent !important;
+    border: none !important;
+    font-size: 28px !important;
+    color: #ffffff !important;
+}
