@@ -962,7 +962,7 @@ select.form-select {
    Header-Hero Gap, Nav Vertical Text-Roll Hover & About Gray HUMEEN Outline
    ========================================================================== */
 .hb-hero {
-    padding-top: 122px !important;
+    padding-top: 142px !important;
 }
 
 /* Vertical text-roll animation on nav links */
@@ -997,12 +997,12 @@ select.form-select {
     transform: translateY(0);
 }
 
-/* About section: larger light-gray transparent HUMEEN outline & centered logo */
+/* About section: neon blue outline only, transparent fill */
 #about-section svg text,
 .hb-about-outline text {
-    stroke: rgba(255, 255, 255, 0.18) !important;
-    fill: rgba(255, 255, 255, 0.03) !important;
-    font-size: 165px !important;
+    stroke: url(#humeenNeonGrad) !important;
+    fill: transparent !important;
+    font-size: 155px !important;
 }
 
 #about-section .hb-about-logo-col {
