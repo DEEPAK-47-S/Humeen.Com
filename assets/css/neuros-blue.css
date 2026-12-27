@@ -911,3 +911,24 @@ select.form-select {
     color: #ffffff !important;
     padding: 6px !important;
 }
+
+
+/* ==========================================================================
+   Exact Neuros Floating Sidepanel Drawer (Blue Theme)
+   ========================================================================== */
+.hb-sidepanel {
+    margin: 16px;
+    height: calc(100vh - 32px) !important;
+    border-radius: 24px !important;
+    background: radial-gradient(circle at 90% 95%, rgba(37, 99, 235, 0.45) 0%, rgba(14, 165, 233, 0.18) 28%, #161618 65%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55) !important;
+    padding: 40px 36px !important;
+}
+
+.hb-sidepanel .hb-social-link {
+    background: transparent !important;
+    border: none !important;
+    color: #ffffff !important;
+    font-size: 16px;
+}
