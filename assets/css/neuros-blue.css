@@ -829,14 +829,28 @@ html, body {
     padding-top: 4px;
 }
 
+.hb-faq-answer {
+    display: block !important;
+    overflow: hidden;
+    transition: max-height 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease, padding-bottom 0.45s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
 .hb-faq-item:not(.is-open):not(.active):not(.open) .hb-faq-answer {
-    display: none;
+    max-height: 0 !important;
+    opacity: 0 !important;
+    padding-bottom: 0 !important;
 }
 
 .hb-faq-item.is-open .hb-faq-answer,
 .hb-faq-item.active .hb-faq-answer,
 .hb-faq-item.open .hb-faq-answer {
-    display: block;
+    max-height: 360px !important;
+    opacity: 1 !important;
+    padding-bottom: 32px !important;
+}
+
+.hb-faq-chevron {
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1) !important;
 }
 
 @media (max-width: 767px) {
