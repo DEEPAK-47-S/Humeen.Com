@@ -1140,3 +1140,48 @@ select.form-select {
     z-index: 99991 !important;
     opacity: 1 !important;
 }
+
+
+/* ==========================================================================
+   Features Section: Larger Text & Neuros-Style Curved Wave Lines Background
+   ========================================================================== */
+.hb-features-grid .hb-feature-card h3 {
+    font-size: 22px !important;
+    line-height: 1.35 !important;
+    margin-bottom: 12px !important;
+}
+
+.hb-features-grid .hb-feature-card p {
+    font-size: 16.5px !important;
+    line-height: 1.65 !important;
+}
+
+.hb-features-grid .hb-feature-icon {
+    width: 58px !important;
+    height: 58px !important;
+    font-size: 22px !important;
+    margin-bottom: 20px !important;
+}
+
+section:has(.hb-features-grid) {
+    position: relative;
+    overflow: hidden;
+}
+
+section:has(.hb-features-grid)::after {
+    content: "";
+    position: absolute;
+    top: -60px;
+    right: -80px;
+    width: 680px;
+    height: 460px;
+    background-image: repeating-radial-gradient(
+        circle at 100% 0%,
+        transparent 0,
+        transparent 14px,
+        rgba(37, 99, 235, 0.08) 15px,
+        transparent 16px
+    );
+    pointer-events: none;
+    z-index: 0;
+}
