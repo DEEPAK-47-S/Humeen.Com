@@ -956,3 +956,57 @@ select.form-select {
     -webkit-backdrop-filter: blur(18px) !important;
     box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45) !important;
 }
+
+
+/* ==========================================================================
+   Header-Hero Gap, Nav Vertical Text-Roll Hover & About Gray HUMEEN Outline
+   ========================================================================== */
+.hb-hero {
+    padding-top: 122px !important;
+}
+
+/* Vertical text-roll animation on nav links */
+.hb-nav-link {
+    position: relative;
+    overflow: hidden;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+.hb-nav-link .hb-nav-roll {
+    display: inline-block;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hb-nav-link::after {
+    content: attr(data-text);
+    position: absolute;
+    left: 0;
+    right: 0;
+    text-align: center;
+    transform: translateY(130%);
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hb-nav-link:hover .hb-nav-roll {
+    transform: translateY(-130%);
+}
+
+.hb-nav-link:hover::after {
+    transform: translateY(0);
+}
+
+/* About section: larger light-gray transparent HUMEEN outline & centered logo */
+#about-section svg text,
+.hb-about-outline text {
+    stroke: rgba(255, 255, 255, 0.18) !important;
+    fill: rgba(255, 255, 255, 0.03) !important;
+    font-size: 165px !important;
+}
+
+#about-section .hb-about-logo-col {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

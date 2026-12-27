@@ -189,3 +189,15 @@ document.addEventListener('DOMContentLoaded', () => {
         lastY = y;
     }, { passive: true });
 })();
+
+
+/* Nav link vertical text-roll setup */
+(function () {
+    document.querySelectorAll('.hb-nav-link').forEach((link) => {
+        if (link.dataset.rollInit) return;
+        link.dataset.rollInit = '1';
+        const txt = link.textContent.trim();
+        link.setAttribute('data-text', txt);
+        link.innerHTML = '<span class="hb-nav-roll">' + txt + '</span>';
+    });
+})();
