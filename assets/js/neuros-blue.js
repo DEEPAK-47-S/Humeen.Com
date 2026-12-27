@@ -169,11 +169,12 @@ document.addEventListener('DOMContentLoaded', () => {
 })();
 
 
-/* Header scroll hide-on-down / glassmorphism-reappear-on-up */
+/* Header scroll hide-and-auto-reappear with glassmorphism */
 (function () {
     const hdr = document.querySelector('.hb-header');
     if (!hdr) return;
     let lastY = window.scrollY;
+    let reappearTimer = null;
     window.addEventListener('scroll', () => {
         const y = window.scrollY;
         if (y > 80) {
@@ -183,7 +184,12 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (y > 140 && y > lastY) {
             hdr.classList.add('is-hidden');
+            clearTimeout(reappearTimer);
+            reappearTimer = setTimeout(() => {
+                hdr.classList.remove('is-hidden');
+            }, 350);
         } else {
+            clearTimeout(reappearTimer);
             hdr.classList.remove('is-hidden');
         }
         lastY = y;
