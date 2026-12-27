@@ -898,3 +898,16 @@ select.form-select {
     border-radius: 20px 20px 0 0 !important;
     margin-top: 48px !important;
 }
+
+
+/* ==========================================================================
+   Exact Neuros Header Grid Trigger (Transparent, No Box/Border)
+   ========================================================================== */
+#hbGridTrigger,
+.hb-grid-trigger {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: #ffffff !important;
+    padding: 6px !important;
+}
