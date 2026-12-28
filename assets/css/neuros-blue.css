@@ -1260,8 +1260,6 @@ section:has(.hb-features-grid)::after {
         left: 0 !important;
         right: 0 !important;
     }
-    #hbGridTrigger,
-    .hb-grid-trigger,
     #hbSearchOpen,
     .hb-search-btn,
     .hb-header-right .hb-btn-grad,
