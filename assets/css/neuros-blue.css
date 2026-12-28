@@ -1300,3 +1300,51 @@ section:has(.hb-features-grid)::after {
     height: auto !important;
     filter: brightness(0) invert(1) !important;
 }
+
+
+/* ==========================================================================
+   Mobile 1-by-1 Hero Stack & Exact Neuros Mobile Drawer
+   ========================================================================== */
+@media (max-width: 767px) {
+    .hb-hero-mosaic {
+        grid-template-columns: 1fr !important;
+        gap: 16px !important;
+    }
+    .hb-mosaic-col {
+        display: contents !important;
+    }
+    .hb-mosaic-card {
+        width: 100% !important;
+        height: 210px !important;
+        border-radius: 20px !important;
+    }
+    .hb-hero h1 {
+        font-size: 30px !important;
+    }
+}
+
+.hb-mobile-drawer .hb-logo {
+    display: none !important;
+}
+
+.hb-mobile-contacts {
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    padding-top: 24px;
+    margin-top: 20px;
+}
+
+.hb-mobile-contacts-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: rgba(255, 255, 255, 0.45);
+    margin-bottom: 14px;
+}
+
+.hb-mobile-contacts a.hb-mc-email {
+    color: #ffffff;
+    text-decoration: underline;
+    font-size: 15px;
+    display: inline-block;
+    margin-bottom: 18px;
+}

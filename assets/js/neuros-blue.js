@@ -227,3 +227,25 @@ document.addEventListener('DOMContentLoaded', () => {
         syncStrip();
     });
 })();
+
+
+/* Inject Neuros-style CONTACTS block into mobile drawer if missing */
+(function () {
+    const drawer = document.getElementById('hbMobileDrawer');
+    if (!drawer || drawer.querySelector('.hb-mobile-contacts')) return;
+    const block = document.createElement('div');
+    block.className = 'hb-mobile-contacts';
+    block.innerHTML =
+        '<div class="hb-mobile-contacts-label">CONTACTS</div>' +
+        '<div style="color:#fff;font-size:15px;font-weight:600;margin-bottom:8px;">+91 98400 00000</div>' +
+        '<a href="mailto:hey@humeen.com" class="hb-mc-email">hey@humeen.com</a>' +
+        '<div class="hb-social-row" style="margin-bottom:20px;">' +
+            '<a href="https://www.facebook.com/profile.php?id=61580547124915" target="_blank" rel="noopener" class="hb-social-link" style="background:transparent;border:none;color:#fff;"><i class="fab fa-facebook-f"></i></a>' +
+            '<a href="https://www.instagram.com/humeenofficial/?hl=en" target="_blank" rel="noopener" class="hb-social-link" style="background:transparent;border:none;color:#fff;"><i class="fab fa-instagram"></i></a>' +
+            '<a href="https://www.linkedin.com/company/humeen/" target="_blank" rel="noopener" class="hb-social-link" style="background:transparent;border:none;color:#fff;"><i class="fab fa-linkedin-in"></i></a>' +
+            '<a href="https://www.youtube.com/@humeenofficial" target="_blank" rel="noopener" class="hb-social-link" style="background:transparent;border:none;color:#fff;"><i class="fab fa-youtube"></i></a>' +
+        '</div>' +
+        '<a href="contact.html" class="hb-btn-grad w-100 justify-content-center">Get in touch</a>';
+    const nav = drawer.querySelector('.hb-mobile-nav');
+    if (nav) nav.insertAdjacentElement('afterend', block);
+})();
