@@ -1284,3 +1284,19 @@ section:has(.hb-features-grid)::after {
     left: auto !important;
     right: 0 !important;
 }
+
+
+/* ==========================================================================
+   About Section: Larger White Logo & Subtle Translucent Background Circles
+   ========================================================================== */
+#about-section {
+    background-image:
+        radial-gradient(circle at 12% 58%, rgba(255, 255, 255, 0.035) 0%, rgba(255, 255, 255, 0.035) 22%, transparent 22.5%),
+        radial-gradient(circle at 48% 52%, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.03) 18%, transparent 18.5%) !important;
+}
+
+#about-section img[src*="humeen-logo"] {
+    width: 210px !important;
+    height: auto !important;
+    filter: brightness(0) invert(1) !important;
+}
