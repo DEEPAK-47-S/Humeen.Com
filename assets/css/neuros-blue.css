@@ -1247,3 +1247,40 @@ section:has(.hb-features-grid)::after {
         display: none !important;
     }
 }
+
+
+/* ==========================================================================
+   Exact Neuros Mobile Header (Logo + Hamburger Only) & Right-Side Drawer
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .hb-header {
+        border-radius: 0 !important;
+        padding: 14px 20px !important;
+        min-height: 64px !important;
+        left: 0 !important;
+        right: 0 !important;
+    }
+    #hbGridTrigger,
+    .hb-grid-trigger,
+    #hbSearchOpen,
+    .hb-search-btn,
+    .hb-header-right .hb-btn-grad,
+    .hb-logo span {
+        display: none !important;
+    }
+    .hb-mobile-toggle {
+        background: transparent !important;
+        border: none !important;
+        color: #ffffff !important;
+        font-size: 22px !important;
+        padding: 4px !important;
+    }
+    .hb-hero {
+        padding-top: 88px !important;
+    }
+}
+
+.hb-mobile-drawer {
+    left: auto !important;
+    right: 0 !important;
+}
