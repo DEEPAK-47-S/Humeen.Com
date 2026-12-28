@@ -867,7 +867,7 @@ html, body {
     filter: brightness(0) invert(1) !important;
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 1270px) {
     .hb-nav {
         display: none !important;
     }
@@ -1252,7 +1252,7 @@ section:has(.hb-features-grid)::after {
 /* ==========================================================================
    Exact Neuros Mobile Header (Logo + Hamburger Only) & Right-Side Drawer
    ========================================================================== */
-@media (max-width: 1200px) {
+@media (max-width: 1270px) {
     .hb-header {
         border-radius: 0 !important;
         padding: 14px 20px !important;
