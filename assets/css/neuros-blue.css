@@ -1346,3 +1346,14 @@ section:has(.hb-features-grid)::after {
     display: inline-block;
     margin-bottom: 18px;
 }
+
+
+/* Show right-side menu button on Tablet & Laptop/Desktop views too */
+.hb-mobile-toggle {
+    display: inline-flex !important;
+    background: transparent !important;
+    border: none !important;
+    color: #ffffff !important;
+    font-size: 20px !important;
+    padding: 6px !important;
+}
