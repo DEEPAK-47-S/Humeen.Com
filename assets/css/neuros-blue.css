@@ -1231,3 +1231,19 @@ section:has(.hb-features-grid)::after {
     font-size: 28px !important;
     color: #ffffff !important;
 }
+
+
+/* ==========================================================================
+   Remove Vertical Grid Lines & Mobile 4-Image Hero
+   ========================================================================== */
+.hb-grid-bg,
+.hb-grid-bg::before,
+.hb-grid-bg::after {
+    background-image: none !important;
+}
+
+@media (max-width: 767px) {
+    .hb-hero-mosaic .hb-mosaic-card:nth-of-type(n+5) {
+        display: none !important;
+    }
+}
