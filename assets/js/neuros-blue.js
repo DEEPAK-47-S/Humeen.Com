@@ -277,14 +277,13 @@ document.addEventListener('DOMContentLoaded', () => {
             statusEl.textContent = '';
 
             try {
-                const payload = Object.fromEntries(new FormData(form).entries());
-                payload.source_page = window.location.pathname;
-                const res = await fetch(N8N_WEBHOOK_URL, {
+                const payload = new URLSearchParams(new FormData(form));
+                payload.append('source_page', window.location.pathname);
+                await fetch(N8N_WEBHOOK_URL, {
                     method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(payload)
+                    mode: 'no-cors',
+                    body: payload
                 });
-                if (!res.ok) throw new Error('Request failed');
                 statusEl.style.color = '#16a34a';
                 statusEl.textContent = 'Thank you! Your message has been sent successfully.';
                 form.reset();
