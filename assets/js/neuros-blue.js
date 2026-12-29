@@ -249,3 +249,54 @@ document.addEventListener('DOMContentLoaded', () => {
     const nav = drawer.querySelector('.hb-mobile-nav');
     if (nav) nav.insertAdjacentElement('afterend', block);
 })();
+
+
+/* ==========================================================================
+   Static Contact Form -> n8n Webhook POST Handler (No Backend / No API Keys)
+   ========================================================================== */
+(function () {
+    const N8N_WEBHOOK_URL = 'YOUR_N8N_WEBHOOK_URL';
+
+    document.querySelectorAll('form[action="contact.php"]').forEach((form) => {
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const btn = form.querySelector('button[type="submit"]');
+            let statusEl = form.querySelector('.hb-form-status');
+            if (!statusEl) {
+                statusEl = document.createElement('div');
+                statusEl.className = 'hb-form-status';
+                statusEl.style.cssText = 'margin-top:14px;font-size:14px;font-weight:600;';
+                form.appendChild(statusEl);
+            }
+
+            const origText = btn ? btn.innerHTML : '';
+            if (btn) {
+                btn.disabled = true;
+                btn.innerHTML = 'Sending...';
+            }
+            statusEl.textContent = '';
+
+            try {
+                const payload = Object.fromEntries(new FormData(form).entries());
+                payload.source_page = window.location.pathname;
+                const res = await fetch(N8N_WEBHOOK_URL, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                if (!res.ok) throw new Error('Request failed');
+                statusEl.style.color = '#16a34a';
+                statusEl.textContent = 'Thank you! Your message has been sent successfully.';
+                form.reset();
+            } catch (err) {
+                statusEl.style.color = '#dc2626';
+                statusEl.textContent = 'Unable to send right now. Please try again or email hey@humeen.com.';
+            } finally {
+                if (btn) {
+                    btn.disabled = false;
+                    btn.innerHTML = origText;
+                }
+            }
+        });
+    });
+})();
