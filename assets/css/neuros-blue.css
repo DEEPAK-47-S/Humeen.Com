@@ -1414,3 +1414,22 @@ section:has(.hb-features-grid)::after {
         font-size: 13px !important;
     }
 }
+
+
+/* ==========================================================================
+   Mobile & Tablet Header: 100% Full-Width Flat #111111 (No Side Gaps/Shadow)
+   ========================================================================== */
+@media (max-width: 1270px) {
+    .hb-header,
+    .hb-header.is-glass {
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        margin: 0 !important;
+        border-radius: 0 !important;
+        background: #111111 !important;
+        box-shadow: none !important;
+        min-height: 58px !important;
+        padding: 12px 20px !important;
+    }
+}
