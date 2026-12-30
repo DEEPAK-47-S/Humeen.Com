@@ -1433,3 +1433,20 @@ section:has(.hb-features-grid)::after {
         padding: 12px 20px !important;
     }
 }
+
+
+/* ==========================================================================
+   Hide Mobile Toggle on Laptop (>1270px) & Remove Custom Mouse Pointer
+   ========================================================================== */
+@media (min-width: 1271px) {
+    #hbMobileToggle,
+    .hb-mobile-toggle {
+        display: none !important;
+    }
+}
+
+.hb-cursor,
+.hb-cursor-dot,
+.hb-cursor-ring {
+    display: none !important;
+}
