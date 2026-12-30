@@ -1461,3 +1461,12 @@ section:has(.hb-features-grid)::after {
     opacity: 0 !important;
     visibility: hidden !important;
 }
+
+
+.hb-cursor-outer,
+.hb-cursor-inner {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+}
