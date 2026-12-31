@@ -1660,3 +1660,24 @@ section:has(.hb-features-grid)::after {
         margin-top: 72px !important;
     }
 }
+
+
+/* Balance hero heading higher & prompt bar + Popular queries near bottom */
+@media (min-width: 992px) {
+    .hb-hero > .hb-container {
+        height: calc(100vh - 110px) !important;
+        justify-content: flex-end !important;
+        padding-bottom: 28px !important;
+    }
+    .hb-hero h1 {
+        margin-top: 0 !important;
+        margin-bottom: 14px !important;
+    }
+    .hb-hero p {
+        margin-bottom: auto !important;
+    }
+    .hb-hero form {
+        margin-top: 32px !important;
+        margin-bottom: 14px !important;
+    }
+}
