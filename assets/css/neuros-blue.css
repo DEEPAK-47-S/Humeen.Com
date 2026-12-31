@@ -867,7 +867,7 @@ html, body {
     filter: brightness(0) invert(1) !important;
 }
 
-@media (max-width: 1270px) {
+@media (max-width: 991px) {
     .hb-nav {
         display: none !important;
     }
@@ -1252,7 +1252,7 @@ section:has(.hb-features-grid)::after {
 /* ==========================================================================
    Exact Neuros Mobile Header (Logo + Hamburger Only) & Right-Side Drawer
    ========================================================================== */
-@media (max-width: 1270px) {
+@media (max-width: 991px) {
     .hb-header {
         border-radius: 0 !important;
         padding: 14px 20px !important;
@@ -1419,7 +1419,7 @@ section:has(.hb-features-grid)::after {
 /* ==========================================================================
    Mobile & Tablet Header: 100% Full-Width Flat #111111 (No Side Gaps/Shadow)
    ========================================================================== */
-@media (max-width: 1270px) {
+@media (max-width: 991px) {
     .hb-header,
     .hb-header.is-glass {
         left: 0 !important;
@@ -1438,7 +1438,7 @@ section:has(.hb-features-grid)::after {
 /* ==========================================================================
    Hide Mobile Toggle on Laptop (>1270px) & Remove Custom Mouse Pointer
    ========================================================================== */
-@media (min-width: 1271px) {
+@media (min-width: 992px) {
     #hbMobileToggle,
     .hb-mobile-toggle {
         display: none !important;
