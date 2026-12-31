@@ -1638,3 +1638,25 @@ section:has(.hb-features-grid)::after {
         margin-right: auto;
     }
 }
+
+
+/* Fit entire 6-image hero bento mosaic strictly within 100vh x 100vw */
+@media (min-width: 992px) {
+    .hb-hero {
+        height: 100vh !important;
+        max-height: 100vh !important;
+        min-height: 100vh !important;
+        padding-top: 76px !important;
+        padding-bottom: 16px !important;
+        overflow: hidden !important;
+        display: flex;
+        align-items: center;
+    }
+    .hb-hero-mosaic {
+        height: calc(100vh - 92px) !important;
+        max-height: calc(100vh - 92px) !important;
+    }
+    .hb-hero form {
+        margin-top: 72px !important;
+    }
+}
