@@ -1529,3 +1529,14 @@ section:has(.hb-features-grid)::after {
         margin-top: 148px !important;
     }
 }
+
+
+/* #hbGridTrigger: outlined squares normally, solid pure white on hover */
+#hbGridTrigger .hb-grid-svg rect {
+    fill: transparent;
+    transition: fill 0.25s ease;
+}
+
+#hbGridTrigger:hover .hb-grid-svg rect {
+    fill: #ffffff;
+}

@@ -299,3 +299,17 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 })();
+
+
+/* Replace #hbGridTrigger icon with Neuros 2x2 rounded-square SVG */
+(function () {
+    const btn = document.getElementById('hbGridTrigger');
+    if (!btn) return;
+    btn.innerHTML =
+        '<svg class="hb-grid-svg" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+            '<rect x="2" y="2" width="6.5" height="6.5" rx="1.8" stroke="#ffffff" stroke-width="1.7"/>' +
+            '<rect x="11.5" y="2" width="6.5" height="6.5" rx="1.8" stroke="#ffffff" stroke-width="1.7"/>' +
+            '<rect x="2" y="11.5" width="6.5" height="6.5" rx="1.8" stroke="#ffffff" stroke-width="1.7"/>' +
+            '<rect x="11.5" y="11.5" width="6.5" height="6.5" rx="1.8" stroke="#ffffff" stroke-width="1.7"/>' +
+        '</svg>';
+})();
