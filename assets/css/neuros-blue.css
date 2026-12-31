@@ -1515,6 +1515,12 @@ section:has(.hb-features-grid)::after {
         gap: 18px;
         align-items: center;
     }
+    .hb-topbar + .hb-header {
+        left: 40px !important;
+        right: 40px !important;
+        width: auto !important;
+        border-radius: 24px !important;
+    }
     .hb-topbar + .hb-header:not(.is-glass) {
         top: 56px !important;
     }
