@@ -1580,3 +1580,41 @@ section:has(.hb-features-grid)::after {
     border-radius: 0 0 24px 24px !important;
     margin-top: 0 !important;
 }
+
+
+/* ==========================================================================
+   Unified Minimal Header (Logo + Hamburger) Across Laptop, Tablet & Mobile
+   ========================================================================== */
+.hb-header,
+.hb-header.is-glass {
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    background: #111111 !important;
+    box-shadow: none !important;
+    min-height: 60px !important;
+    padding: 12px 28px !important;
+}
+
+.hb-nav,
+#hbGridTrigger,
+.hb-grid-trigger,
+#hbSearchOpen,
+.hb-search-btn,
+.hb-header-right .hb-btn-grad,
+.hb-logo span,
+.hb-topbar {
+    display: none !important;
+}
+
+#hbMobileToggle,
+.hb-mobile-toggle {
+    display: inline-flex !important;
+    background: transparent !important;
+    border: none !important;
+    color: #ffffff !important;
+    font-size: 22px !important;
+    padding: 4px !important;
+}
