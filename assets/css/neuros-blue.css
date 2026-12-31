@@ -1540,3 +1540,24 @@ section:has(.hb-features-grid)::after {
 #hbGridTrigger:hover .hb-grid-svg rect {
     fill: #ffffff;
 }
+
+
+/* ==========================================================================
+   Larger Hero Prompt Bar & Lowered Position with Bottom Gap
+   ========================================================================== */
+@media (min-width: 992px) {
+    .hb-hero form {
+        margin-top: 64px !important;
+        max-width: 760px !important;
+        width: 100% !important;
+        height: 74px !important;
+        padding: 8px 8px 8px 26px !important;
+    }
+    .hb-hero form input {
+        font-size: 18px !important;
+    }
+    .hb-hero form button {
+        padding: 14px 28px !important;
+        font-size: 16px !important;
+    }
+}
