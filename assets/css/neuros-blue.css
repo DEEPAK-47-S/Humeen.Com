@@ -1561,3 +1561,15 @@ section:has(.hb-features-grid)::after {
         font-size: 16px !important;
     }
 }
+
+
+/* Add clean padding & top gap around HUMEEN outline text in About section */
+#about-section {
+    padding-top: 128px !important;
+}
+
+#about-section svg,
+.hb-about-outline {
+    padding: 40px 32px 16px !important;
+    box-sizing: border-box;
+}
