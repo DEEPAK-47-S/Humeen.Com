@@ -1547,7 +1547,7 @@ section:has(.hb-features-grid)::after {
    ========================================================================== */
 @media (min-width: 992px) {
     .hb-hero form {
-        margin-top: 64px !important;
+        margin-top: 120px !important;
         max-width: 760px !important;
         width: 100% !important;
         height: 74px !important;
