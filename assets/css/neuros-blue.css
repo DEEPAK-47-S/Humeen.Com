@@ -1573,3 +1573,10 @@ section:has(.hb-features-grid)::after {
     padding: 40px 32px 16px !important;
     box-sizing: border-box;
 }
+
+
+/* Seamless join between .hb-prefooter and .hb-footer (no sharp corners/gaps) */
+.hb-prefooter + .hb-footer {
+    border-radius: 0 0 24px 24px !important;
+    margin-top: 0 !important;
+}
