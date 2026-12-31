@@ -1618,3 +1618,23 @@ section:has(.hb-features-grid)::after {
     font-size: 22px !important;
     padding: 4px !important;
 }
+
+
+/* Center hero content evenly & enlarge H1 slightly on Desktop */
+@media (min-width: 992px) {
+    .hb-hero > .hb-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .hb-hero h1 {
+        font-size: clamp(42px, 4.8vw, 66px) !important;
+        max-width: 960px;
+    }
+    .hb-hero p {
+        max-width: 720px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
