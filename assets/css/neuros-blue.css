@@ -1714,3 +1714,16 @@ section:has(.hb-features-grid)::after {
         object-position: center;
     }
 }
+
+
+@media (min-width: 992px) {
+    .hb-hero {
+        position: relative !important;
+    }
+    .hb-hero-mosaic {
+        padding: 0 !important;
+        top: 64px !important;
+        bottom: 10px !important;
+        height: calc(100vh - 74px) !important;
+    }
+}
