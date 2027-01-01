@@ -1690,10 +1690,11 @@ section:has(.hb-features-grid)::after {
         padding-bottom: 8px !important;
     }
     .hb-hero-mosaic {
-        height: calc(100vh - 72px) !important;
-        max-height: calc(100vh - 72px) !important;
-        top: 64px !important;
+        position: absolute !important;
+        top: 68px !important;
         bottom: 8px !important;
+        height: calc(100vh - 76px) !important;
+        max-height: calc(100vh - 76px) !important;
     }
     .hb-mosaic-col {
         height: 100% !important;
