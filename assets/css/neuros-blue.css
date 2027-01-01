@@ -1681,3 +1681,30 @@ section:has(.hb-features-grid)::after {
         margin-bottom: 14px !important;
     }
 }
+
+
+/* Fix hero bento mosaic: reduce top space & fit all 6 images evenly with zero bottom crop */
+@media (min-width: 992px) {
+    .hb-hero {
+        padding-top: 64px !important;
+        padding-bottom: 12px !important;
+    }
+    .hb-hero-mosaic {
+        height: calc(100vh - 76px) !important;
+        max-height: calc(100vh - 76px) !important;
+    }
+    .hb-mosaic-col {
+        height: 100% !important;
+        min-height: 0 !important;
+    }
+    .hb-mosaic-card {
+        min-height: 0 !important;
+        height: 100% !important;
+    }
+    .hb-mosaic-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+}
