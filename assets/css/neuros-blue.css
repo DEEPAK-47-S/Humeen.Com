@@ -1686,16 +1686,18 @@ section:has(.hb-features-grid)::after {
 /* Fix hero bento mosaic: reduce top space & fit all 6 images evenly with zero bottom crop */
 @media (min-width: 992px) {
     .hb-hero {
-        padding-top: 64px !important;
-        padding-bottom: 8px !important;
+        padding: 0 !important;
     }
     .hb-hero-mosaic {
         position: absolute !important;
-        margin-top: 0 !important;
-        top: 68px !important;
+        margin: 0 !important;
+        top: 64px !important;
         bottom: 10px !important;
-        height: calc(100vh - 78px) !important;
-        max-height: calc(100vh - 78px) !important;
+        left: 16px !important;
+        right: 16px !important;
+        width: auto !important;
+        height: calc(100vh - 74px) !important;
+        max-height: calc(100vh - 74px) !important;
     }
     .hb-mosaic-col {
         height: 100% !important;
